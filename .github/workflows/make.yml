@@ -1,0 +1,93 @@
+name: ① 청약 카드 만들기
+
+on:
+  schedule:
+    # 매일 한국시간(KST) 오전 7시 30분 = UTC 전날 22:30
+    - cron: '30 22 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: '무엇을 할까요?'
+        required: false
+        default: '카드 만들기'
+        type: choice
+        options: ['카드 만들기', '수집 확인만 (카드 안 만듦)', '예시 카드로 디자인 확인']
+      limit:
+        description: '카드 최대 몇 세트?'
+        required: false
+        default: '6'
+      regions:
+        description: '지역 (비우면 서울·경기·인천 모두 / 예: 서울,경기)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cheongyak
+  cancel-in-progress: false
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: program
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: program/requirements.txt
+
+      - name: 한글 폰트·프로그램 설치
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk
+          pip install -q -r requirements.txt
+
+      - name: 공고 모아서 4컷 카드 만들기
+        env:
+          # Settings → Secrets and variables → Actions 에 넣은 값 (없는 건 건너뜀)
+          ENV_FILE: ${{ secrets.ENV_FILE }}
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
+          GEMINI_TEXT_MODEL: ${{ vars.GEMINI_TEXT_MODEL }}
+          GITHUB_IMAGE_REPO: ${{ github.repository }}
+          GITHUB_IMAGE_BRANCH: ${{ github.event.repository.default_branch || 'main' }}
+          MODE: ${{ github.event.inputs.mode || '카드 만들기' }}
+          LIMIT: ${{ github.event.inputs.limit || '6' }}
+          REGIONS: ${{ github.event.inputs.regions || '' }}
+        run: |
+          if [ -n "$ENV_FILE" ]; then
+            printf '%s\n' "$ENV_FILE" | tr -d '\r' > .env
+          fi
+          for v in DATA_GO_KR_KEY GEMINI_API_KEY KAKAO_REST_API_KEY GEMINI_TEXT_MODEL; do
+            if [ -z "${!v}" ]; then unset "$v"; fi
+          done
+          unset ENV_FILE
+          case "$MODE" in
+            수집*) python make_cards.py --probe ;;
+            예시*) python make_cards.py --sample ;;
+            *)    python make_cards.py --limit "$LIMIT" --regions "$REGIONS" ;;
+          esac
+
+      - name: 카드와 목록(첫 화면) 저장하기
+        if: always() && !startsWith(github.event.inputs.mode, '수집')
+        working-directory: .
+        run: |
+          rm -f program/.env
+          git config user.name "metamon-bot"
+          git config user.email "metamon-bot@users.noreply.github.com"
+          git add -A drafts cards README.md 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "저장할 새 카드가 없습니다"
+            exit 0
+          fi
+          git commit -m "청약 카드 업데이트 ($(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M'))"
+          git pull --rebase --autostash origin ${{ github.event.repository.default_branch || 'main' }} || true
+          git push

@@ -1,0 +1,6 @@
+# 키가 들어 있는 설정 파일과 임시 파일은 올리지 않음
+program/.env
+.env
+program/.venv/
+__pycache__/
+*.pyc
