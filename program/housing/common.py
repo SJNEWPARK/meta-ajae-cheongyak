@@ -238,7 +238,7 @@ def clean_address(addr: str | None) -> str:
 def parse_region(address: str | None, hint_sido: str | None = None) -> dict[str, Any]:
     """주소에서 시도·시군구·읍면동과 실거래가 지역코드를 뽑는다."""
     addr = clean_address(address)
-    tokens = addr.split()
+    tokens = [re.sub(r"특례시$", "시", t) for t in addr.split()]
     sido = sido_of(addr) or sido_of(hint_sido)
     out: dict[str, Any] = {"sido": sido, "sigungu": None, "dong": None, "address": addr, "lawd": []}
     if not sido or not tokens:
@@ -258,13 +258,22 @@ def parse_region(address: str | None, hint_sido: str | None = None) -> dict[str,
         elif first.endswith(("시", "군", "구")):
             sigungu = first
             rest = rest[1:]
-    out["sigungu"] = sigungu
     for tok in rest:
         if re.fullmatch(r"[가-힣0-9]+(?:동|읍|면|가)", tok) and not re.search(r"(로|길)\d*$", tok):
             out["dong"] = tok
             break
+    # 구가 빠진 주소(예: 화성특례시 반송동) → 동 이름으로 구 찾기
+    gu_map = load_config("regions").get("_동_구_매핑", {}).get(sigungu or "", {})
+    if gu_map and out["dong"]:
+        for gu, dongs in gu_map.items():
+            if out["dong"] in dongs:
+                sigungu = f"{sigungu} {gu}"
+                break
+    out["sigungu"] = sigungu
     codes = table.get(sigungu or "", [])
-    out["lawd"] = [codes] if isinstance(codes, str) else list(codes)
+    if not codes and sigungu:  # '수원시'처럼 구 없이 시만 있으면 그 시의 모든 구
+        codes = [c for k, v in table.items() if k.startswith(sigungu + " ") for c in ([v] if isinstance(v, str) else v)]
+    out["lawd"] = list(dict.fromkeys([codes] if isinstance(codes, str) else list(codes)))
     return out
 
 

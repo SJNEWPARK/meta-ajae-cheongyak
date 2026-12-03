@@ -31,8 +31,10 @@ def region_status(n: dict[str, Any]) -> dict[str, Any]:
     speculative = flags.get("speculative")
     adjusted = flags.get("adjusted")
     regulated = bool(speculative or adjusted) if (speculative is not None or adjusted is not None) else by_addr
-    # 시군구를 모르는 경기·인천 공고는 판단 불가
-    unknown = speculative is None and adjusted is None and not sigungu and sido != "서울"
+    # 시군구(또는 규제가 구 단위로 갈리는 시의 구)를 모르는 경기·인천 공고는 판단 불가
+    entries = cfg["regulated_areas"].get(sido or "", []) or []
+    split_city = bool(sigungu) and " " not in sigungu and any(e.startswith(sigungu + " ") for e in entries)
+    unknown = speculative is None and adjusted is None and sido != "서울" and (not sigungu or split_city)
     lp_cfg = cfg["land_permit_areas"].get(sido or "", {})
     land_permit = in_area_list(cfg["land_permit_areas"], sido, sigungu)
     until = lp_cfg.get("until") if isinstance(lp_cfg, dict) else None

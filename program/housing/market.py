@@ -187,8 +187,11 @@ def compare(notice: dict[str, Any], months: int = 6) -> dict[str, Any]:
             st = _stats(pool)
             if st:
                 newer = [p for p in pool if p.get("year") and p["year"] >= this_year - 10]
-                item["sale"] = {**st, "scope": scope,
-                                "newer": _stats(newer) if len(newer) >= 3 else None}
+                if len(newer) >= 5:
+                    # 새 아파트는 준공 10년 이내 거래와 비교하는 게 더 공정함
+                    item["sale"] = {**_stats(newer), "scope": scope, "kind": "준공 10년 이내", "all": st}
+                else:
+                    item["sale"] = {**st, "scope": scope, "kind": "전체"}
         if rent_rows:
             pool, scope = _pick_pool(rent_rows, area, dong)
             st = _stats(pool)
@@ -208,8 +211,9 @@ def compare(notice: dict[str, Any], months: int = 6) -> dict[str, Any]:
             st = first.get("sale") or first.get("jeonse")
             place = scope_word.get(st["scope"]) or area_name
             kind = "매매" if first.get("sale") else "전세"
+            newer = " 준공 10년 이내" if (first.get("sale") or {}).get("kind") == "준공 10년 이내" else ""
             result["basis"] = (
-                f"{region.get('sido', '')} {place} 아파트 {kind} 실거래, 같은 면적대(±7%), "
+                f"{region.get('sido', '')} {place}{newer} 아파트 {kind} 실거래, 같은 면적대(±7%), "
                 f"최근 {months if kind == '매매' else 4}개월 신고분 중위값 · 국토교통부"
             ).strip()
             result["ok"] = True

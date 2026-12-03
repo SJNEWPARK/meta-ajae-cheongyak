@@ -98,7 +98,8 @@ def _via_kakao(address: str, name: str) -> dict[str, Any] | None:
     lat, lon, how, dong = geo
     station = _kakao_nearest(lat, lon, code="SW8", radius=3000)
     if station:
-        station["name"] = re.sub(r"\s*\d+호선$", "", station["name"]).strip()
+        first = next((t for t in station["name"].split() if t.endswith("역")), None)
+        station["name"] = first or re.sub(r"\s*\d+호선$", "", station["name"]).strip()
     return {
         "provider": "카카오맵",
         "precise": True,
