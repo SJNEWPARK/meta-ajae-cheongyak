@@ -17,9 +17,9 @@ from .common import SourceError, clean_address, http_get, session
 KAKAO = "https://dapi.kakao.com/v2/local"
 NOMINATIM = "https://nominatim.openstreetmap.org/search"
 OVERPASS_MIRRORS = (
-    "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
     "https://overpass-api.de/api/interpreter",
     "https://overpass.kumi.systems/api/interpreter",
+    "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
 )
 WALK_M_PER_MIN = 67  # 성인 보행 속도 약 4km/h
 OSM_UA = "MetaAjaeCardNews/1.0 (+https://github.com/SJNEWPARK/meta-ajae-media)"
@@ -154,8 +154,13 @@ out center tags;"""
             except Exception:
                 continue
             if r.status_code == 200 and "json" in r.headers.get("content-type", ""):
-                resp = r
-                break
+                try:
+                    has = bool(r.json().get("elements"))
+                except ValueError:
+                    has = False
+                if has:  # 일부 미러는 한국 자료가 없어 빈 결과를 줌 → 다음 서버로
+                    resp = r
+                    break
         if resp is not None:
             break
         time.sleep(8)
