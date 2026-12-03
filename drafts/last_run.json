@@ -8,10 +8,18 @@
   "공고문 읽기(Gemini)": "켜짐",
   "입지": "카카오맵"
  },
- "active": 26,
+ "active": 29,
  "made": 6,
  "skipped_published": 0,
  "list_only": [
+  {
+   "category": "아파트 분양",
+   "name": "송도 대광로제비앙 모아엘가",
+   "region": "인천 연수구 송도동",
+   "schedule": "접수 12.7(월)~12.9(수)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000574&pblancNo=2026000574"
+  },
   {
    "category": "아파트 분양",
    "name": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
@@ -45,6 +53,14 @@
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061211&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
   },
   {
+   "category": "국민임대",
+   "name": "학익 SK VIEW(학익 1구역 주택재개발정비사업) 국민임대주택 입주자 모집 공고(당해 사업지구 철거민)",
+   "region": "인천",
+   "schedule": "마감 12.3(목)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021117&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+  },
+  {
    "category": "영구임대",
    "name": "2026년 서울특별시 영구임대주택 예비입주자 모집",
    "region": "서울",
@@ -59,6 +75,14 @@
    "schedule": "마감 12.4(금)",
    "source": "LH",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021146&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
+  },
+  {
+   "category": "영구임대",
+   "name": "옹진백령 영구임대(마을정비형) 예비입주자 모집",
+   "region": "인천",
+   "schedule": "마감 12.9(수)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021055&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
   },
   {
    "category": "행복주택(신혼희망)",
