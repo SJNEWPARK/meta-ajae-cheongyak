@@ -1,0 +1,176 @@
+{
+ "status": {
+  "청약홈": "OK 353건",
+  "마이홈": "건너뜀: 마이홈: NODATA_ERROR",
+  "LH": "OK 14건",
+  "서울 SH": "OK 8건",
+  "실거래가": "키 있음",
+  "공고문 읽기(Gemini)": "켜짐",
+  "입지": "카카오맵"
+ },
+ "active": 26,
+ "made": 6,
+ "skipped_published": 0,
+ "list_only": [
+  {
+   "category": "아파트 분양",
+   "name": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
+   "region": "경기 용인시 처인구 원삼면",
+   "schedule": "접수 12.7(월)~12.10(목)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000612&pblancNo=2026000612"
+  },
+  {
+   "category": "아파트 분양",
+   "name": "의왕역 한신더휴(조합원 취소분)",
+   "region": "경기 의왕시 삼동",
+   "schedule": "접수 12.14(월)~12.17(목)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618"
+  },
+  {
+   "category": "분양주택",
+   "name": "병점복합타운 주복1블록 공공분양주택",
+   "region": "경기",
+   "schedule": "마감 12.10(목)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061217&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+  },
+  {
+   "category": "분양주택",
+   "name": "의정부우정 A-1블록 공공분양주택 잔여세대 추가입주자모집공고(순번추첨 동호지정)",
+   "region": "경기",
+   "schedule": "마감 12.10(목)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061211&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+  },
+  {
+   "category": "영구임대",
+   "name": "2026년 서울특별시 영구임대주택 예비입주자 모집",
+   "region": "서울",
+   "schedule": "마감 12.4(금)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021109&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
+  },
+  {
+   "category": "행복주택",
+   "name": "[정정공고]수원시지역 호매실21단지, 고등2단지 행복주택 입주자격완화[선계약 후검증] 입주자 모집",
+   "region": "경기",
+   "schedule": "마감 12.4(금)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021146&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
+  },
+  {
+   "category": "행복주택(신혼희망)",
+   "name": "의왕월암 A-1, A-3블록 신혼희망타운 행복주택",
+   "region": "경기",
+   "schedule": "마감 12.10(목)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021137&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026"
+  },
+  {
+   "category": "행복주택",
+   "name": "서울가좌,휘경 행복주택 예비입주자 모집",
+   "region": "서울",
+   "schedule": "마감 12.15(화)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021145&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
+  },
+  {
+   "category": "매입임대",
+   "name": "[서울지역본부] 26년 4차 기숙사형 청년주택 예비입주자 모집",
+   "region": "서울",
+   "schedule": "마감 12.16(수)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+  },
+  {
+   "category": "매입임대",
+   "name": "[서울지역본부] 26년 4차 신혼·신생아 매입임대Ⅰ 예비입주자 모집",
+   "region": "서울",
+   "schedule": "마감 12.16(수)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021156&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+  },
+  {
+   "category": "매입임대",
+   "name": "[서울지역본부] 26년 4차 신혼·신생아매입임대주택Ⅱ(전세형) 예비입주자 모집",
+   "region": "서울",
+   "schedule": "마감 12.16(수)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021157&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+  },
+  {
+   "category": "매입임대",
+   "name": "[서울지역본부] 26년 4차 청년 매입임대주택 예비입주자 모집",
+   "region": "서울",
+   "schedule": "마감 12.16(수)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021160&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+  },
+  {
+   "category": "도시형생활주택",
+   "name": "2026-2차 신내의료안심주택 잔여세대",
+   "region": "서울",
+   "schedule": "공고 11.30(월)",
+   "source": "SH",
+   "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314144"
+  },
+  {
+   "category": "수요자맞춤형",
+   "name": "2026년 마포구 신혼부부,청년(수요자맞춤형)주택 잔여세대",
+   "region": "서울",
+   "schedule": "공고 11.18(수)",
+   "source": "SH",
+   "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313424"
+  },
+  {
+   "category": "영구임대주택",
+   "name": "2026년 영구임대주택 예비입주자 모집",
+   "region": "서울",
+   "schedule": "공고 11.19(목)",
+   "source": "SH",
+   "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313610"
+  },
+  {
+   "category": "장기안심주택",
+   "name": "2026년 제2차 보증금지원형 장기안심주택",
+   "region": "서울",
+   "schedule": "공고 11.25(수)",
+   "source": "SH",
+   "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313843"
+  },
+  {
+   "category": "수요자맞춤형",
+   "name": "2026년 하반기 금천구 신혼부부(수요자맞춤형)주택 잔여세대",
+   "region": "서울",
+   "schedule": "공고 11.19(목)",
+   "source": "SH",
+   "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313225"
+  },
+  {
+   "category": "수요자맞춤형",
+   "name": "2026년 하반기 금천구 홀몸어르신(수요자맞춤형)주택 잔여세대",
+   "region": "서울",
+   "schedule": "공고 11.19(목)",
+   "source": "SH",
+   "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313227"
+  },
+  {
+   "category": "수요자맞춤형",
+   "name": "동작구 홀몸어르신(수요자맞춤형)주택 잔여세대",
+   "region": "서울",
+   "schedule": "공고 11.16(월)",
+   "source": "SH",
+   "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313268"
+  },
+  {
+   "category": "매입임대주택",
+   "name": "자립준비청년 2026년 하반기 청년 매입임대주택 우선공급",
+   "region": "서울",
+   "schedule": "공고 11.30(월)",
+   "source": "SH",
+   "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314150"
+  }
+ ]
+}
