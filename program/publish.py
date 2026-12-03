@@ -15,9 +15,12 @@ from dotenv import load_dotenv
 
 from housing.store import write_housing_md
 from services.draft_store import load_pending, move_to_published, repo_root
-from services.instagram_publisher import InstagramPublisher
+from services.instagram_publisher import InstagramPublisher, PublishBlocked
 
-WAIT_BETWEEN_POSTS_SEC = 60
+# 인스타 스팸 방지 제한을 피하기 위한 안전 규칙
+MAX_PER_RUN = 2            # 한 번 실행에 최대 2개
+WAIT_BETWEEN_POSTS_SEC = 300  # 2개를 올릴 때 사이 5분
+DAILY_SAFE_MAX = 5         # 최근 24시간 동안 이 계정에 API로 올린 수(뉴스 포함)가 이만큼이면 멈춤
 
 
 def parse_numbers(spec: str, available: list[int]) -> list[int]:
@@ -82,8 +85,14 @@ def run(numbers_spec: str) -> int:
     if not targets:
         print(f"[올리기] 번호를 찾지 못했습니다. 지금 있는 번호: {', '.join(map(str, available))}", flush=True)
         return 2
-    if len(targets) > 3:
-        print("[올리기] ※ 한 번에 4개 이상 올리면 인스타 요청 한도에 걸릴 수 있어요 (하루 2~3개 권장)", flush=True)
+    if len(targets) > MAX_PER_RUN:
+        skipped = targets[MAX_PER_RUN:]
+        targets = targets[:MAX_PER_RUN]
+        print(
+            f"[올리기] ※ 인스타가 막지 않도록 한 번에 {MAX_PER_RUN}개까지만 올려요. "
+            f"이번에는 {', '.join(map(str, targets))}번만 올리고, {', '.join(map(str, skipped))}번은 내일 올려 주세요.",
+            flush=True,
+        )
 
     print(f"[올리기] 대상 {len(targets)}개: {', '.join(map(str, targets))}", flush=True)
     publisher = InstagramPublisher()
@@ -94,6 +103,23 @@ def run(numbers_spec: str) -> int:
         print(f"[올리기] 인스타 연결 확인 실패: {exc}", flush=True)
         print("         → 사용법.md 의 'IG_ACCESS_TOKEN / IG_USER_ID 넣기'를 확인하세요.", flush=True)
         return 1
+
+    try:
+        row = (publisher.check_publishing_limit().get("data") or [{}])[0]
+        used = int(row.get("quota_usage") or 0)
+        print(f"[올리기] 최근 24시간 이 계정에 API로 올린 게시물(뉴스 포함): {used}개", flush=True)
+        if used >= DAILY_SAFE_MAX:
+            print(
+                f"[올리기] 최근 24시간에 이미 {used}개를 올렸어요. 인스타가 막지 않도록 오늘은 멈출게요. "
+                "내일 다시 실행해 주세요.",
+                flush=True,
+            )
+            return 1
+        if used + len(targets) > DAILY_SAFE_MAX:
+            targets = targets[: max(DAILY_SAFE_MAX - used, 1)]
+            print(f"[올리기] 하루 안전 개수를 넘지 않도록 {', '.join(map(str, targets))}번만 올려요.", flush=True)
+    except Exception:
+        pass
 
     by_number = {d["number"]: d for d in drafts}
     ok, fail = 0, 0
@@ -109,11 +135,20 @@ def run(numbers_spec: str) -> int:
             media_id = str(result.get("published_media_id", ""))
             move_to_published(root, draft, media_id, "housing")
             ok += 1
-            print(f"[{num}] 완료! Media ID: {media_id}", flush=True)
+            note = f" ({result['note']})" if result.get("note") else ""
+            print(f"[{num}] 완료! Media ID: {media_id}{note}", flush=True)
+        except PublishBlocked as exc:
+            fail += 1
+            print(f"[{num}] 실패: {exc}", flush=True)
+            rest = targets[i + 1:]
+            if rest:
+                print(f"[올리기] 인스타가 막은 상태라 {', '.join(map(str, rest))}번은 시도하지 않고 멈췄어요.", flush=True)
+            break
         except Exception as exc:
             fail += 1
             print(f"[{num}] 실패: {exc}", flush=True)
         if i < len(targets) - 1:
+            print(f"[올리기] 다음 카드는 {WAIT_BETWEEN_POSTS_SEC // 60}분 뒤에 올려요...", flush=True)
             time.sleep(WAIT_BETWEEN_POSTS_SEC)
 
     write_housing_md(root)

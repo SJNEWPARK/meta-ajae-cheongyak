@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import os
 import time
+from datetime import datetime, timedelta, timezone
 from typing import Any
 
 import requests
@@ -29,7 +30,12 @@ def explain_meta_error(data: dict[str, Any]) -> str:
             hint = "토큰이 만료됐거나 취소됐어요. Meta 개발자 대시보드에서 토큰을 새로 받아 .env에 넣어 주세요."
     elif code in (10, 200) or (isinstance(code, int) and 200 <= code < 300):
         hint = "토큰에 게시 권한(instagram_content_publish 또는 instagram_business_content_publish)이 없어요."
-    elif code in (4, 9, 17, 32, 613):
+    elif code in (4, 9) or sub in BLOCK_SUBCODES:
+        hint = (
+            "인스타가 게시를 잠시 막았어요. 짧은 시간에 여러 개를 올리면 생기는 스팸 방지 제한이에요. "
+            "몇 시간~하루 쉬었다가 1개만 올려 보세요. 계속 다시 시도하면 더 오래 막힐 수 있어요."
+        )
+    elif code in (17, 32, 613):
         hint = "요청이 너무 많아 잠시 막혔어요. 몇 분 뒤 다시 시도해 주세요."
     elif code == 100 and "image" in msg.lower() or sub in (2207052, 2207026, 2207004):
         hint = "인스타가 이미지 주소를 못 가져왔어요. GitHub 저장소가 Public인지 확인해 주세요."
@@ -37,7 +43,21 @@ def explain_meta_error(data: dict[str, Any]) -> str:
         hint = "요청 값이 잘못됐어요. IG_USER_ID가 숫자 계정 ID인지 확인해 주세요."
     else:
         hint = ""
-    return f"{hint} (Meta 오류 {code}: {msg})".strip()
+    code_text = f"{code}/{sub}" if sub else f"{code}"
+    return f"{hint} (Meta 오류 {code_text}: {msg})".strip()
+
+
+BLOCK_CODES = (4, 9, 17, 32, 613)
+BLOCK_SUBCODES = (2207051, 2207042)
+
+
+class PublishBlocked(RuntimeError):
+    """인스타가 게시를 막은 상태(요청 한도·스팸 방지). 이어서 더 올리면 더 오래 막힐 수 있다."""
+
+
+def is_block_error(data: dict[str, Any]) -> bool:
+    err = (data or {}).get("error") or {}
+    return err.get("code") in BLOCK_CODES or err.get("error_subcode") in BLOCK_SUBCODES
 
 
 class InstagramPublisher:
@@ -261,7 +281,21 @@ class InstagramPublisher:
             timeout=30,
         )
         if not publish_resp.ok:
-            raise RuntimeError(f"인스타그램 최종 발행 실패: {explain_meta_error(_safe_json(publish_resp))}")
+            data = _safe_json(publish_resp)
+            # 인스타는 가끔 실제로는 올려 놓고 오류를 돌려준다 → 다시 올리면 중복 게시가 된다
+            media_id = self.find_recent_post(caption)
+            if media_id:
+                return {
+                    "published_media_id": media_id,
+                    "carousel_container_id": carousel_id,
+                    "child_container_ids": child_ids,
+                    "image_count": len(image_urls),
+                    "note": "오류 응답이 왔지만 실제로는 올라가 있었어요",
+                }
+            message = f"인스타그램 최종 발행 실패: {explain_meta_error(data)}"
+            if is_block_error(data):
+                raise PublishBlocked(message)
+            raise RuntimeError(message)
 
         result = publish_resp.json()
         return {
@@ -270,6 +304,28 @@ class InstagramPublisher:
             "child_container_ids": child_ids,
             "image_count": len(image_urls),
         }
+
+    def find_recent_post(self, caption: str, within_min: int = 15) -> str:
+        """방금 올린 글(같은 캡션)이 최근 게시물에 있으면 그 ID를 돌려준다."""
+        head = " ".join((caption or "").split())[:60]
+        if not head:
+            return ""
+        time.sleep(8)
+        try:
+            data = self._get(f"{self.ig_user_id}/media", {"fields": "id,caption,timestamp", "limit": 5})
+        except Exception:
+            return ""
+        now = datetime.now(timezone.utc)
+        for m in data.get("data", []):
+            if " ".join((m.get("caption") or "").split())[:60] != head:
+                continue
+            try:
+                ts = datetime.strptime(m.get("timestamp", ""), "%Y-%m-%dT%H:%M:%S%z")
+            except ValueError:
+                continue
+            if now - ts <= timedelta(minutes=within_min):
+                return str(m.get("id", ""))
+        return ""
 
     def refresh_long_lived_token(self) -> dict[str, Any]:
         """Instagram Login 60일 장기 토큰을 만료 전에 갱신한다."""
