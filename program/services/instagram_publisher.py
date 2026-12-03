@@ -105,12 +105,30 @@ class InstagramPublisher:
         """Facebook 토큰: 내가 관리하는 페이지에 연결된 인스타 비즈니스 계정을 찾는다."""
         if hint.isdigit():
             return hint, ""
-        data = self._get("me/accounts", {"fields": "name,instagram_business_account{id,username}"})
-        found = [
-            (p["instagram_business_account"]["id"], p["instagram_business_account"].get("username", ""))
-            for p in data.get("data", [])
-            if p.get("instagram_business_account")
-        ]
+        found: list[tuple[str, str]] = []
+        errors: list[RuntimeError] = []
+        # 1) 사용자 토큰: 내가 관리하는 페이지 목록에서 찾는다
+        try:
+            data = self._get("me/accounts", {"fields": "name,instagram_business_account{id,username}"})
+            found = [
+                (p["instagram_business_account"]["id"], p["instagram_business_account"].get("username", ""))
+                for p in data.get("data", [])
+                if p.get("instagram_business_account")
+            ]
+        except RuntimeError as exc:
+            errors.append(exc)
+        # 2) 페이지 토큰(만료 없는 토큰): /me 가 페이지 자신이다
+        if not found:
+            try:
+                acc = self._get("me", {"fields": "instagram_business_account{id,username}"}).get(
+                    "instagram_business_account"
+                )
+                if acc:
+                    found = [(acc["id"], acc.get("username", ""))]
+            except RuntimeError as exc:
+                errors.append(exc)
+        if not found and len(errors) == 2:
+            raise errors[0]
         if not found:
             raise RuntimeError(
                 "이 Facebook 토큰으로는 연결된 인스타 비즈니스 계정을 찾지 못했어요. "

@@ -42,8 +42,36 @@ def parse_numbers(spec: str, available: list[int]) -> list[int]:
     return [n for n in dict.fromkeys(picked) if n in available]
 
 
+CHECK_WORDS = ("확인", "check", "0")
+
+
+def check_only() -> int:
+    """아무것도 올리지 않고 토큰·계정·오늘 올린 횟수만 확인한다."""
+    publisher = InstagramPublisher()
+    try:
+        info = publisher.check_connection()
+        # 실제로 Meta에 한 번 물어봐서 토큰이 살아 있는지 확인한다
+        info["username"] = publisher._get(info["ig_user_id"], {"fields": "username"}).get("username", "")
+    except Exception as exc:
+        print(f"[확인] 인스타 연결 실패: {exc}", flush=True)
+        return 1
+    print(f"[확인] 토큰 정상 ✅  인스타 계정: @{info.get('username') or '(확인 불가)'} (ID {info.get('ig_user_id')})", flush=True)
+    try:
+        lim = publisher.check_publishing_limit()
+        row = (lim.get("data") or [{}])[0]
+        used = row.get("quota_usage", "?")
+        total = (row.get("config") or {}).get("quota_total", 50)
+        print(f"[확인] 최근 24시간 API로 올린 게시물: {used}개 / 한도 {total}개", flush=True)
+    except Exception as exc:
+        print(f"[확인] 게시 한도는 확인하지 못했어요: {exc}", flush=True)
+    print("[확인] 아무것도 올리지 않았어요. 올리려면 번호(예: 1)를 넣고 다시 실행하세요.", flush=True)
+    return 0
+
+
 def run(numbers_spec: str) -> int:
     load_dotenv()
+    if (numbers_spec or "").strip().lower() in CHECK_WORDS:
+        return check_only()
     root = repo_root()
     drafts = load_pending(root, "housing")
     if not drafts:
