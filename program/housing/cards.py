@@ -693,7 +693,9 @@ def card_location(c: Card, n: dict[str, Any], a: dict[str, Any], loc: dict[str, 
         c.text((64 + half - 20, y + 16), f"이번 공급 {sup:,}", 20, MUTED, bold=False, anchor="ra")
     x1 = 64 + half + 16
     c.d.rounded_rectangle([x1, y, W - 64, y + 106], radius=18, fill=PURPLE_L)
-    c.text((x1 + 20, y + 14), "시공사" if n.get("kind") == "sale" else "공급기관", 21, MUTED, bold=False)
+    has_builder = bool(builder_info.get("builder") or n.get("builder"))
+    label = "시공사" if has_builder else ("사업주체" if n.get("kind") == "sale" else "공급기관")
+    c.text((x1 + 20, y + 14), label, 21, MUTED, bold=False)
     who = builder_info.get("builder") or n.get("builder") or n.get("provider") or "공고문 확인"
     s, z = c.one(who, half - 40, 32, 20)
     c.text((x1 + 20, y + 46), s, z, INK)
