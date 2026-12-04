@@ -1,14 +1,14 @@
 {
  "status": {
-  "청약홈": "OK 353건",
+  "청약홈": "OK 355건",
   "마이홈": "건너뜀: 마이홈: NODATA_ERROR",
-  "LH": "OK 14건",
+  "LH": "OK 15건",
   "서울 SH": "OK 8건",
   "실거래가": "키 있음",
   "공고문 읽기(Gemini)": "켜짐",
   "입지": "카카오맵"
  },
- "active": 29,
+ "active": 33,
  "made": 6,
  "skipped_published": 0,
  "list_only": [
@@ -27,6 +27,22 @@
    "schedule": "접수 12.7(월)~12.10(목)",
    "source": "청약홈",
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000612&pblancNo=2026000612"
+  },
+  {
+   "category": "아파트 분양",
+   "name": "서초 롯데캐슬 아트팰리스",
+   "region": "서울 서초구 서초동",
+   "schedule": "접수 12.14(월)~12.17(목)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547"
+  },
+  {
+   "category": "아파트 분양",
+   "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
+   "region": "경기 용인시 처인구 양지읍",
+   "schedule": "접수 12.14(월)~12.15(화)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619"
   },
   {
    "category": "아파트 분양",
@@ -53,12 +69,20 @@
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061211&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
   },
   {
-   "category": "국민임대",
-   "name": "학익 SK VIEW(학익 1구역 주택재개발정비사업) 국민임대주택 입주자 모집 공고(당해 사업지구 철거민)",
-   "region": "인천",
-   "schedule": "마감 12.3(목)",
+   "category": "분양주택",
+   "name": "의정부법조타운 S1블록 공공분양주택",
+   "region": "경기",
+   "schedule": "마감 12.18(금)",
    "source": "LH",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021117&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061222&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+  },
+  {
+   "category": "분양주택",
+   "name": "의정부법조타운 S3블록 공공분양주택",
+   "region": "경기",
+   "schedule": "마감 12.18(금)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061221&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
   },
   {
    "category": "영구임대",
@@ -67,14 +91,6 @@
    "schedule": "마감 12.4(금)",
    "source": "LH",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021109&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
-  },
-  {
-   "category": "행복주택",
-   "name": "[정정공고]수원시지역 호매실21단지, 고등2단지 행복주택 입주자격완화[선계약 후검증] 입주자 모집",
-   "region": "경기",
-   "schedule": "마감 12.4(금)",
-   "source": "LH",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021146&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
   },
   {
    "category": "영구임대",
@@ -131,6 +147,22 @@
    "schedule": "마감 12.16(수)",
    "source": "LH",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021160&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+  },
+  {
+   "category": "국민임대",
+   "name": "하남풍산3단지 국민임대 예비입주자 모집",
+   "region": "경기",
+   "schedule": "마감 12.16(수)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021161&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+  },
+  {
+   "category": "집주인임대",
+   "name": "[경기남부] 집주인 임대주택 예비입주자 모집",
+   "region": "경기",
+   "schedule": "마감 12.22(화)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021166&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=36&mi=1026"
   },
   {
    "category": "도시형생활주택",
