@@ -1,0 +1,48 @@
+{
+  "address": "인천광역시 계양구 동양동 458-3번지 일원",
+  "total_households": 614,
+  "supply_count": 190,
+  "payment": {
+    "contract_pct": 5,
+    "middle_pct": 60,
+    "balance_pct": 35,
+    "middle_count": 6
+  },
+  "middle_loan": {
+    "group_loan": null,
+    "interest": null,
+    "note": null
+  },
+  "resale_limit": "3년",
+  "residence_duty": "없음",
+  "rewin_limit": "없음",
+  "residence_requirement": "수도권(인천, 서울, 경기) 거주자",
+  "who": "입주자모집공고일 현재 수도권 거주 무주택세대구성원 성년자",
+  "income_asset": null,
+  "layout": {
+    "bay": null,
+    "type": null,
+    "note": null
+  },
+  "rents": [],
+  "lease_term": null,
+  "conversion": null,
+  "schedule": {
+    "announce": "2026-12-04",
+    "receipt_start": "2026-12-09",
+    "receipt_end": "2026-12-09",
+    "docs": "2026-12-17",
+    "winner": "2026-12-14",
+    "contract_start": "2026-12-17",
+    "contract_end": "2026-12-17",
+    "move_in": "2029-08"
+  },
+  "highlights": [
+    "계양신도시 카이브 유보라 무순위",
+    "수도권 거주 무주택세대구성원 대상",
+    "청약통장 가입여부 무관"
+  ],
+  "_model": "gemini-3.5-flash-lite",
+  "_source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910310&pblancNo=2026910310&atchmnflSeqNo=2043036&atchmnflSn=3",
+  "_hash": "8bda3c7d1eeb"
+}

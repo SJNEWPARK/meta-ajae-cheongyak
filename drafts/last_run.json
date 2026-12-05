@@ -1,9 +1,9 @@
 {
  "status": {
-  "청약홈": "OK 355건",
+  "청약홈": "OK 360건",
   "마이홈": "건너뜀: 마이홈: NODATA_ERROR",
-  "LH": "OK 15건",
-  "서울 SH": "OK 8건",
+  "LH": "OK 14건",
+  "서울 SH": "OK 6건",
   "실거래가": "키 있음",
   "공고문 읽기(Gemini)": "켜짐",
   "입지": "카카오맵"
@@ -46,11 +46,35 @@
   },
   {
    "category": "아파트 분양",
+   "name": "용인반도체클러스터 라온프라이빗 파크원",
+   "region": "경기 용인시 처인구 원삼면",
+   "schedule": "접수 12.14(월)~12.17(목)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595"
+  },
+  {
+   "category": "아파트 분양",
    "name": "의왕역 한신더휴(조합원 취소분)",
    "region": "경기 의왕시 삼동",
    "schedule": "접수 12.14(월)~12.17(목)",
    "source": "청약홈",
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618"
+  },
+  {
+   "category": "공공분양",
+   "name": "의정부법조타운지구 S1블록 공공분양주택",
+   "region": "경기 의정부시 고산동",
+   "schedule": "접수 12.15(화)~12.18(금)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000621&pblancNo=2026000621"
+  },
+  {
+   "category": "공공분양",
+   "name": "의정부법조타운지구 S3블록 공공분양주택",
+   "region": "경기 의정부시 고산동",
+   "schedule": "접수 12.15(화)~12.18(금)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617"
   },
   {
    "category": "분양주택",
@@ -83,14 +107,6 @@
    "schedule": "마감 12.18(금)",
    "source": "LH",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061221&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
-  },
-  {
-   "category": "영구임대",
-   "name": "2026년 서울특별시 영구임대주택 예비입주자 모집",
-   "region": "서울",
-   "schedule": "마감 12.4(금)",
-   "source": "LH",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021109&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
   },
   {
    "category": "영구임대",
@@ -173,14 +189,6 @@
    "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314144"
   },
   {
-   "category": "수요자맞춤형",
-   "name": "2026년 마포구 신혼부부,청년(수요자맞춤형)주택 잔여세대",
-   "region": "서울",
-   "schedule": "공고 11.18(수)",
-   "source": "SH",
-   "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313424"
-  },
-  {
    "category": "영구임대주택",
    "name": "2026년 영구임대주택 예비입주자 모집",
    "region": "서울",
@@ -211,14 +219,6 @@
    "schedule": "공고 11.19(목)",
    "source": "SH",
    "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313227"
-  },
-  {
-   "category": "수요자맞춤형",
-   "name": "동작구 홀몸어르신(수요자맞춤형)주택 잔여세대",
-   "region": "서울",
-   "schedule": "공고 11.16(월)",
-   "source": "SH",
-   "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313268"
   },
   {
    "category": "매입임대주택",
