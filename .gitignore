@@ -4,3 +4,6 @@ program/.env
 program/.venv/
 __pycache__/
 *.pyc
+
+# 릴스 렌더링 임시 파일
+program/output_reels/

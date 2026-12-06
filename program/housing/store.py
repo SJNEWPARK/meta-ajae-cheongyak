@@ -69,7 +69,9 @@ def write_housing_md(root: Path, run_info: dict[str, Any] | None = None) -> Path
         "",
         f"1. 위쪽 **[Actions]({actions_url})** → 왼쪽 **② 청약 카드 인스타 올리기**",
         "2. 오른쪽 **Run workflow** → 올릴 **번호** 입력 (예: `1` 또는 `1,3` — 한 번에 2개까지, 하루 2~3개 권장)",
-        "3. 초록색 **Run workflow** 클릭",
+        "3. **올릴 형식**에서 `4컷 카드` 또는 `릴스 (9:16 영상)` 선택 (릴스는 먼저 ③ 청약 릴스 만들기)",
+        "   - Actions에 ③ 청약 릴스 만들기가 안 보이면 `program/workflows/README.md` 참고",
+        "4. 초록색 **Run workflow** 클릭",
         "",
         "> 인스타가 막지 않도록 한 번에 2개까지만, 5분 간격으로 올립니다. 최근 24시간 동안 뉴스를 포함해 5개를 올렸으면 멈춥니다.",
         "> 번호 대신 `확인` 을 넣으면 아무것도 올리지 않고 토큰 상태와 최근 올린 개수만 보여 줍니다.",
@@ -109,7 +111,26 @@ def write_housing_md(root: Path, run_info: dict[str, Any] | None = None) -> Path
             lines += ["", "<p>"]
             for path, url in zip(d.get("image_paths") or [], d.get("image_urls") or []):
                 lines.append(f'<img src="{path}" width="180">')
-            lines += ["</p>", "", "<details><summary>인스타 글(캡션) 보기</summary>", "", "```",
+            lines += ["</p>", ""]
+
+            reels = d.get("reels") or {}
+            if reels.get("video_url"):
+                length = f"{reels['duration']:.0f}초" if isinstance(reels.get("duration"), (int, float)) else ""
+                cover = reels.get("cover_url") or ""
+                cover_tag = '<img src="%s" width="110">' % cover if cover else ""
+                lines += [f"▶ [릴스 {length} 영상 보기]({reels['video_url']}) {cover_tag}", ""]
+            elif reels:
+                lines += ["▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **③ 청약 릴스 만들기**)", ""]
+
+            if reels.get("sentences"):
+                lines += ["<details><summary>🎬 릴스 대본 보기</summary>", ""]
+                lines.append(f"- 헤드라인: {' / '.join(reels.get('headline') or []) or '-'}")
+                for i, sen in enumerate(reels["sentences"], start=1):
+                    caps = " / ".join(sen.get("caption") or [])
+                    lines.append(f"- {i}. {sen.get('text', '')}  _(자막: {caps} · 표정: `{sen.get('emotion', '')}`)_")
+                lines += ["", "</details>", ""]
+
+            lines += ["<details><summary>인스타 글(캡션) 보기</summary>", "", "```",
                       str(d.get("caption", "")).strip(), "```", "", "</details>", "", "---", ""]
 
     rest = (info or {}).get("list_only") or []

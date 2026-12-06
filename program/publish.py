@@ -71,7 +71,7 @@ def check_only() -> int:
     return 0
 
 
-def run(numbers_spec: str) -> int:
+def run(numbers_spec: str, media: str = "carousel") -> int:
     load_dotenv()
     if (numbers_spec or "").strip().lower() in CHECK_WORDS:
         return check_only()
@@ -125,13 +125,25 @@ def run(numbers_spec: str) -> int:
     ok, fail = 0, 0
     for i, num in enumerate(targets):
         draft = by_number[num]
-        print(f"\n[{num}] {draft.get('series_title')} 올리는 중...", flush=True)
+        kind = "릴스" if media == "reels" else "카드"
+        print(f"\n[{num}] {draft.get('series_title')} {kind} 올리는 중...", flush=True)
         try:
-            result = publisher.publish_carousel(
-                image_urls=draft["image_urls"],
-                caption=draft["caption"],
-                alt_texts=draft.get("alt_texts"),
-            )
+            if media == "reels":
+                reels = draft.get("reels") or {}
+                video_url = reels.get("video_url") or ""
+                if not video_url:
+                    raise RuntimeError("릴스 영상이 없습니다. 먼저 '③ 청약 릴스 만들기'를 실행하세요.")
+                result = publisher.publish_reels(
+                    video_url=video_url,
+                    caption=draft["caption"],
+                    cover_url=reels.get("cover_url") or "",
+                )
+            else:
+                result = publisher.publish_carousel(
+                    image_urls=draft["image_urls"],
+                    caption=draft["caption"],
+                    alt_texts=draft.get("alt_texts"),
+                )
             media_id = str(result.get("published_media_id", ""))
             move_to_published(root, draft, media_id, "housing")
             ok += 1
@@ -158,9 +170,11 @@ def run(numbers_spec: str) -> int:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="청약 카드를 골라 인스타그램에 올리기")
-    parser.add_argument("--numbers", type=str, required=True, help="예: 1 / 1,3 / 1-2")
+    parser.add_argument("--numbers", type=str, required=True, help="예: 1 / 1,3 / 1-2 / 확인")
+    parser.add_argument("--media", type=str, default="carousel", choices=["carousel", "reels"],
+                        help="carousel=4컷 카드 / reels=9:16 릴스 영상")
     args = parser.parse_args()
-    sys.exit(run(args.numbers))
+    sys.exit(run(args.numbers, args.media))
 
 
 if __name__ == "__main__":
