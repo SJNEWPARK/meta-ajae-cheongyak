@@ -7,6 +7,12 @@ on:
         description: '올릴 번호 (저장소 첫 화면 목록의 번호, 예: 1 또는 1,3) · 토큰만 확인하려면 확인'
         required: true
         default: ''
+      media:
+        description: '어떤 형식으로 올릴까요? (릴스는 먼저 ③ 청약 릴스 만들기 필요)'
+        required: false
+        default: '4컷 카드'
+        type: choice
+        options: ['4컷 카드', '릴스 (9:16 영상)']
 
 permissions:
   contents: write
@@ -42,6 +48,7 @@ jobs:
           GITHUB_IMAGE_REPO: ${{ github.repository }}
           GITHUB_IMAGE_BRANCH: ${{ github.event.repository.default_branch || 'main' }}
           NUMBERS: ${{ github.event.inputs.numbers }}
+          MEDIA: ${{ github.event.inputs.media || '4컷 카드' }}
         run: |
           if [ -n "$ENV_FILE" ]; then
             printf '%s\n' "$ENV_FILE" | tr -d '\r' > .env
@@ -50,7 +57,9 @@ jobs:
             if [ -z "${!v}" ]; then unset "$v"; fi
           done
           unset ENV_FILE
-          python publish.py --numbers "$NUMBERS"
+          MEDIA_TYPE=carousel
+          case "$MEDIA" in *릴스*) MEDIA_TYPE=reels ;; esac
+          python publish.py --numbers "$NUMBERS" --media "$MEDIA_TYPE"
 
       - name: 올린 기록 저장하기
         if: always()
