@@ -1,9 +1,12 @@
 """메타아재 릴스(9:16 MP4) 렌더러 — 대본 JSON 하나로 나레이션·자막·캐릭터가 있는 영상을 만든다.
 
 구성 (1080×1920 / 30fps / H.264 + AAC)
-- 배경: 카드 사진(없으면 브랜드 그라데이션) Ken Burns 줌·팬, 장면 전환 크로스페이드
-- 상단: 2줄 대형 헤드라인 고정 (0.5초 만에 무슨 소식인지 보이게)
-- 중앙: 문장별 하이라이트 자막 (숫자 노란색)
+- 배경: 카드뉴스·사진(없으면 브랜드 그라데이션) Ken Burns 줌·팬, 장면 전환 크로스페이드
+  · 카드뉴스(4:5·1:1)는 화면 가운데에 **원본 선명도 그대로** 패널로 보여주고,
+    뒤 배경만 같은 색으로 흐리게 깐다 — 카드 안의 정보가 읽히게
+  · 사진은 흐리게 죽이지 않고 원본 선명도 유지, 글자 뒤에만 그라데이션 스크림
+- 상단: 2줄 대형 헤드라인 고정, 시작선 y=210 (인스타 상단 UI와 겹치지 않는 안전 여백)
+- 중앙/하단: 문장별 하이라이트 자막 (숫자 노란색). 헤드라인과 같은 말을 반복하는 자막은 건너뛴다
 - 하단: 문장별 메타아재 표정 (팝 등장 + 바운스), 진행 바, 출처
 - 소리: edge-tts 한국어 음성 → 문장 앞뒤 무음 제거 → 문장 사이 짧은 간격 → loudnorm
 
@@ -14,7 +17,7 @@
     {"text": "나레이션", "caption": ["자막1", "자막2"], "emotion": "surprised", "badge": "3억"}
   ],
   "backgrounds": ["cards/20261206/draft01_bg1.jpg"],
-  "background_blur": 0,          # 0이면 원본, 20~30이면 카드 이미지를 흐리게
+  "background_blur": 0,          # 사진 배경을 흐리게 할 때만 (0이면 원본). 카드뉴스는 자동 판별
   "credit": "자료: 연합뉴스 · 사진 CC BY-SA",
   "brand": "메타아재 · 1분 요약"
 }
@@ -36,6 +39,16 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 W, H, FPS = 1080, 1920, 30
 YELLOW = (255, 209, 64)
+
+# ── 화면 배치 ────────────────────────────────────────────────────────────
+SAFE_TOP = 210          # 제목 시작선: 인스타 릴스 상단 프로필·UI와 겹치지 않게
+PANEL_MAX_W = 960       # 카드뉴스 슬라이드 최대 폭(선명하게 보여주는 영역)
+PANEL_RADIUS = 26
+PANEL_PAD = 26          # 그림자 여백
+CAP_RESERVE = 232       # 자막 상자 두 줄을 남겨둘 높이
+CARD_MIN_RATIO, CARD_MAX_RATIO = 0.72, 1.08   # 4:5(0.8)~1:1이면 카드뉴스로 본다
+CAP_BOTTOM_PHOTO, CAP_PT_PHOTO = 1312, 66
+CAP_BOTTOM_CARD, CAP_PT_CARD = 1726, 54
 WHITE = (255, 255, 255)
 EMOTIONS = ("surprised", "thinking", "serious", "angry", "worried", "happy", "smile", "sad")
 # 폰트에 없는 단위 글자는 화면에서 읽히는 형태로 바꿔 그린다 (나레이션·원문은 그대로 둠)
@@ -419,16 +432,33 @@ class _ReelRenderer:
         self.frames = int(math.ceil(self.total * FPS))
 
         self.bg_canvas = (1400, 2489)
-        self.bgs = self._load_backgrounds()
+        self.raw_bgs = self._open_backgrounds()
+        self.card_mode = sum(1 for _, k in self.raw_bgs if k == "card") * 2 > len(self.raw_bgs)
+        self.bgs = self._prep_backdrops()
         self.overlay = self._build_overlay()
-        self.chars = {name: self._load_char(name) for name in EMOTIONS}
+        # 카드뉴스는 카드 안에 이미 메타아재가 그려져 있어 캐릭터를 한 번 더 얹지 않는다
+        self.chars = {} if self.card_mode else {name: self._load_char(name) for name in EMOTIONS}
         self._measure_headline()
-        self.f_cap_pt = 66
+        self.cap_bottom = CAP_BOTTOM_CARD if self.card_mode else CAP_BOTTOM_PHOTO
+        self.cap_pt = CAP_PT_CARD if self.card_mode else CAP_PT_PHOTO
+        # 제목과 자막 사이에 들어가는 가장 큰 카드 크기 — 4:5는 꽉 차고 1:1은 위아래 여백 반반
+        self.band_top = self.head_y + self.head_h + 26
+        self.band_bottom = self.cap_bottom - CAP_RESERVE
+        self.band_h = max(240, self.band_bottom - self.band_top)
+        first, _kind = self.raw_bgs[0]
+        self.panel_ar = first.width / max(1, first.height)
+        self.panel_w = int(min(PANEL_MAX_W, self.band_h * self.panel_ar))
+        self.panels, self.panel_tops = self._make_panels() if self.card_mode else ([], [])
 
     # ── 준비 ────────────────────────────────────────────────────────────
-    def _load_backgrounds(self) -> list[Image.Image]:
-        blur = int(self.script.get("background_blur") or 0)
-        out: list[Image.Image] = []
+    def _open_backgrounds(self) -> list[tuple[Image.Image, str]]:
+        """배경 원본을 열어 카드뉴스(card)인지 사진(photo)인지 구분한다.
+
+        카드뉴스는 우리가 만드는 4:5·1:1 PNG, 사진은 보통 촬영본 JPG다.
+        (대본에 "background_kind": "card"|"photo"가 있으면 그 값을 따른다.)
+        """
+        forced = str(self.script.get("background_kind") or "").strip().lower()
+        out: list[tuple[Image.Image, str]] = []
         for rel in self.script.get("backgrounds", [])[:3]:
             path = Path(rel)
             if not path.is_absolute():
@@ -439,15 +469,61 @@ class _ReelRenderer:
                 im = Image.open(path).convert("RGB")
             except Exception:
                 continue
-            im = _cover_crop(im, *self.bg_canvas)
-            if blur:
-                im = im.filter(ImageFilter.GaussianBlur(blur))
-                im = ImageEnhance.Brightness(im).enhance(0.55)
-                im = ImageEnhance.Color(im).enhance(0.8)
-            out.append(im)
+            ratio = im.width / max(1, im.height)
+            kind = "card" if CARD_MIN_RATIO <= ratio <= CARD_MAX_RATIO and path.suffix.lower() == ".png" else "photo"
+            if forced in ("card", "photo"):
+                kind = forced
+            out.append((im, kind))
         if not out:
-            out = [_brand_gradient()]
+            out = [(_brand_gradient(), "photo")]
         return out
+
+    def _prep_backdrops(self) -> list[Image.Image]:
+        """영상 뒤에 까는 배경. 카드뉴스는 정보가 읽히도록 아주 흐리게만 깔고,
+        사진은 원본 선명도를 살린다(어둡게 덮는 딤 없음 — 스크림은 overlay가 담당)."""
+        explicit = int(self.script.get("background_blur") or 0)
+        out: list[Image.Image] = []
+        for im, kind in self.raw_bgs:
+            base = _cover_crop(im, *self.bg_canvas)
+            if kind == "card":
+                base = base.filter(ImageFilter.GaussianBlur(80))
+                # 브랜드 남색을 섞어 카드 색과 이어지게 (디테일은 남기지 않는다)
+                base = Image.blend(base, _cover_crop(_brand_gradient(), *self.bg_canvas), 0.5)
+                base = ImageEnhance.Brightness(base).enhance(0.62)
+            elif explicit:
+                base = base.filter(ImageFilter.GaussianBlur(explicit))
+                base = ImageEnhance.Brightness(base).enhance(0.92)
+            out.append(base)
+        return out
+
+    def _make_panels(self) -> tuple[list[Image.Image], list[int]]:
+        """카드뉴스 슬라이드(원본 선명도) — 둥근 모서리·테두리·그림자를 미리 합성해 둔다."""
+        panels: list[Image.Image] = []
+        tops: list[int] = []
+        for im, _kind in self.raw_bgs:
+            pw = self.panel_w
+            ph = int(round(pw * im.height / max(1, im.width)))
+            card = _cover_crop(im, pw, ph)
+            mask = Image.new("L", (pw, ph), 0)
+            ImageDraw.Draw(mask).rounded_rectangle([0, 0, pw - 1, ph - 1], radius=PANEL_RADIUS, fill=255)
+
+            asset = Image.new("RGBA", (W, ph + PANEL_PAD * 2), (0, 0, 0, 0))
+            shadow = Image.new("RGBA", asset.size, (0, 0, 0, 0))
+            x0 = (W - pw) // 2
+            ImageDraw.Draw(shadow).rounded_rectangle(
+                [x0, PANEL_PAD + 8, x0 + pw, PANEL_PAD + ph + 14], radius=PANEL_RADIUS, fill=(0, 0, 0, 150)
+            )
+            asset = Image.alpha_composite(asset, shadow.filter(ImageFilter.GaussianBlur(18)))
+
+            face = Image.new("RGBA", (pw, ph), (0, 0, 0, 0))
+            face.paste(card, (0, 0), mask)
+            ImageDraw.Draw(face).rounded_rectangle(
+                [0, 0, pw - 1, ph - 1], radius=PANEL_RADIUS, outline=(255, 255, 255, 58), width=2
+            )
+            asset.alpha_composite(face, (x0, PANEL_PAD))
+            panels.append(asset)
+            tops.append(max(0, self.band_top + (self.band_h - ph) // 2 - PANEL_PAD))
+        return panels, tops
 
     def _load_char(self, name: str) -> Image.Image | None:
         path = AJAE_DIR / f"{name}.png"
@@ -461,13 +537,17 @@ class _ReelRenderer:
         return im.resize((width, int(im.height * r)), Image.LANCZOS)
 
     def _build_overlay(self) -> Image.Image:
+        """글자 뒤 그라데이션 스크림만. 화면 전체를 덮는 딤은 두지 않는다."""
         ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         d = ImageDraw.Draw(ov)
-        for (y0, y1, a0, a1) in [(0, 560, 220, 0), (1150, 1920, 0, 235)]:
+        if self.card_mode:
+            stops = [(0, 430, 130, 0), (1330, 1920, 0, 165)]
+        else:
+            stops = [(0, 560, 185, 0), (1150, 1920, 0, 205)]
+        for (y0, y1, a0, a1) in stops:
             for y in range(y0, y1):
                 k = (y - y0) / max(1, (y1 - y0))
                 d.line([(0, y), (W, y)], fill=(0, 0, 0, int(a0 + (a1 - a0) * k)))
-        d.rectangle([0, 0, W, H], fill=(6, 8, 20, 50))
         return ov
 
     def _measure_headline(self) -> None:
@@ -487,7 +567,7 @@ class _ReelRenderer:
         self.head_w = min(W - 72, int(max(widths) + 92)) if widths else W - 72
         self.head_h = 24 + sum(int(self.head_fonts[i].size * 1.32) for i in range(len(lines))) + 26
         self.head_x = (W - self.head_w) / 2
-        self.head_y = 150
+        self.head_y = SAFE_TOP
 
     # ── 배경 ────────────────────────────────────────────────────────────
     def _kenburns(self, base: Image.Image, t: float, t0: float, t1: float,
@@ -503,25 +583,46 @@ class _ReelRenderer:
         box = (cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2)
         return base.resize((W, H), Image.BICUBIC, box=box)
 
-    def _background(self, t: float) -> Image.Image:
-        bgs = self.bgs
-        if len(bgs) == 1:
-            return self._kenburns(bgs[0], t, 0, self.total, 1.03, 1.16, -0.12, 0.14, -0.04, 0.16)
-        # 장면 수에 맞춰 배경을 나눠 쓰고, 문장 시작 0.3초 전에 크로스페이드
-        seg = max(1, self.n // len(bgs))
-        idx = min(len(bgs) - 1, max(0, self._scene_at(t) // seg))
+    def _bg_state(self, t: float) -> tuple[int, int, float]:
+        """지금 장면의 배경 번호와, 전환 중이면 (이전 번호, 섞는 비율 k)."""
+        if len(self.bgs) == 1:
+            return 0, 0, 1.0
+        # 장면 수에 맞춰 배경을 나눠 쓰고, 문장 시작 0.3초 전부터 크로스페이드
         xf = 0.30
-        start = self.starts[idx] - xf if idx > 0 else 0.0
+        seg = max(1, self.n // len(self.bgs))
+        si = self._scene_at(t + xf)          # 곧 시작할 장면까지 미리 본다
+        idx = min(len(self.bgs) - 1, max(0, si // seg))
         if idx == 0 or t >= self.starts[idx]:
-            return self._kenburns(bgs[idx], t, start, self.ends[-1], 1.03 + 0.01 * idx, 1.15, -0.12, 0.14, -0.04, 0.16)
-        prev = bgs[idx - 1]
-        a = self._kenburns(prev, t, self.starts[idx - 1], self.ends[idx - 1], 1.06, 1.12, -0.10, 0.10, -0.02, 0.10)
-        b = self._kenburns(bgs[idx], t, start, self.ends[-1], 1.04, 1.14, -0.12, 0.14, -0.04, 0.16)
+            return idx, idx, 1.0
         k = (t - (self.starts[idx] - xf)) / xf
         k = max(0.0, min(1.0, k))
         k = k * k * (3 - 2 * k)
-        img = Image.blend(a, b, k)
-        return ImageEnhance.Brightness(img).enhance(1.0 - 0.22 * math.sin(math.pi * k))
+        return idx, idx - 1, k
+
+    def _background(self, t: float) -> Image.Image:
+        idx, prev, k = self._bg_state(t)
+        if len(self.bgs) == 1:
+            return self._kenburns(self.bgs[0], t, 0, self.total, 1.03, 1.16, -0.12, 0.14, -0.04, 0.16)
+        if k >= 1.0:
+            start = self.starts[idx] - 0.30 if idx > 0 else 0.0
+            return self._kenburns(self.bgs[idx], t, start, self.ends[-1],
+                                  1.03 + 0.01 * idx, 1.15, -0.12, 0.14, -0.04, 0.16)
+        a = self._kenburns(self.bgs[prev], t, self.starts[prev], self.ends[prev],
+                           1.06, 1.12, -0.10, 0.10, -0.02, 0.10)
+        b = self._kenburns(self.bgs[idx], t, self.starts[idx] - 0.30, self.ends[-1],
+                           1.04, 1.14, -0.12, 0.14, -0.04, 0.16)
+        return Image.blend(a, b, k)
+
+    def _panel(self, t: float) -> tuple[Image.Image, int] | None:
+        """선명한 카드뉴스 슬라이드 (카드 모드가 아니면 None). 장면이 바뀔 때 깔끔하게 교체한다.
+
+        두 장을 겹쳐 섞으면 글자가 겹쳐 보여서, 카드는 자막 시작 시점에 바로 바꾼다.
+        """
+        if not self.panels:
+            return None
+        seg = max(1, self.n // len(self.panels))
+        idx = min(len(self.panels) - 1, max(0, self._scene_at(t) // seg))
+        return self.panels[idx], self.panel_tops[idx]
 
     def _scene_at(self, t: float) -> int:
         i = 0
@@ -537,11 +638,10 @@ class _ReelRenderer:
     # ── 한 프레임 ──────────────────────────────────────────────────────
     def frame(self, t: float) -> Image.Image:
         frame = self._background(t).convert("RGBA")
-        if int(self.script.get("background_blur") or 0) >= 10:
-            # 흐린 카드 배경은 브랜드 남색으로 한 번 덮어 글자가 잘 읽히게 한다
-            frame = ImageEnhance.Brightness(frame).enhance(0.7)
-            frame = Image.alpha_composite(frame, Image.new("RGBA", (W, H), (12, 10, 28, 110)))
         frame = Image.alpha_composite(frame, self.overlay)
+        panel = self._panel(t)
+        if panel is not None:
+            frame.alpha_composite(panel[0], (0, panel[1]))
         layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         d = ImageDraw.Draw(layer)
         si = self._scene_at(t)
@@ -549,17 +649,7 @@ class _ReelRenderer:
         local = t - s0
         app = _ease_out(local / 0.28)
 
-        # 브랜드
-        f_brand = _load_font(32)
-        f_small = _load_font(23)
-        d.ellipse([58, 88, 82, 112], fill=YELLOW + (255,))
-        d.text((96, 80), "메타아재", font=f_brand, fill=WHITE + (250,),
-               stroke_width=1, stroke_fill=(0, 0, 0, 120))
-        btw = f_brand.getlength("메타아재")
-        d.text((96 + btw + 14, 88), "1분 요약", font=f_small, fill=YELLOW + (245,),
-               stroke_width=1, stroke_fill=(0, 0, 0, 100))
-
-        # 상단 고정 헤드라인
+        # 상단 고정 헤드라인 (인스타 상단 UI 아래 안전 여백부터)
         hin = _ease_out(t / 0.30)
         hy = self.head_y + int((1 - hin) * -14)
         ha = int(255 * hin)
@@ -575,9 +665,16 @@ class _ReelRenderer:
             self._draw_line(d, self.head_x + 46, y + 2, line, font, self.head_sizes[i], WHITE + (ha,))
             y += int(font.size * 1.32)
 
-        # 중앙 자막 (긴 줄은 장면마다 그 프레임에서만 글자를 줄인다)
+        # 문장 자막 (헤드라인과 같은 말을 되풀이하는 장면은 자막을 건너뛴다)
         lines = self.sc[si]["caption"]
-        cap_pt = 66
+        if _repeats_headline(lines, self.script["headline"]):
+            lines = []
+        badge = self.sc[si]["badge"]
+        if self.card_mode:   # 카드에 이미 라벨이 있어 배지를 겹치지 않는다
+            badge = ""
+        if badge and _is_part_of(badge, self.script["headline"]):
+            badge = ""
+        cap_pt = self.cap_pt
         font = _load_font(cap_pt)
         while lines and max(_text_length(x, font, cap_pt) for x in lines) > W - 170 and cap_pt > 40:
             cap_pt -= 4
@@ -585,26 +682,26 @@ class _ReelRenderer:
         lh = int(cap_pt * 1.3)
         pad_x, pad_y = 46, 34
         widths = [_text_length(x, font, cap_pt) for x in lines]
-        box_w = min(W - 72, max(widths) + pad_x * 2)
+        box_w = min(W - 72, max(widths) + pad_x * 2) if lines else 0
         box_h = lh * len(lines) + pad_y * 2 - 6
         box_x = (W - box_w) / 2
-        cap_bottom = 1312
+        cap_bottom = self.cap_bottom
         box_y = cap_bottom - box_h + (1 - app) * 26
-        d.rounded_rectangle([box_x, box_y, box_x + box_w, box_y + box_h], radius=30, fill=(6, 7, 12, 247))
-        d.rounded_rectangle([box_x, box_y, box_x + box_w, box_y + box_h], radius=30,
-                            outline=(255, 255, 255, 34), width=2)
-        for li, line in enumerate(lines):
-            parts = _split_highlight(line)
-            lw = _text_width(parts, font, cap_pt)
-            _draw_parts(d, (W - lw) / 2, box_y + pad_y + li * lh - 4, parts, font, cap_pt)
+        if lines:
+            d.rounded_rectangle([box_x, box_y, box_x + box_w, box_y + box_h], radius=30, fill=(6, 7, 12, 247))
+            d.rounded_rectangle([box_x, box_y, box_x + box_w, box_y + box_h], radius=30,
+                                outline=(255, 255, 255, 34), width=2)
+            for li, line in enumerate(lines):
+                parts = _split_highlight(line)
+                lw = _text_width(parts, font, cap_pt)
+                _draw_parts(d, (W - lw) / 2, box_y + pad_y + li * lh - 4, parts, font, cap_pt)
 
         # 배지 (자막 위 작은 노란 라벨)
-        badge = self.sc[si]["badge"]
         if badge:
             bfont = _load_font(30)
             bw = _text_length(badge, bfont, 30) + 34
             bx = (W - bw) / 2
-            by = box_y - 56 + (1 - app) * 20
+            by = (box_y if lines else cap_bottom) - 56 + (1 - app) * 20
             d.rounded_rectangle([bx, by, bx + bw, by + 44], radius=22, fill=YELLOW + (240,))
             self._draw_line(d, bx + 17, by + 5, badge, bfont, 30, (17, 24, 39, 255))
 
@@ -638,6 +735,31 @@ class _ReelRenderer:
         if fade > 0:
             frame = Image.alpha_composite(frame, Image.new("RGBA", (W, H), (0, 0, 0, int(255 * fade))))
         return frame.convert("RGB")
+
+
+def _plain(text: str) -> str:
+    """비교용: 띄어쓰기·문장부호를 지운 글자만."""
+    return re.sub(r"[^0-9A-Za-z가-힣]", "", str(text or ""))
+
+
+def _is_part_of(text: str, lines: list[str]) -> bool:
+    """짧은 쪽이 긴 쪽에 그대로 들어 있으면 같은 말로 본다."""
+    a = _plain(text)
+    b = _plain("".join(lines))
+    return bool(a) and len(a) >= 2 and a in b
+
+
+def _repeats_headline(caption: list[str], headline: list[str]) -> bool:
+    """자막이 상단 헤드라인과 같은 말을 되풀이하면 True (같은 내용을 두 번 보여주지 않는다)."""
+    parts = [_plain(x) for x in caption if _plain(x)]
+    head = _plain("".join(headline))
+    if not parts or not head:
+        return False
+    if _plain("".join(caption)) == head:
+        return True
+    if not all(p in head for p in parts):
+        return False
+    return sum(len(p) for p in parts) >= len(head) * 0.55
 
 
 def _split_highlight(line: str) -> list[tuple[str, tuple[int, int, int]]]:
