@@ -47,5 +47,72 @@
   ],
   "created_at": "2026-12-06T12:23:24+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 1
+  "number": 1,
+  "reels": {
+    "headline": [
+      "시흥장현 퍼스트베뉴",
+      "불법행위 재공급 청약 나와요"
+    ],
+    "sentences": [
+      {
+        "text": "불법행위로 나온 경기 시흥시 e편한세상 시흥장현 퍼스트베뉴 재공급 공고입니다.",
+        "emotion": "serious",
+        "caption": [
+          "불법행위 재공급",
+          "시흥장현 퍼스트베뉴"
+        ],
+        "badge": "불법행위 재공급"
+      },
+      {
+        "text": "분양가는 84제곱미터 기준 최고 4억 6천만 원이고 잔금대출은 최대 3억 2천만 원까지 가능해요.",
+        "emotion": "thinking",
+        "caption": [
+          "최고 4.6억",
+          "대출 최대 3.2억"
+        ],
+        "badge": "분양가"
+      },
+      {
+        "text": "경기도 시흥시에 거주하는 성년 무주택 세대구성원이라면 신청할 수 있습니다.",
+        "emotion": "smile",
+        "caption": [
+          "시흥시 거주",
+          "성년 무주택자"
+        ],
+        "badge": "신청자격"
+      },
+      {
+        "text": "접수일은 12월 7일 월요일이며 같은 날 발표하는 다른 단지와 중복 청약은 안 돼요.",
+        "emotion": "surprised",
+        "caption": [
+          "접수 12.7(월)",
+          "중복 청약 주의"
+        ],
+        "badge": "일정"
+      },
+      {
+        "text": "전매 제한 3년과 실거주 의무 3년 그리고 재당첨 제한 10년이 있으니 꼭 확인하세요.",
+        "emotion": "worried",
+        "caption": [
+          "전매·실거주 3년",
+          "재당첨 10년"
+        ],
+        "badge": "주의사항"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026930049-2026930049/1.png",
+      "cards/applyhome-2026930049-2026930049/2.png",
+      "cards/applyhome-2026930049-2026930049/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261206/draft01.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261206/draft01.mp4",
+    "cover_path": "reels/20261206/draft01_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261206/draft01_cover.jpg",
+    "duration": 26.69,
+    "rendered_at": "2026-12-06T22:22:55+09:00"
+  }
 }

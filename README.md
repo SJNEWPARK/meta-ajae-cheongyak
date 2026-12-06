@@ -9,7 +9,9 @@
 
 1. 위쪽 **[Actions](https://github.com/SJNEWPARK/meta-ajae-cheongyak/actions)** → 왼쪽 **② 청약 카드 인스타 올리기**
 2. 오른쪽 **Run workflow** → 올릴 **번호** 입력 (예: `1` 또는 `1,3` — 한 번에 2개까지, 하루 2~3개 권장)
-3. 초록색 **Run workflow** 클릭
+3. **올릴 형식**에서 `4컷 카드` 또는 `릴스 (9:16 영상)` 선택 (릴스는 먼저 ③ 청약 릴스 만들기)
+   - Actions에 ③ 청약 릴스 만들기가 안 보이면 `program/workflows/README.md` 참고
+4. 초록색 **Run workflow** 클릭
 
 > 인스타가 막지 않도록 한 번에 2개까지만, 5분 간격으로 올립니다. 최근 24시간 동안 뉴스를 포함해 5개를 올렸으면 멈춥니다.
 > 번호 대신 `확인` 을 넣으면 아무것도 올리지 않고 토큰 상태와 최근 올린 개수만 보여 줍니다.
@@ -18,7 +20,7 @@
 
 ---
 
-## 오늘의 카드 (2026-12-06 12:25 기준)
+## 오늘의 카드 (2026-12-06 22:22 기준)
 
 **6세트**가 올리기를 기다리고 있습니다.
 
@@ -39,6 +41,19 @@
 <img src="cards/applyhome-2026930049-2026930049/3.png" width="180">
 <img src="cards/applyhome-2026930049-2026930049/4.png" width="180">
 </p>
+
+▶ [릴스 27초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261206/draft01.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261206/draft01_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 시흥장현 퍼스트베뉴 / 불법행위 재공급 청약 나와요
+- 1. 불법행위로 나온 경기 시흥시 e편한세상 시흥장현 퍼스트베뉴 재공급 공고입니다.  _(자막: 불법행위 재공급 / 시흥장현 퍼스트베뉴 · 표정: `serious`)_
+- 2. 분양가는 84제곱미터 기준 최고 4억 6천만 원이고 잔금대출은 최대 3억 2천만 원까지 가능해요.  _(자막: 최고 4.6억 / 대출 최대 3.2억 · 표정: `thinking`)_
+- 3. 경기도 시흥시에 거주하는 성년 무주택 세대구성원이라면 신청할 수 있습니다.  _(자막: 시흥시 거주 / 성년 무주택자 · 표정: `smile`)_
+- 4. 접수일은 12월 7일 월요일이며 같은 날 발표하는 다른 단지와 중복 청약은 안 돼요.  _(자막: 접수 12.7(월) / 중복 청약 주의 · 표정: `surprised`)_
+- 5. 전매 제한 3년과 실거주 의무 3년 그리고 재당첨 제한 10년이 있으니 꼭 확인하세요.  _(자막: 전매·실거주 3년 / 재당첨 10년 · 표정: `worried`)_
+
+</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
