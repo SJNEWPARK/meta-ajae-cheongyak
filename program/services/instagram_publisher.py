@@ -305,6 +305,87 @@ class InstagramPublisher:
             "image_count": len(image_urls),
         }
 
+
+    def _wait_for_video_ready(self, container_id: str, timeout_sec: int = 300) -> None:
+        """릴스 영상 컨테이너는 처리에 시간이 걸린다. FINISHED가 될 때까지 기다린다."""
+        url = f"{self.api_base}/{container_id}"
+        deadline = time.time() + timeout_sec
+        while time.time() < deadline:
+            resp = requests.get(
+                url,
+                params={"fields": "status_code,status", "access_token": self.access_token},
+                timeout=20,
+            )
+            if resp.ok:
+                data = resp.json()
+                status = data.get("status_code")
+                if status in ("FINISHED", None):
+                    return
+                if status in ("ERROR", "EXPIRED"):
+                    raise RuntimeError(
+                        f"영상 처리 실패(id={container_id}): {data.get('status') or status}. "
+                        "MP4 규격(9:16·H.264·AAC·90초 이내)과 공개 주소를 확인하세요."
+                    )
+            time.sleep(5)
+        raise RuntimeError(
+            f"영상 처리가 {timeout_sec}초 안에 끝나지 않았습니다(id={container_id}). "
+            "인스타가 영상 주소를 못 가져왔을 수 있으니 잠시 뒤 다시 시도하세요."
+        )
+
+    def publish_reels(
+        self,
+        video_url: str,
+        caption: str,
+        cover_url: str = "",
+        share_to_feed: bool = True,
+        timeout_sec: int = 300,
+    ) -> dict[str, Any]:
+        """공개 MP4 주소 하나를 인스타그램 릴스(REELS)로 발행한다."""
+        self._validate_credentials()
+        if not str(video_url).startswith("https://"):
+            raise ValueError("릴스 영상은 https로 열리는 공개 주소여야 합니다 (GitHub raw 주소).")
+
+        payload: dict[str, Any] = {
+            "media_type": "REELS",
+            "video_url": video_url,
+            "caption": caption,
+            "share_to_feed": "true" if share_to_feed else "false",
+            "access_token": self.access_token,
+        }
+        if cover_url and str(cover_url).startswith("https://"):
+            payload["cover_url"] = cover_url
+
+        resp = requests.post(f"{self.api_base}/{self.ig_user_id}/media", data=payload, timeout=60)
+        if not resp.ok:
+            data = _safe_json(resp)
+            message = f"릴스 컨테이너 생성 실패: {explain_meta_error(data)}"
+            if is_block_error(data):
+                raise PublishBlocked(message)
+            raise RuntimeError(message)
+        container_id = str(resp.json()["id"])
+
+        self._wait_for_video_ready(container_id, timeout_sec=timeout_sec)
+
+        publish_resp = requests.post(
+            f"{self.api_base}/{self.ig_user_id}/media_publish",
+            data={"creation_id": container_id, "access_token": self.access_token},
+            timeout=60,
+        )
+        if not publish_resp.ok:
+            data = _safe_json(publish_resp)
+            # 실제로는 올라가 있었는데 오류를 돌려주는 경우 → 중복 게시를 막는다
+            media_id = self.find_recent_post(caption)
+            if media_id:
+                return {"published_media_id": media_id, "container_id": container_id,
+                        "note": "오류 응답이 왔지만 실제로는 올라가 있었어요", "media_type": "REELS"}
+            message = f"인스타그램 릴스 발행 실패: {explain_meta_error(data)}"
+            if is_block_error(data):
+                raise PublishBlocked(message)
+            raise RuntimeError(message)
+
+        return {"published_media_id": publish_resp.json().get("id"), "container_id": container_id,
+                "media_type": "REELS"}
+
     def find_recent_post(self, caption: str, within_min: int = 15) -> str:
         """방금 올린 글(같은 캡션)이 최근 게시물에 있으면 그 ID를 돌려준다."""
         head = " ".join((caption or "").split())[:60]
