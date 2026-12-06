@@ -18,14 +18,14 @@
 
 ---
 
-## 오늘의 카드 (2026-12-05 12:48 기준)
+## 오늘의 카드 (2026-12-06 12:25 기준)
 
 **6세트**가 올리기를 기다리고 있습니다.
 
 ### 1. [불법행위 재공급] 경기 시흥시 e편한세상 시흥장현 퍼스트베뉴
 
-- 접수 12.7(월) · 접수 D-2 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930049&pblancNo=2026930049)
-- 84㎡ 최고 4.6억 · 주변 매매 중위 6억 (635건) (-23% 수준)
+- 접수 12.7(월) · 접수 D-1 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930049&pblancNo=2026930049)
+- 84㎡ 최고 4.6억 · 주변 매매 중위 6억 (634건) (-23% 수준)
 - 잔금대출 최대 3.2억(LTV 70%) → 필요 현금 약 1.4억
 - 전매 3년 · 실거주 3년 · 재당첨 10년
 - 성년 무주택 세대구성원 · 경기도 시흥시 거주자
@@ -46,7 +46,7 @@
 [불법행위 재공급] 경기 시흥시 e편한세상 시흥장현 퍼스트베뉴
 
 📅 접수 12.7(월) · 발표 12.10(목)
-💰 84㎡ 최고 4.6억 / 주변 매매 중위 6억 (635건) (-23% 수준)
+💰 84㎡ 최고 4.6억 / 주변 매매 중위 6억 (634건) (-23% 수준)
 🏦 잔금대출 최대 3.2억(LTV 70%) → 필요 현금 약 1.4억
 🔒 전매 3년 · 실거주 3년 · 재당첨 10년
 ✅ 성년 무주택 세대구성원 · 경기도 시흥시 거주자
@@ -68,7 +68,7 @@
 
 ### 2. [무순위 줍줍] 경기 화성시 동탄구 반송동 아크메르 동탄 95
 
-- 접수 12.7(월) · 접수 D-2 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910312&pblancNo=2026910312)
+- 접수 12.7(월) · 접수 D-1 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910312&pblancNo=2026910312)
 - 85㎡ 최고 17.2억 · 주변 매매 중위 10억 (91건) (+72% 수준)
 - 잔금대출 최대 4억(LTV 40%) → 필요 현금 약 13.2억
 - 전매 3년 · 실거주 없음 · 재당첨 10년
@@ -111,7 +111,7 @@
 
 ### 3. [무순위 줍줍] 경기 화성시 동탄구 반송동 아크메르 동탄 99
 
-- 접수 12.7(월) · 접수 D-2 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910313&pblancNo=2026910313)
+- 접수 12.7(월) · 접수 D-1 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910313&pblancNo=2026910313)
 - 84㎡ 최고 17.1억 · 주변 매매 중위 10억 (91건) (+71% 수준)
 - 잔금대출 최대 4억(LTV 40%) → 필요 현금 약 13.1억
 - 전매 3년 · 실거주 없음 · 재당첨 10년
@@ -154,7 +154,7 @@
 
 ### 4. [무순위 줍줍] 경기 화성시 만세구 향남읍 화성 향남 롯데캐슬 시그니처
 
-- 접수 12.8(화) · 접수 D-3 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910308&pblancNo=2026910308)
+- 접수 12.8(화) · 접수 D-2 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910308&pblancNo=2026910308)
 - 84㎡ 최고 5.4억 · 주변 매매 중위 5억 (139건) (+8% 수준)
 - 잔금대출 최대 3.8억(LTV 70%) → 필요 현금 약 1.6억
 - 전매 6개월 · 실거주 없음 · 재당첨 없음
@@ -193,7 +193,7 @@
 
 ### 5. [무순위 줍줍] 인천 계양구 동양동 계양신도시 카이브 유보라(AC3BL)
 
-- 접수 12.9(수) · 접수 D-4 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910310&pblancNo=2026910310)
+- 접수 12.9(수) · 접수 D-3 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910310&pblancNo=2026910310)
 - 84㎡ 최고 8.3억 · 주변 매매 중위 4.2억 (8건) (+96% 수준)
 - 잔금대출 최대 5.8억(LTV 70%) → 필요 현금 약 2.5억
 - 전매 3년 · 실거주 없음 · 재당첨 없음
@@ -236,7 +236,7 @@
 
 ### 6. [공공분양] 경기 화성시 병점구 진안동 병점복합타운 주복1블록 공공분양
 
-- 접수 12.7(월)~12.10(목) · 접수 D-2 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611)
+- 접수 12.7(월)~12.10(목) · 접수 D-1 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611)
 - 84㎡ 최고 6.9억 · 주변 매매 중위 3.5억 (40건) (+96% 수준)
 - 잔금대출 최대 4.8억(LTV 70%) → 필요 현금 약 2.1억
 - 전매 6개월 · 실거주 2~3년 · 재당첨 10년
