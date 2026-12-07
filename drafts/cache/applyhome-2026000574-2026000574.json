@@ -1,0 +1,48 @@
+{
+  "address": "인천광역시 연수구 송도동 544",
+  "total_households": 592,
+  "supply_count": 592,
+  "payment": {
+    "contract_pct": 5,
+    "middle_pct": 60,
+    "balance_pct": 35,
+    "middle_count": 6
+  },
+  "middle_loan": {
+    "group_loan": null,
+    "interest": null,
+    "note": null
+  },
+  "resale_limit": "6개월",
+  "residence_duty": "없음",
+  "rewin_limit": "없음",
+  "residence_requirement": "인천광역시 계속 거주자 50% 우선공급",
+  "who": null,
+  "income_asset": "월평균소득 100%~160% 이하·자산 3억 3,100만원",
+  "layout": {
+    "bay": null,
+    "type": null,
+    "note": null
+  },
+  "rents": [],
+  "lease_term": null,
+  "conversion": null,
+  "schedule": {
+    "announce": "2026-11-27",
+    "receipt_start": "2026-12-07",
+    "receipt_end": "2026-12-09",
+    "docs": "2026-12-15",
+    "winner": "2026-12-15",
+    "contract_start": "2026-12-27",
+    "contract_end": "2030-01",
+    "move_in": "2030-01"
+  },
+  "highlights": [
+    "비규제지역, 분양가상한제 미적용",
+    "전매제한 6개월",
+    "입주예정 2030년 1월"
+  ],
+  "_model": "gemini-3.5-flash-lite",
+  "_source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000574&pblancNo=2026000574&atchmnflSeqNo=2014088&atchmnflSn=8",
+  "_hash": "0f8a52c1c919"
+}

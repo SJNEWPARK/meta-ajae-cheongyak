@@ -20,13 +20,13 @@
 
 ---
 
-## 오늘의 카드 (2026-12-06 22:27 기준)
+## 오늘의 카드 (2026-12-07 12:45 기준)
 
-**5세트**가 올리기를 기다리고 있습니다.
+**6세트**가 올리기를 기다리고 있습니다.
 
-### 2. [무순위 줍줍] 경기 화성시 동탄구 반송동 아크메르 동탄 95
+### 1. [무순위 줍줍] 경기 화성시 동탄구 반송동 아크메르 동탄 95
 
-- 접수 12.7(월) · 접수 D-1 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910312&pblancNo=2026910312)
+- 접수 12.7(월) · 오늘 마감 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910312&pblancNo=2026910312)
 - 85㎡ 최고 17.2억 · 주변 매매 중위 10억 (91건) (+72% 수준)
 - 잔금대출 최대 4억(LTV 40%) → 필요 현금 약 13.2억
 - 전매 3년 · 실거주 없음 · 재당첨 10년
@@ -67,9 +67,9 @@
 
 ---
 
-### 3. [무순위 줍줍] 경기 화성시 동탄구 반송동 아크메르 동탄 99
+### 2. [무순위 줍줍] 경기 화성시 동탄구 반송동 아크메르 동탄 99
 
-- 접수 12.7(월) · 접수 D-1 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910313&pblancNo=2026910313)
+- 접수 12.7(월) · 오늘 마감 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910313&pblancNo=2026910313)
 - 84㎡ 최고 17.1억 · 주변 매매 중위 10억 (91건) (+71% 수준)
 - 잔금대출 최대 4억(LTV 40%) → 필요 현금 약 13.1억
 - 전매 3년 · 실거주 없음 · 재당첨 10년
@@ -110,9 +110,9 @@
 
 ---
 
-### 4. [무순위 줍줍] 경기 화성시 만세구 향남읍 화성 향남 롯데캐슬 시그니처
+### 3. [무순위 줍줍] 경기 화성시 만세구 향남읍 화성 향남 롯데캐슬 시그니처
 
-- 접수 12.8(화) · 접수 D-2 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910308&pblancNo=2026910308)
+- 접수 12.8(화) · 접수 D-1 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910308&pblancNo=2026910308)
 - 84㎡ 최고 5.4억 · 주변 매매 중위 5억 (139건) (+8% 수준)
 - 잔금대출 최대 3.8억(LTV 70%) → 필요 현금 약 1.6억
 - 전매 6개월 · 실거주 없음 · 재당첨 없음
@@ -149,9 +149,9 @@
 
 ---
 
-### 5. [무순위 줍줍] 인천 계양구 동양동 계양신도시 카이브 유보라(AC3BL)
+### 4. [무순위 줍줍] 인천 계양구 동양동 계양신도시 카이브 유보라(AC3BL)
 
-- 접수 12.9(수) · 접수 D-3 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910310&pblancNo=2026910310)
+- 접수 12.9(수) · 접수 D-2 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910310&pblancNo=2026910310)
 - 84㎡ 최고 8.3억 · 주변 매매 중위 4.2억 (8건) (+96% 수준)
 - 잔금대출 최대 5.8억(LTV 70%) → 필요 현금 약 2.5억
 - 전매 3년 · 실거주 없음 · 재당첨 없음
@@ -192,9 +192,9 @@
 
 ---
 
-### 6. [공공분양] 경기 화성시 병점구 진안동 병점복합타운 주복1블록 공공분양
+### 5. [공공분양] 경기 화성시 병점구 진안동 병점복합타운 주복1블록 공공분양
 
-- 접수 12.7(월)~12.10(목) · 접수 D-1 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611)
+- 접수 12.7(월)~12.10(목) · 마감 D-3 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611)
 - 84㎡ 최고 6.9억 · 주변 매매 중위 3.5억 (40건) (+96% 수준)
 - 잔금대출 최대 4.8억(LTV 70%) → 필요 현금 약 2.1억
 - 전매 6개월 · 실거주 2~3년 · 재당첨 10년
@@ -234,11 +234,53 @@
 
 ---
 
+### 6. [아파트 분양] 인천 연수구 송도동 송도 대광로제비앙 모아엘가
+
+- 접수 12.7(월)~12.9(수) · 마감 D-2 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000574&pblancNo=2026000574)
+- 84㎡ 최고 8.9억 · 주변 매매 중위 7.3억 (393건) (+21% 수준)
+- 잔금대출 최대 6억(LTV 70%) → 필요 현금 약 2.9억
+- 전매 6개월 · 실거주 없음 · 재당첨 없음
+- 가입 12개월 이상 · 세대원도 1순위 가능
+- 캠퍼스타운역 직선 2,365m
+- 같은 날 발표: 경북도청 푸르지오 퍼스티온, 사천선인지구 S4블록(한림풀에버), 세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L6블록, 꽃나루마을 16단지) (중복 청약 주의)
+
+<p>
+<img src="cards/applyhome-2026000574-2026000574/1.png" width="180">
+<img src="cards/applyhome-2026000574-2026000574/2.png" width="180">
+<img src="cards/applyhome-2026000574-2026000574/3.png" width="180">
+<img src="cards/applyhome-2026000574-2026000574/4.png" width="180">
+</p>
+
+<details><summary>인스타 글(캡션) 보기</summary>
+
+```
+[아파트 분양] 인천 연수구 송도동 송도 대광로제비앙 모아엘가
+
+📅 접수 12.7(월)~12.9(수) · 발표 12.15(화)
+💰 84㎡ 최고 8.9억 / 주변 매매 중위 7.3억 (393건) (+21% 수준)
+🏦 잔금대출 최대 6억(LTV 70%) → 필요 현금 약 2.9억
+🔒 전매 6개월 · 실거주 없음 · 재당첨 없음
+✅ 가입 12개월 이상 · 세대원도 1순위 가능
+🚇 캠퍼스타운역 직선 2,365m
+⚠️ 같은 날 발표: 경북도청 푸르지오 퍼스티온, 사천선인지구 S4블록(한림풀에버), 세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L6블록, 꽃나루마을 16단지) (중복 청약 주의)
+
+※ 주변 거래가: 인천 송도동 준공 10년 이내 아파트 매매 실거래, 같은 면적대(±7%), 최근 6개월 신고분 중위값 · 국토교통부. 호가가 아닌 신고된 계약이며, 차익을 보장하지 않습니다.
+※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.
+※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.
+
+출처: 청약홈, 국토교통부 실거래가, 카카오맵
+
+#청약 #메타아재 #내집마련 #인천청약 #연수구
+```
+
+</details>
+
+---
+
 ## 카드 없이 목록만 (정보 부족·개수 제한)
 
 | 유형 | 공고 | 지역 | 일정 | 출처 |
 | --- | --- | --- | --- | --- |
-| 아파트 분양 | [송도 대광로제비앙 모아엘가](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000574&pblancNo=2026000574) | 인천 연수구 송도동 | 접수 12.7(월)~12.9(수) | 청약홈 |
 | 아파트 분양 | [용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000612&pblancNo=2026000612) | 경기 용인시 처인구 원삼면 | 접수 12.7(월)~12.10(목) | 청약홈 |
 | 아파트 분양 | [서초 롯데캐슬 아트팰리스](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547) | 서울 서초구 서초동 | 접수 12.14(월)~12.17(목) | 청약홈 |
 | 아파트 분양 | [용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619) | 경기 용인시 처인구 양지읍 | 접수 12.14(월)~12.15(화) | 청약홈 |
@@ -259,6 +301,7 @@
 | 매입임대 | [[서울지역본부] 26년 4차 청년 매입임대주택 예비입주자 모집](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021160&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026) | 서울 | 마감 12.16(수) | LH |
 | 국민임대 | [하남풍산3단지 국민임대 예비입주자 모집](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021161&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026) | 경기 | 마감 12.16(수) | LH |
 | 집주인임대 | [[경기남부] 집주인 임대주택 예비입주자 모집](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021166&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=36&mi=1026) | 경기 | 마감 12.22(화) | LH |
+| 행복주택 | [20261207_부천시 행복주택 예비입주자 모집](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026) | 경기 | 마감 12.23(수) | LH |
 | 도시형생활주택 | [2026-2차 신내의료안심주택 잔여세대](https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314144) | 서울 | 공고 11.30(월) | SH |
 | 영구임대주택 | [2026년 영구임대주택 예비입주자 모집](https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313610) | 서울 | 공고 11.19(목) | SH |
 | 장기안심주택 | [2026년 제2차 보증금지원형 장기안심주택](https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313843) | 서울 | 공고 11.25(수) | SH |
@@ -272,12 +315,12 @@
 | --- | --- |
 | 청약홈 | OK 360건 |
 | 마이홈 | 건너뜀: 마이홈: NODATA_ERROR |
-| LH | OK 14건 |
+| LH | OK 15건 |
 | 서울 SH | OK 6건 |
 | 실거래가 | 키 있음 |
 | 공고문 읽기(Gemini) | 켜짐 |
 | 입지 | 카카오맵 |
 
-공고 33건 중 카드 6세트 · 이미 올린 공고 0건 제외
+공고 34건 중 카드 6세트 · 이미 올린 공고 1건 제외
 
 </details>

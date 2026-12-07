@@ -2,24 +2,16 @@
  "status": {
   "청약홈": "OK 360건",
   "마이홈": "건너뜀: 마이홈: NODATA_ERROR",
-  "LH": "OK 14건",
+  "LH": "OK 15건",
   "서울 SH": "OK 6건",
   "실거래가": "키 있음",
   "공고문 읽기(Gemini)": "켜짐",
   "입지": "카카오맵"
  },
- "active": 33,
+ "active": 34,
  "made": 6,
- "skipped_published": 0,
+ "skipped_published": 1,
  "list_only": [
-  {
-   "category": "아파트 분양",
-   "name": "송도 대광로제비앙 모아엘가",
-   "region": "인천 연수구 송도동",
-   "schedule": "접수 12.7(월)~12.9(수)",
-   "source": "청약홈",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000574&pblancNo=2026000574"
-  },
   {
    "category": "아파트 분양",
    "name": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
@@ -179,6 +171,14 @@
    "schedule": "마감 12.22(화)",
    "source": "LH",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021166&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=36&mi=1026"
+  },
+  {
+   "category": "행복주택",
+   "name": "20261207_부천시 행복주택 예비입주자 모집",
+   "region": "경기",
+   "schedule": "마감 12.23(수)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
   },
   {
    "category": "도시형생활주택",
