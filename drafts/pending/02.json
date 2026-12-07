@@ -45,5 +45,72 @@
   ],
   "created_at": "2026-12-07T12:41:49+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 2
+  "number": 2,
+  "reels": {
+    "headline": [
+      "동탄 반송동 줍줍 아크메르",
+      "동탄 99 무순위 공고가 나왔습니다"
+    ],
+    "sentences": [
+      {
+        "text": "경기 화성시 반송동 아크메르 동탄 99 무순위 줍줍 공고입니다.",
+        "emotion": "surprised",
+        "caption": [
+          "경기 화성시 반송동",
+          "아크메르 동탄 99"
+        ],
+        "badge": "무순위 줍줍"
+      },
+      {
+        "text": "84제곱미터 분양가는 최고 17.1억 원이고 잔금대출은 최대 4억 원까지 가능해요.",
+        "emotion": "serious",
+        "caption": [
+          "분양가 최고 17.1억 원",
+          "잔금대출 최대 4억 원"
+        ],
+        "badge": "분양가"
+      },
+      {
+        "text": "입주자모집공고일 현재 수도권에 거주하는 성년 무주택 세대구성원이면 신청할 수 있어요.",
+        "emotion": "thinking",
+        "caption": [
+          "수도권 거주 성년",
+          "무주택 세대구성원"
+        ],
+        "badge": "자격"
+      },
+      {
+        "text": "접수는 12월 7일 월요일 오늘 마감이라 서두르셔야 해요.",
+        "emotion": "worried",
+        "caption": [
+          "접수 12.7 월요일",
+          "오늘 마감"
+        ],
+        "badge": "일정"
+      },
+      {
+        "text": "같은 날 발표하는 단지와 중복 청약은 안 되니 주의하세요.",
+        "emotion": "serious",
+        "caption": [
+          "같은 날 발표 단지",
+          "중복 청약 주의"
+        ],
+        "badge": "주의"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026910313-2026910313/1.png",
+      "cards/applyhome-2026910313-2026910313/2.png",
+      "cards/applyhome-2026910313-2026910313/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261207/draft02.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261207/draft02.mp4",
+    "cover_path": "reels/20261207/draft02_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261207/draft02_cover.jpg",
+    "duration": 23.28,
+    "rendered_at": "2026-12-07T13:37:36+09:00"
+  }
 }

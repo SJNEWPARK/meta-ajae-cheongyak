@@ -45,5 +45,72 @@
   ],
   "created_at": "2026-12-07T12:41:48+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 1
+  "number": 1,
+  "reels": {
+    "headline": [
+      "동탄 대단한 줍줍 나왔다",
+      "아크메르 동탄 95 무순위 공고입니다"
+    ],
+    "sentences": [
+      {
+        "text": "경기 화성시 동탄구 반송동에 아크메르 동탄 95 무순위 줍줍 공고가 나왔습니다.",
+        "emotion": "surprised",
+        "caption": [
+          "경기 화성시 동탄구 반송동",
+          "아크메르 동탄 95 무순위 줍줍"
+        ],
+        "badge": "무순위 줍줍"
+      },
+      {
+        "text": "분양가는 85㎡ 기준 최고 17.2억 원이며 필요 현금은 약 13.2억 원이 필요해요.",
+        "emotion": "serious",
+        "caption": [
+          "최고 17.2억 원",
+          "필요 현금 약 13.2억 원"
+        ],
+        "badge": "분양가 안내"
+      },
+      {
+        "text": "수도권에 거주하는 성년 무주택 세대구성원이라면 청약을 신청할 수 있습니다.",
+        "emotion": "thinking",
+        "caption": [
+          "수도권 거주 성년",
+          "무주택 세대구성원"
+        ],
+        "badge": "신청 자격"
+      },
+      {
+        "text": "접수일은 12월 7일 월요일로 오늘 마감되니 서둘러 확인해야 해요.",
+        "emotion": "worried",
+        "caption": [
+          "접수 12.7(월)",
+          "오늘 마감"
+        ],
+        "badge": "접수 일정"
+      },
+      {
+        "text": "같은 날 발표되는 다른 단지와 중복 청약이 불가하니 주의하시기 바랍니다.",
+        "emotion": "serious",
+        "caption": [
+          "같은 날 발표 단지",
+          "중복 청약 주의"
+        ],
+        "badge": "주의 사항"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026910312-2026910312/1.png",
+      "cards/applyhome-2026910312-2026910312/2.png",
+      "cards/applyhome-2026910312-2026910312/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261207/draft01.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261207/draft01.mp4",
+    "cover_path": "reels/20261207/draft01_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261207/draft01_cover.jpg",
+    "duration": 24.78,
+    "rendered_at": "2026-12-07T13:36:27+09:00"
+  }
 }
