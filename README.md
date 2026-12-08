@@ -20,7 +20,7 @@
 
 ---
 
-## 오늘의 카드 (2026-12-08 17:03 기준)
+## 오늘의 카드 (2026-12-08 17:37 기준)
 
 **6세트**가 올리기를 기다리고 있습니다.
 
@@ -39,6 +39,19 @@
 <img src="cards/applyhome-2026910308-2026910308/3.png" width="180">
 <img src="cards/applyhome-2026910308-2026910308/4.png" width="180">
 </p>
+
+▶ [릴스 22초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261208/draft01.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261208/draft01_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 화성 향남 롯데캐슬 / 무순위 줍줍 오늘 마감합니다
+- 1. 경기도 화성시 향남읍에 위치한 화성 향남 롯데캐슬 시그니처 무순위 공고입니다.  _(자막: 화성 향남 롯데캐슬 시그니처 / 무순위 줍줍 공고 · 표정: `smile`)_
+- 2. 84제곱미터 분양가는 최고 5.4억 원이며 필요 현금은 약 1.6억 원입니다.  _(자막: 최고 5.4억 원 / 필요 현금 약 1.6억 원 · 표정: `thinking`)_
+- 3. 수도권에 거주하는 성년 무주택세대구성원이라면 신청할 수 있어요.  _(자막: 수도권 거주 성년 / 무주택세대구성원 · 표정: `smile`)_
+- 4. 접수는 12월 8일 화요일 오늘 마감되니 서둘러야 합니다.  _(자막: 접수 12.8(화) / 오늘 마감 · 표정: `surprised`)_
+- 5. 전매제한은 6개월이고 실거주와 재당첨 제한은 없습니다.  _(자막: 전매 6개월 / 실거주·재당첨 없음 · 표정: `serious`)_
+
+</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
@@ -81,6 +94,19 @@
 <img src="cards/applyhome-2026910310-2026910310/4.png" width="180">
 </p>
 
+▶ [릴스 25초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261208/draft02.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261208/draft02_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 계양신도시 무순위 줍줍! / 카이브 유보라 AC3BL 청약 정보
+- 1. 인천 계양구 동양동에 위치한 계양신도시 카이브 유보라 무순위 줍줍 공고입니다.  _(자막: 인천 계양구 동양동 / 계양신도시 카이브 유보라 무순위 · 표정: `smile`)_
+- 2. 84제곱미터 최고 분양가는 8.3억 원이고 잔금대출 최대 5.8억 원을 제외하면 필요 현금은 약 2.5억 원입니다.  _(자막: 최고 8.3억 원 / 필요 현금 약 2.5억 원 · 표정: `thinking`)_
+- 3. 수도권에 거주하는 성년 무주택 세대구성원이라면 신청할 수 있습니다.  _(자막: 수도권 거주 성년 / 무주택 세대구성원 · 표정: `smile`)_
+- 4. 접수일은 12월 9일 수요일 하루 동안 진행됩니다.  _(자막: 접수일 12월 9일 수요일 / 접수 D-1 · 표정: `surprised`)_
+- 5. 같은 날 발표하는 AC4BL 단지와 중복 청약은 안 되니 주의해야 합니다.  _(자막: 같은 날 AC4BL 발표 / 중복 청약 주의 · 표정: `serious`)_
+
+</details>
+
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
@@ -122,6 +148,19 @@
 <img src="cards/applyhome-2026000611-2026000611/3.png" width="180">
 <img src="cards/applyhome-2026000611-2026000611/4.png" width="180">
 </p>
+
+▶ [릴스 27초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261208/draft03.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261208/draft03_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 병점복합타운 주복1블록 / 공공분양 소식을 알려드려요
+- 1. 경기 화성시 진안동에 병점복합타운 주복1블록 공공분양 공고가 나왔습니다.  _(자막: 경기 화성시 진안동 / 공공분양 공고 · 표정: `smile`)_
+- 2. 84제곱미터 최고 분양가는 6억9천만 원이고 잔금대출을 받으면 필요 현금은 약 2억1천만 원입니다.  _(자막: 최고 분양가 6억9천만 원 / 필요 현금 약 2억1천만 원 · 표정: `thinking`)_
+- 3. 청약통장 가입 12개월 이상에 납입 12회 이상이면 세대원도 1순위로 신청할 수 있어요.  _(자막: 가입 12개월 이상 / 세대원 1순위 가능 · 표정: `happy`)_
+- 4. 접수 일정은 12월 7일 월요일부터 12월 10일 목요일까지 진행됩니다.  _(자막: 접수 12.7(월)~12.10(목 / 마감 D-2 · 표정: `serious`)_
+- 5. 같은 날 발표하는 다른 단지와 중복 청약할 수 없으니 주의하시기 바랍니다.  _(자막: 같은 날 발표 단지 / 중복 청약 주의 · 표정: `worried`)_
+
+</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
