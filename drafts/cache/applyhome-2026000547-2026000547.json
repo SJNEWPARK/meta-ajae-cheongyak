@@ -1,0 +1,48 @@
+{
+  "address": "서울특별시 서초구 서초동 1448번지",
+  "total_households": 835,
+  "supply_count": 146,
+  "payment": {
+    "contract_pct": 10,
+    "middle_pct": null,
+    "balance_pct": 90,
+    "middle_count": 0
+  },
+  "middle_loan": {
+    "group_loan": null,
+    "interest": null,
+    "note": "준공 후 분양으로 중도금 납부절차가 없습니다."
+  },
+  "resale_limit": "3년",
+  "residence_duty": "없음",
+  "rewin_limit": "10년",
+  "residence_requirement": "서울특별시 2년 이상 계속 거주자 우선공급",
+  "who": "입주자모집공고일 현재 서울특별시, 인천광역시, 경기도 거주자",
+  "income_asset": "신혼부부·생애최초·신생아 특별공급 소득·자산기준 적용",
+  "layout": {
+    "bay": null,
+    "type": null,
+    "note": null
+  },
+  "rents": [],
+  "lease_term": null,
+  "conversion": null,
+  "schedule": {
+    "announce": "2026-12-03",
+    "receipt_start": "2026-12-14",
+    "receipt_end": "2026-12-17",
+    "docs": "2026-12-24",
+    "winner": "2026-12-23",
+    "contract_start": "2026-12-24",
+    "contract_end": "2026-12-29",
+    "move_in": "2027-02"
+  },
+  "highlights": [
+    "준공 후 분양 아파트",
+    "분양가상한제 적용 민영주택",
+    "실물 견본주택 없이 사이버 견본주택 운영"
+  ],
+  "_model": "gemini-3.5-flash-lite",
+  "_source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000547&pblancNo=2026000547&atchmnflSeqNo=2043083&atchmnflSn=2",
+  "_hash": "6284d2dbd020"
+}

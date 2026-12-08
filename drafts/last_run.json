@@ -1,33 +1,17 @@
 {
  "status": {
-  "청약홈": "OK 360건",
+  "청약홈": "OK 356건",
   "마이홈": "건너뜀: 마이홈: NODATA_ERROR",
   "LH": "OK 15건",
-  "서울 SH": "OK 6건",
+  "서울 SH": "OK 4건",
   "실거래가": "키 있음",
   "공고문 읽기(Gemini)": "켜짐",
   "입지": "카카오맵"
  },
- "active": 34,
+ "active": 29,
  "made": 6,
- "skipped_published": 1,
+ "skipped_published": 0,
  "list_only": [
-  {
-   "category": "아파트 분양",
-   "name": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
-   "region": "경기 용인시 처인구 원삼면",
-   "schedule": "접수 12.7(월)~12.10(목)",
-   "source": "청약홈",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000612&pblancNo=2026000612"
-  },
-  {
-   "category": "아파트 분양",
-   "name": "서초 롯데캐슬 아트팰리스",
-   "region": "서울 서초구 서초동",
-   "schedule": "접수 12.14(월)~12.17(목)",
-   "source": "청약홈",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547"
-  },
   {
    "category": "아파트 분양",
    "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
@@ -203,22 +187,6 @@
    "schedule": "공고 11.25(수)",
    "source": "SH",
    "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313843"
-  },
-  {
-   "category": "수요자맞춤형",
-   "name": "2026년 하반기 금천구 신혼부부(수요자맞춤형)주택 잔여세대",
-   "region": "서울",
-   "schedule": "공고 11.19(목)",
-   "source": "SH",
-   "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313225"
-  },
-  {
-   "category": "수요자맞춤형",
-   "name": "2026년 하반기 금천구 홀몸어르신(수요자맞춤형)주택 잔여세대",
-   "region": "서울",
-   "schedule": "공고 11.19(목)",
-   "source": "SH",
-   "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313227"
   },
   {
    "category": "매입임대주택",

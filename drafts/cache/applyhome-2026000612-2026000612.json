@@ -1,0 +1,48 @@
+{
+  "address": "경기도 용인시 처인구 원삼면 용인 반도체 클러스터 일반산업단지 D1-2BL",
+  "total_households": 661,
+  "supply_count": 661,
+  "payment": {
+    "contract_pct": 10,
+    "middle_pct": 60,
+    "balance_pct": 35,
+    "middle_count": 6
+  },
+  "middle_loan": {
+    "group_loan": "알선",
+    "interest": "이자후불제",
+    "note": "중도금 이자후불제 적용"
+  },
+  "resale_limit": "3년",
+  "residence_duty": "없음",
+  "rewin_limit": "10년",
+  "residence_requirement": "경기도 용인시 거주자 우선, 전국 거주자",
+  "who": "입주자모집공고일 현재 만 19세 이상 또는 세대주인 미성년자",
+  "income_asset": null,
+  "layout": {
+    "bay": null,
+    "type": null,
+    "note": null
+  },
+  "rents": [],
+  "lease_term": null,
+  "conversion": null,
+  "schedule": {
+    "announce": "2026-11-27",
+    "receipt_start": "2026-12-07",
+    "receipt_end": "2026-12-10",
+    "docs": "2026-12-16",
+    "winner": "2026-12-19",
+    "contract_start": "2026-12-28",
+    "contract_end": "2026-12-30",
+    "move_in": "2029-05"
+  },
+  "highlights": [
+    "용인반도체클러스터 일반산업단지 D1-2BL",
+    "분양가상한제 적용 민영주택",
+    "수도권 비규제지역"
+  ],
+  "_model": "gemini-3.5-flash-lite",
+  "_source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000612&pblancNo=2026000612&atchmnflSeqNo=2037190&atchmnflSn=3",
+  "_hash": "0117f1e3e146"
+}

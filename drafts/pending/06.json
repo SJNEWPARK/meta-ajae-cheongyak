@@ -1,49 +1,51 @@
 {
-  "notice_key": "applyhome-2026000574-2026000574",
+  "notice_key": "applyhome-2026000547-2026000547",
   "keyword": "청약",
   "badge": "아파트 분양",
-  "region_text": "인천 연수구 송도동",
-  "series_title": "송도 대광로제비앙 모아엘가",
-  "title": "송도 대광로제비앙 모아엘가",
+  "region_text": "서울 서초구 서초동",
+  "series_title": "서초 롯데캐슬 아트팰리스",
+  "title": "서초 롯데캐슬 아트팰리스",
   "source": "청약홈",
-  "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000574&pblancNo=2026000574",
-  "schedule_text": "접수 12.7(월)~12.9(수)",
-  "dday": "마감 D-2",
+  "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+  "schedule_text": "접수 12.14(월)~12.17(목)",
+  "dday": "접수 D-6",
   "facts": [
-    "84㎡ 최고 8.9억 · 주변 매매 중위 7.3억 (393건) (+21% 수준)",
-    "잔금대출 최대 6억(LTV 70%) → 필요 현금 약 2.9억",
-    "전매 6개월 · 실거주 없음 · 재당첨 없음",
-    "가입 12개월 이상 · 세대원도 1순위 가능",
-    "캠퍼스타운역 직선 2,365m",
-    "같은 날 발표: 경북도청 푸르지오 퍼스티온, 사천선인지구 S4블록(한림풀에버), 세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L6블록, 꽃나루마을 16단지) (중복 청약 주의)"
+    "39㎡ 최고 10.9억 · 주변 매매 중위 4억 (6건) (+170% 수준)",
+    "잔금대출 최대 4.4억(LTV 40%) → 필요 현금 약 6.6억",
+    "전매 3년 · 실거주 없음 · 재당첨 10년",
+    "가입 24개월 이상 · 세대주만 1순위 (세대원 불가)",
+    "같은 날 발표: 병점복합타운 주복1블록 공공분양, 용인반도체클러스터 라온프라이빗 파크원, 의왕역 한신더휴(조합원 취소분) (중복 청약 주의)"
   ],
-  "warnings": [],
+  "warnings": [
+    "입지: 접속 실패: https://dapi.kakao.com/v2/local/search/address.json (",
+    "납부 비율은 공고문에서 못 읽어 통상 비율로 표시"
+  ],
   "card_titles": [
     "돈: 분양가·대출·현금",
     "자격·규제",
     "입지·상품성",
     "일정"
   ],
-  "caption": "[아파트 분양] 인천 연수구 송도동 송도 대광로제비앙 모아엘가\n\n📅 접수 12.7(월)~12.9(수) · 발표 12.15(화)\n💰 84㎡ 최고 8.9억 / 주변 매매 중위 7.3억 (393건) (+21% 수준)\n🏦 잔금대출 최대 6억(LTV 70%) → 필요 현금 약 2.9억\n🔒 전매 6개월 · 실거주 없음 · 재당첨 없음\n✅ 가입 12개월 이상 · 세대원도 1순위 가능\n🚇 캠퍼스타운역 직선 2,365m\n⚠️ 같은 날 발표: 경북도청 푸르지오 퍼스티온, 사천선인지구 S4블록(한림풀에버), 세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L6블록, 꽃나루마을 16단지) (중복 청약 주의)\n\n※ 주변 거래가: 인천 송도동 준공 10년 이내 아파트 매매 실거래, 같은 면적대(±7%), 최근 6개월 신고분 중위값 · 국토교통부. 호가가 아닌 신고된 계약이며, 차익을 보장하지 않습니다.\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: 청약홈, 국토교통부 실거래가, 카카오맵\n\n#청약 #메타아재 #내집마련 #인천청약 #연수구",
+  "caption": "[아파트 분양] 서울 서초구 서초동 서초 롯데캐슬 아트팰리스\n\n📅 접수 12.14(월)~12.17(목) · 발표 12.23(수)\n💰 39㎡ 최고 10.9억 / 주변 매매 중위 4억 (6건) (+170% 수준)\n🏦 잔금대출 최대 4.4억(LTV 40%) → 필요 현금 약 6.6억\n🔒 전매 3년 · 실거주 없음 · 재당첨 10년\n✅ 가입 24개월 이상 · 세대주만 1순위 (세대원 불가)\n⚠️ 같은 날 발표: 병점복합타운 주복1블록 공공분양, 용인반도체클러스터 라온프라이빗 파크원, 의왕역 한신더휴(조합원 취소분) (중복 청약 주의)\n\n※ 주변 거래가: 서울 서초동 아파트 매매 실거래, 같은 면적대(±7%), 최근 6개월 신고분 중위값 · 국토교통부. 호가가 아닌 신고된 계약이며, 차익을 보장하지 않습니다.\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: 청약홈, 국토교통부 실거래가\n\n#청약 #메타아재 #내집마련 #서울청약 #서초구",
   "alt_texts": [
-    "송도 대광로제비앙 모아엘가 자금 계획",
-    "송도 대광로제비앙 모아엘가 청약 자격과 규제",
-    "송도 대광로제비앙 모아엘가 입지와 단지 정보",
-    "송도 대광로제비앙 모아엘가 청약 일정"
+    "서초 롯데캐슬 아트팰리스 자금 계획",
+    "서초 롯데캐슬 아트팰리스 청약 자격과 규제",
+    "서초 롯데캐슬 아트팰리스 입지와 단지 정보",
+    "서초 롯데캐슬 아트팰리스 청약 일정"
   ],
   "image_paths": [
-    "cards/applyhome-2026000574-2026000574/1.png",
-    "cards/applyhome-2026000574-2026000574/2.png",
-    "cards/applyhome-2026000574-2026000574/3.png",
-    "cards/applyhome-2026000574-2026000574/4.png"
+    "cards/applyhome-2026000547-2026000547/1.png",
+    "cards/applyhome-2026000547-2026000547/2.png",
+    "cards/applyhome-2026000547-2026000547/3.png",
+    "cards/applyhome-2026000547-2026000547/4.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026000574-2026000574/1.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026000574-2026000574/2.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026000574-2026000574/3.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026000574-2026000574/4.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026000547-2026000547/1.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026000547-2026000547/2.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026000547-2026000547/3.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026000547-2026000547/4.png"
   ],
-  "created_at": "2026-12-07T12:45:21+09:00",
+  "created_at": "2026-12-08T17:03:16+09:00",
   "used_model": "gemini-3.5-flash-lite",
   "number": 6
 }

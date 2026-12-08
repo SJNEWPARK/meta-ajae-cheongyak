@@ -1,116 +1,50 @@
 {
-  "notice_key": "applyhome-2026910313-2026910313",
+  "notice_key": "applyhome-2026910310-2026910310",
   "keyword": "청약",
   "badge": "무순위 줍줍",
-  "region_text": "경기 화성시 동탄구 반송동",
-  "series_title": "아크메르 동탄 99",
-  "title": "아크메르 동탄 99",
+  "region_text": "인천 계양구 동양동",
+  "series_title": "계양신도시 카이브 유보라(AC3BL)",
+  "title": "계양신도시 카이브 유보라(AC3BL)",
   "source": "청약홈",
-  "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910313&pblancNo=2026910313",
-  "schedule_text": "접수 12.7(월)",
-  "dday": "오늘 마감",
+  "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910310&pblancNo=2026910310",
+  "schedule_text": "접수 12.9(수)",
+  "dday": "접수 D-1",
   "facts": [
-    "84㎡ 최고 17.1억 · 주변 매매 중위 10억 (91건) (+71% 수준)",
-    "잔금대출 최대 4억(LTV 40%) → 필요 현금 약 13.1억",
-    "전매 3년 · 실거주 없음 · 재당첨 10년",
-    "성년 무주택 세대구성원 · 입주자모집공고일 현재 수도권에 거주하는 자",
-    "서동탄역 직선 1,787m",
-    "같은 날 발표: e편한세상 시흥장현 퍼스트베뉴, 아크메르 동탄 95, 트리븐 가흥 (중복 청약 주의)"
+    "84㎡ 최고 8.3억 · 주변 매매 중위 4.2억 (8건) (+96% 수준)",
+    "잔금대출 최대 5.8억(LTV 70%) → 필요 현금 약 2.5억",
+    "전매 3년 · 실거주 없음 · 재당첨 없음",
+    "성년 무주택 세대구성원 · 수도권(인천, 서울, 경기) 거주자",
+    "같은 날 발표: 계양신도시 카이브 유보라(AC4BL) (중복 청약 주의)"
   ],
-  "warnings": [],
+  "warnings": [
+    "입지: 접속 실패: https://dapi.kakao.com/v2/local/search/address.json ("
+  ],
   "card_titles": [
     "돈: 분양가·대출·현금",
     "자격·규제",
     "입지·상품성",
     "일정"
   ],
-  "caption": "[무순위 줍줍] 경기 화성시 동탄구 반송동 아크메르 동탄 99\n\n📅 접수 12.7(월) · 발표 12.10(목)\n💰 84㎡ 최고 17.1억 / 주변 매매 중위 10억 (91건) (+71% 수준)\n🏦 잔금대출 최대 4억(LTV 40%) → 필요 현금 약 13.1억\n🔒 전매 3년 · 실거주 없음 · 재당첨 10년\n✅ 성년 무주택 세대구성원 · 입주자모집공고일 현재 수도권에 거주하는 자\n🚇 서동탄역 직선 1,787m\n⚠️ 같은 날 발표: e편한세상 시흥장현 퍼스트베뉴, 아크메르 동탄 95, 트리븐 가흥 (중복 청약 주의)\n\n※ 주변 거래가: 경기 반송동 아파트 매매 실거래, 같은 면적대(±7%), 최근 6개월 신고분 중위값 · 국토교통부. 호가가 아닌 신고된 계약이며, 차익을 보장하지 않습니다.\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: 청약홈, 국토교통부 실거래가, 카카오맵\n\n#청약 #메타아재 #내집마련 #줍줍 #무순위청약 #경기청약 #동탄구",
+  "caption": "[무순위 줍줍] 인천 계양구 동양동 계양신도시 카이브 유보라(AC3BL)\n\n📅 접수 12.9(수) · 발표 12.14(월)\n💰 84㎡ 최고 8.3억 / 주변 매매 중위 4.2억 (8건) (+96% 수준)\n🏦 잔금대출 최대 5.8억(LTV 70%) → 필요 현금 약 2.5억\n🔒 전매 3년 · 실거주 없음 · 재당첨 없음\n✅ 성년 무주택 세대구성원 · 수도권(인천, 서울, 경기) 거주자\n⚠️ 같은 날 발표: 계양신도시 카이브 유보라(AC4BL) (중복 청약 주의)\n\n※ 주변 거래가: 인천 동양동 아파트 매매 실거래, 같은 면적대(±7%), 최근 6개월 신고분 중위값 · 국토교통부. 호가가 아닌 신고된 계약이며, 차익을 보장하지 않습니다.\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: 청약홈, 국토교통부 실거래가\n\n#청약 #메타아재 #내집마련 #줍줍 #무순위청약 #인천청약 #계양구",
   "alt_texts": [
-    "아크메르 동탄 99 자금 계획",
-    "아크메르 동탄 99 청약 자격과 규제",
-    "아크메르 동탄 99 입지와 단지 정보",
-    "아크메르 동탄 99 청약 일정"
+    "계양신도시 카이브 유보라(AC3BL) 자금 계획",
+    "계양신도시 카이브 유보라(AC3BL) 청약 자격과 규제",
+    "계양신도시 카이브 유보라(AC3BL) 입지와 단지 정보",
+    "계양신도시 카이브 유보라(AC3BL) 청약 일정"
   ],
   "image_paths": [
-    "cards/applyhome-2026910313-2026910313/1.png",
-    "cards/applyhome-2026910313-2026910313/2.png",
-    "cards/applyhome-2026910313-2026910313/3.png",
-    "cards/applyhome-2026910313-2026910313/4.png"
+    "cards/applyhome-2026910310-2026910310/1.png",
+    "cards/applyhome-2026910310-2026910310/2.png",
+    "cards/applyhome-2026910310-2026910310/3.png",
+    "cards/applyhome-2026910310-2026910310/4.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910313-2026910313/1.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910313-2026910313/2.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910313-2026910313/3.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910313-2026910313/4.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910310-2026910310/1.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910310-2026910310/2.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910310-2026910310/3.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910310-2026910310/4.png"
   ],
-  "created_at": "2026-12-07T12:41:49+09:00",
+  "created_at": "2026-12-08T16:53:32+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 2,
-  "reels": {
-    "headline": [
-      "동탄 반송동 줍줍 아크메르",
-      "동탄 99 무순위 공고가 나왔습니다"
-    ],
-    "sentences": [
-      {
-        "text": "경기 화성시 반송동 아크메르 동탄 99 무순위 줍줍 공고입니다.",
-        "emotion": "surprised",
-        "caption": [
-          "경기 화성시 반송동",
-          "아크메르 동탄 99"
-        ],
-        "badge": "무순위 줍줍"
-      },
-      {
-        "text": "84제곱미터 분양가는 최고 17.1억 원이고 잔금대출은 최대 4억 원까지 가능해요.",
-        "emotion": "serious",
-        "caption": [
-          "분양가 최고 17.1억 원",
-          "잔금대출 최대 4억 원"
-        ],
-        "badge": "분양가"
-      },
-      {
-        "text": "입주자모집공고일 현재 수도권에 거주하는 성년 무주택 세대구성원이면 신청할 수 있어요.",
-        "emotion": "thinking",
-        "caption": [
-          "수도권 거주 성년",
-          "무주택 세대구성원"
-        ],
-        "badge": "자격"
-      },
-      {
-        "text": "접수는 12월 7일 월요일 오늘 마감이라 서두르셔야 해요.",
-        "emotion": "worried",
-        "caption": [
-          "접수 12.7 월요일",
-          "오늘 마감"
-        ],
-        "badge": "일정"
-      },
-      {
-        "text": "같은 날 발표하는 단지와 중복 청약은 안 되니 주의하세요.",
-        "emotion": "serious",
-        "caption": [
-          "같은 날 발표 단지",
-          "중복 청약 주의"
-        ],
-        "badge": "주의"
-      }
-    ],
-    "credit": "자료: 청약홈",
-    "source": "ai:gemini-3.5-flash-lite",
-    "backgrounds": [
-      "cards/applyhome-2026910313-2026910313/1.png",
-      "cards/applyhome-2026910313-2026910313/2.png",
-      "cards/applyhome-2026910313-2026910313/3.png"
-    ],
-    "background_blur": 26,
-    "video_path": "reels/20261207/draft02.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261207/draft02.mp4",
-    "cover_path": "reels/20261207/draft02_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261207/draft02_cover.jpg",
-    "duration": 23.28,
-    "rendered_at": "2026-12-07T13:37:36+09:00"
-  }
+  "number": 2
 }
