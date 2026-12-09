@@ -20,7 +20,7 @@
 
 ---
 
-## 오늘의 카드 (2026-12-09 16:01 기준)
+## 오늘의 카드 (2026-12-09 16:56 기준)
 
 **6세트**가 올리기를 기다리고 있습니다.
 
@@ -40,6 +40,19 @@
 <img src="cards/applyhome-2026910310-2026910310/3.png" width="180">
 <img src="cards/applyhome-2026910310-2026910310/4.png" width="180">
 </p>
+
+▶ [릴스 25초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261209/draft01.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261209/draft01_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 계양신도시 카이브 유보라 / 무순위 줍줍 오늘 접수 마감이에요
+- 1. 인천 계양구 동양동에 위치한 계양신도시 카이브 유보라 무순위 줍줍 공고입니다.  _(자막: 인천 계양구 동양동 / 무순위 줍줍 공고 · 표정: `surprised`)_
+- 2. 분양가는 84㎡ 최고 8.3억 원이며 잔금대출을 제외하고 필요 현금은 약 2.5억 원입니다.  _(자막: 최고 8.3억 원 / 필요 현금 약 2.5억 원 · 표정: `serious`)_
+- 3. 수도권에 거주하는 성년 무주택 세대구성원이라면 청약을 신청하실 수 있어요.  _(자막: 수도권 거주 성년 / 무주택 세대구성원 · 표정: `smile`)_
+- 4. 접수는 오늘 12월 9일에 진행되니 일정을 꼭 확인해 주세요.  _(자막: 접수 12.9 / 오늘 마감 · 표정: `worried`)_
+- 5. 같은 날 발표되는 AC4BL 블록과 중복 청약은 안 되니 주의하셔야 합니다.  _(자막: 같은 날 발표 / 중복 청약 주의 · 표정: `serious`)_
+
+</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
@@ -85,6 +98,19 @@
 <img src="cards/applyhome-2026910321-2026910321/4.png" width="180">
 </p>
 
+▶ [릴스 24초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261209/draft02.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261209/draft02_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 인천 청라 아크원 푸르지오 / 무순위 줍줍 청약 정보 확인하세요
+- 1. 인천 서해구 청라동에 청라 아크원 푸르지오 무순위 줍줍 공고가 나왔습니다.  _(자막: 인천 청라 아크원 푸르지오 / 무순위 줍줍 공고 · 표정: `happy`)_
+- 2. 84제곱미터 분양가는 최고 9.2억 원이며 잔금대출 최대 6억 원을 제외하면 필요 현금은 약 3.2억 원입니다.  _(자막: 최고 9.2억 원 / 필요 현금 약 3.2억 원 · 표정: `serious`)_
+- 3. 전국에 거주하는 성년 무주택세대구성원이라면 신청할 수 있습니다.  _(자막: 전국 거주 / 성년 무주택세대구성원 · 표정: `smile`)_
+- 4. 접수는 12월 14일 월요일 하루 동안 진행됩니다.  _(자막: 접수 12.14(월) / 접수 D-5 · 표정: `surprised`)_
+- 5. 같은 날 발표되는 다른 단지와 중복 청약이 불가능하니 주의해야 합니다.  _(자막: 같은 날 발표 / 중복 청약 주의 · 표정: `worried`)_
+
+</details>
+
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
@@ -125,6 +151,18 @@
 <img src="cards/applyhome-2026910320-2026910320/3.png" width="180">
 <img src="cards/applyhome-2026910320-2026910320/4.png" width="180">
 </p>
+
+▶ [릴스 20초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261209/draft03.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261209/draft03_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 평택 고덕 우미 린 더 프리미어 / 전국 무주택자 주목할 무순위 줍줍 공고
+- 1. 평택 고덕 우미 린 더 프리미어 무순위 줍줍 공고가 나왔습니다.  _(자막: 평택 고덕 우미 린 더 프리미어 / 무순위 줍줍 공고 · 표정: `happy`)_
+- 2. 111제곱미터 분양가는 최고 6억 7천만 원이며 잔금대출은 최대 4억 7천만 원까지 가능해요.  _(자막: 최고 분양가 6.7억 원 / 필요 현금 약 2억 원 · 표정: `thinking`)_
+- 3. 전국에 거주하는 성년 무주택세대구성원이면 누구나 신청할 수 있습니다.  _(자막: 전국 거주 무주택자 / 성년 세대구성원 · 표정: `smile`)_
+- 4. 접수일은 12월 14일 월요일이며 같은 날 발표하는 다른 단지와 중복 청약은 안 돼요.  _(자막: 접수 12.14(월) / 중복 청약 주의 · 표정: `serious`)_
+
+</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 

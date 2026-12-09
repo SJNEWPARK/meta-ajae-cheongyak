@@ -47,5 +47,72 @@
   ],
   "created_at": "2026-12-09T15:56:12+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 2
+  "number": 2,
+  "reels": {
+    "headline": [
+      "인천 청라 아크원 푸르지오",
+      "무순위 줍줍 청약 정보 확인하세요"
+    ],
+    "sentences": [
+      {
+        "text": "인천 서해구 청라동에 청라 아크원 푸르지오 무순위 줍줍 공고가 나왔습니다.",
+        "emotion": "happy",
+        "caption": [
+          "인천 청라 아크원 푸르지오",
+          "무순위 줍줍 공고"
+        ],
+        "badge": "무순위 줍줍"
+      },
+      {
+        "text": "84제곱미터 분양가는 최고 9.2억 원이며 잔금대출 최대 6억 원을 제외하면 필요 현금은 약 3.2억 원입니다.",
+        "emotion": "serious",
+        "caption": [
+          "최고 9.2억 원",
+          "필요 현금 약 3.2억 원"
+        ],
+        "badge": "분양가"
+      },
+      {
+        "text": "전국에 거주하는 성년 무주택세대구성원이라면 신청할 수 있습니다.",
+        "emotion": "smile",
+        "caption": [
+          "전국 거주",
+          "성년 무주택세대구성원"
+        ],
+        "badge": "자격"
+      },
+      {
+        "text": "접수는 12월 14일 월요일 하루 동안 진행됩니다.",
+        "emotion": "surprised",
+        "caption": [
+          "접수 12.14(월)",
+          "접수 D-5"
+        ],
+        "badge": "일정"
+      },
+      {
+        "text": "같은 날 발표되는 다른 단지와 중복 청약이 불가능하니 주의해야 합니다.",
+        "emotion": "worried",
+        "caption": [
+          "같은 날 발표",
+          "중복 청약 주의"
+        ],
+        "badge": "주의"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026910321-2026910321/1.png",
+      "cards/applyhome-2026910321-2026910321/2.png",
+      "cards/applyhome-2026910321-2026910321/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261209/draft02.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261209/draft02.mp4",
+    "cover_path": "reels/20261209/draft02_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261209/draft02_cover.jpg",
+    "duration": 23.75,
+    "rendered_at": "2026-12-09T16:55:55+09:00"
+  }
 }
