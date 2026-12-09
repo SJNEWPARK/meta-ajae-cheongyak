@@ -1,0 +1,48 @@
+{
+  "address": "인천광역시 서해구 청라동 86-1번지",
+  "total_households": 868,
+  "supply_count": 324,
+  "payment": {
+    "contract_pct": 5,
+    "middle_pct": 60,
+    "balance_pct": 35,
+    "middle_count": 6
+  },
+  "middle_loan": {
+    "group_loan": null,
+    "interest": null,
+    "note": null
+  },
+  "resale_limit": "3년",
+  "residence_duty": "없음",
+  "rewin_limit": "없음",
+  "residence_requirement": "전국에 거주하는 무주택세대구성원",
+  "who": "전국에 거주하는 무주택세대구성원",
+  "income_asset": null,
+  "layout": {
+    "bay": null,
+    "type": null,
+    "note": null
+  },
+  "rents": [],
+  "lease_term": null,
+  "conversion": null,
+  "schedule": {
+    "announce": "2026-12-08",
+    "receipt_start": "2026-12-14",
+    "receipt_end": "2026-12-14",
+    "docs": "2026-12-23",
+    "winner": "2026-12-17",
+    "contract_start": "2026-12-23",
+    "contract_end": "2026-12-23",
+    "move_in": "2031-08"
+  },
+  "highlights": [
+    "청라 아크원 푸르지오 무순위",
+    "전국 거주 무주택세대구성원 대상",
+    "청약통장 가입여부 무관"
+  ],
+  "_model": "gemini-3.5-flash-lite",
+  "_source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910321&pblancNo=2026910321&atchmnflSeqNo=2050056&atchmnflSn=2",
+  "_hash": "9e9dd74c669c"
+}

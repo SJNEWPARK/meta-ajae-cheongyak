@@ -1,6 +1,6 @@
 {
  "status": {
-  "청약홈": "OK 356건",
+  "청약홈": "OK 358건",
   "마이홈": "건너뜀: 마이홈: NODATA_ERROR",
   "LH": "OK 15건",
   "서울 SH": "OK 4건",
@@ -8,10 +8,18 @@
   "공고문 읽기(Gemini)": "켜짐",
   "입지": "카카오맵"
  },
- "active": 29,
+ "active": 30,
  "made": 6,
  "skipped_published": 0,
  "list_only": [
+  {
+   "category": "아파트 분양",
+   "name": "서초 롯데캐슬 아트팰리스",
+   "region": "서울 서초구 서초동",
+   "schedule": "접수 12.14(월)~12.17(목)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547"
+  },
   {
    "category": "아파트 분양",
    "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",

@@ -1,23 +1,24 @@
 {
-  "notice_key": "applyhome-2026910310-2026910310",
+  "notice_key": "applyhome-2026910321-2026910321",
   "keyword": "청약",
   "badge": "무순위 줍줍",
-  "region_text": "인천 계양구 동양동",
-  "series_title": "계양신도시 카이브 유보라(AC3BL)",
-  "title": "계양신도시 카이브 유보라(AC3BL)",
+  "region_text": "인천 서해구 청라동",
+  "series_title": "청라 아크원 푸르지오",
+  "title": "청라 아크원 푸르지오",
   "source": "청약홈",
-  "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910310&pblancNo=2026910310",
-  "schedule_text": "접수 12.9(수)",
-  "dday": "접수 D-1",
+  "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910321&pblancNo=2026910321",
+  "schedule_text": "접수 12.14(월)",
+  "dday": "접수 D-5",
   "facts": [
-    "84㎡ 최고 8.3억 · 주변 매매 중위 4.2억 (8건) (+96% 수준)",
-    "잔금대출 최대 5.8억(LTV 70%) → 필요 현금 약 2.5억",
+    "84㎡ 최고 9.2억",
+    "잔금대출 최대 6억(LTV 70%) → 필요 현금 약 3.2억",
     "전매 3년 · 실거주 없음 · 재당첨 없음",
-    "성년 무주택 세대구성원 · 수도권(인천, 서울, 경기) 거주자",
-    "같은 날 발표: 계양신도시 카이브 유보라(AC4BL) (중복 청약 주의)"
+    "성년 무주택 세대구성원 · 전국에 거주하는 무주택세대구성원",
+    "청라국제도시역 직선 2,244m",
+    "같은 날 발표: 세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L8블록, 꽃나루마을 26단지), 평택 고덕 우미 린 더 프리미어 (중복 청약 주의)"
   ],
   "warnings": [
-    "입지: 접속 실패: https://dapi.kakao.com/v2/local/search/address.json ("
+    "주변 실거래: 주소에서 시군구를 찾지 못해 실거래 비교를 못 했습니다"
   ],
   "card_titles": [
     "돈: 분양가·대출·현금",
@@ -25,93 +26,26 @@
     "입지·상품성",
     "일정"
   ],
-  "caption": "[무순위 줍줍] 인천 계양구 동양동 계양신도시 카이브 유보라(AC3BL)\n\n📅 접수 12.9(수) · 발표 12.14(월)\n💰 84㎡ 최고 8.3억 / 주변 매매 중위 4.2억 (8건) (+96% 수준)\n🏦 잔금대출 최대 5.8억(LTV 70%) → 필요 현금 약 2.5억\n🔒 전매 3년 · 실거주 없음 · 재당첨 없음\n✅ 성년 무주택 세대구성원 · 수도권(인천, 서울, 경기) 거주자\n⚠️ 같은 날 발표: 계양신도시 카이브 유보라(AC4BL) (중복 청약 주의)\n\n※ 주변 거래가: 인천 동양동 아파트 매매 실거래, 같은 면적대(±7%), 최근 6개월 신고분 중위값 · 국토교통부. 호가가 아닌 신고된 계약이며, 차익을 보장하지 않습니다.\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: 청약홈, 국토교통부 실거래가\n\n#청약 #메타아재 #내집마련 #줍줍 #무순위청약 #인천청약 #계양구",
+  "caption": "[무순위 줍줍] 인천 서해구 청라동 청라 아크원 푸르지오\n\n📅 접수 12.14(월) · 발표 12.17(목)\n💰 84㎡ 최고 9.2억\n🏦 잔금대출 최대 6억(LTV 70%) → 필요 현금 약 3.2억\n🔒 전매 3년 · 실거주 없음 · 재당첨 없음\n✅ 성년 무주택 세대구성원 · 전국에 거주하는 무주택세대구성원\n🚇 청라국제도시역 직선 2,244m\n⚠️ 같은 날 발표: 세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L8블록, 꽃나루마을 26단지), 평택 고덕 우미 린 더 프리미어 (중복 청약 주의)\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: 청약홈, 카카오맵\n\n#청약 #메타아재 #내집마련 #줍줍 #무순위청약 #인천청약 #서해구",
   "alt_texts": [
-    "계양신도시 카이브 유보라(AC3BL) 자금 계획",
-    "계양신도시 카이브 유보라(AC3BL) 청약 자격과 규제",
-    "계양신도시 카이브 유보라(AC3BL) 입지와 단지 정보",
-    "계양신도시 카이브 유보라(AC3BL) 청약 일정"
+    "청라 아크원 푸르지오 자금 계획",
+    "청라 아크원 푸르지오 청약 자격과 규제",
+    "청라 아크원 푸르지오 입지와 단지 정보",
+    "청라 아크원 푸르지오 청약 일정"
   ],
   "image_paths": [
-    "cards/applyhome-2026910310-2026910310/1.png",
-    "cards/applyhome-2026910310-2026910310/2.png",
-    "cards/applyhome-2026910310-2026910310/3.png",
-    "cards/applyhome-2026910310-2026910310/4.png"
+    "cards/applyhome-2026910321-2026910321/1.png",
+    "cards/applyhome-2026910321-2026910321/2.png",
+    "cards/applyhome-2026910321-2026910321/3.png",
+    "cards/applyhome-2026910321-2026910321/4.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910310-2026910310/1.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910310-2026910310/2.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910310-2026910310/3.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910310-2026910310/4.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910321-2026910321/1.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910321-2026910321/2.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910321-2026910321/3.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910321-2026910321/4.png"
   ],
-  "created_at": "2026-12-08T16:53:32+09:00",
+  "created_at": "2026-12-09T15:56:12+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 2,
-  "reels": {
-    "headline": [
-      "계양신도시 무순위 줍줍!",
-      "카이브 유보라 AC3BL 청약 정보"
-    ],
-    "sentences": [
-      {
-        "text": "인천 계양구 동양동에 위치한 계양신도시 카이브 유보라 무순위 줍줍 공고입니다.",
-        "emotion": "smile",
-        "caption": [
-          "인천 계양구 동양동",
-          "계양신도시 카이브 유보라 무순위"
-        ],
-        "badge": "무순위 줍줍"
-      },
-      {
-        "text": "84제곱미터 최고 분양가는 8.3억 원이고 잔금대출 최대 5.8억 원을 제외하면 필요 현금은 약 2.5억 원입니다.",
-        "emotion": "thinking",
-        "caption": [
-          "최고 8.3억 원",
-          "필요 현금 약 2.5억 원"
-        ],
-        "badge": "분양가"
-      },
-      {
-        "text": "수도권에 거주하는 성년 무주택 세대구성원이라면 신청할 수 있습니다.",
-        "emotion": "smile",
-        "caption": [
-          "수도권 거주 성년",
-          "무주택 세대구성원"
-        ],
-        "badge": "자격"
-      },
-      {
-        "text": "접수일은 12월 9일 수요일 하루 동안 진행됩니다.",
-        "emotion": "surprised",
-        "caption": [
-          "접수일 12월 9일 수요일",
-          "접수 D-1"
-        ],
-        "badge": "일정"
-      },
-      {
-        "text": "같은 날 발표하는 AC4BL 단지와 중복 청약은 안 되니 주의해야 합니다.",
-        "emotion": "serious",
-        "caption": [
-          "같은 날 AC4BL 발표",
-          "중복 청약 주의"
-        ],
-        "badge": "주의"
-      }
-    ],
-    "credit": "자료: 청약홈",
-    "source": "ai:gemini-3.5-flash-lite",
-    "backgrounds": [
-      "cards/applyhome-2026910310-2026910310/1.png",
-      "cards/applyhome-2026910310-2026910310/2.png",
-      "cards/applyhome-2026910310-2026910310/3.png"
-    ],
-    "background_blur": 26,
-    "video_path": "reels/20261208/draft02.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261208/draft02.mp4",
-    "cover_path": "reels/20261208/draft02_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261208/draft02_cover.jpg",
-    "duration": 25.13,
-    "rendered_at": "2026-12-08T17:36:11+09:00"
-  }
+  "number": 2
 }
