@@ -45,5 +45,72 @@
   ],
   "created_at": "2026-12-10T19:36:22+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 3
+  "number": 3,
+  "reels": {
+    "headline": [
+      "평택 고덕 우미 린 더 프리미어",
+      "무순위 줍줍 접수 12.14(월)"
+    ],
+    "sentences": [
+      {
+        "text": "경기 평택시에서 평택 고덕 우미 린 더 프리미어 무순위 줍줍 공고가 나왔습니다.",
+        "emotion": "happy",
+        "caption": [
+          "경기 평택시",
+          "무순위 줍줍 공고"
+        ],
+        "badge": "무순위 줍줍"
+      },
+      {
+        "text": "111제곱미터 최고 분양가는 6억 7천만 원이고 필요 현금은 약 2억 원입니다.",
+        "emotion": "thinking",
+        "caption": [
+          "최고 6.7억 원",
+          "필요 현금 약 2억"
+        ],
+        "badge": "분양가"
+      },
+      {
+        "text": "전국에 거주하는 성년 무주택세대구성원이라면 누구나 신청할 수 있어요.",
+        "emotion": "smile",
+        "caption": [
+          "전국 거주 성년",
+          "무주택세대구성원"
+        ],
+        "badge": "신청자격"
+      },
+      {
+        "text": "접수는 12월 14일 월요일에 진행되니 일정을 꼭 확인해 보세요.",
+        "emotion": "serious",
+        "caption": [
+          "접수 12.14(월)",
+          "일정 확인 필수"
+        ],
+        "badge": "접수일정"
+      },
+      {
+        "text": "같은 날 발표되는 다른 단지와 중복 청약이 불가하니 주의해야 합니다.",
+        "emotion": "worried",
+        "caption": [
+          "같은 날 발표 단지",
+          "중복 청약 주의"
+        ],
+        "badge": "주의사항"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026910320-2026910320/1.png",
+      "cards/applyhome-2026910320-2026910320/2.png",
+      "cards/applyhome-2026910320-2026910320/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261210/draft03.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261210/draft03.mp4",
+    "cover_path": "reels/20261210/draft03_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261210/draft03_cover.jpg",
+    "duration": 22.63,
+    "rendered_at": "2026-12-10T20:37:09+09:00"
+  }
 }

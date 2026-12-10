@@ -45,5 +45,72 @@
   ],
   "created_at": "2026-12-10T19:36:12+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 1
+  "number": 1,
+  "reels": {
+    "headline": [
+      "용인 중앙하이츠 줍줍",
+      "시세보다 저렴한 무순위 공고 떴어요"
+    ],
+    "sentences": [
+      {
+        "text": "경기 용인시 기흥구 마북동에 중앙하이츠 구성 플랫폼시티 무순위 공고가 나왔습니다.",
+        "emotion": "smile",
+        "caption": [
+          "경기 용인시 기흥구 마북동",
+          "중앙하이츠 구성 플랫폼시티 줍줍"
+        ],
+        "badge": "무순위 줍줍"
+      },
+      {
+        "text": "84제곱미터 최고 분양가는 8.5억 원이고 잔금대출은 최대 3.4억 원까지 가능해요.",
+        "emotion": "thinking",
+        "caption": [
+          "84㎡ 최고 8.5억 원",
+          "잔금대출 최대 3.4억 원"
+        ],
+        "badge": "분양가"
+      },
+      {
+        "text": "수도권에 거주하는 성년 무주택 세대구성원이라면 누구나 신청할 수 있습니다.",
+        "emotion": "happy",
+        "caption": [
+          "수도권 거주 성년",
+          "무주택 세대구성원 대상"
+        ],
+        "badge": "자격조건"
+      },
+      {
+        "text": "접수일은 12월 14일 월요일이라서 일정을 꼭 확인하셔야 해요.",
+        "emotion": "serious",
+        "caption": [
+          "접수 12.14(월)",
+          "일정을 확인하세요"
+        ],
+        "badge": "접수일정"
+      },
+      {
+        "text": "같은 날 발표되는 다른 단지와 중복 청약이 안 되니 주의해 주세요.",
+        "emotion": "worried",
+        "caption": [
+          "같은 날 발표 단지",
+          "중복 청약 주의"
+        ],
+        "badge": "주의사항"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026910315-2026910315/1.png",
+      "cards/applyhome-2026910315-2026910315/2.png",
+      "cards/applyhome-2026910315-2026910315/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261210/draft01.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261210/draft01.mp4",
+    "cover_path": "reels/20261210/draft01_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261210/draft01_cover.jpg",
+    "duration": 23.79,
+    "rendered_at": "2026-12-10T20:34:22+09:00"
+  }
 }
