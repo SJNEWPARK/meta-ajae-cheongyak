@@ -20,60 +20,47 @@
 
 ---
 
-## 오늘의 카드 (2026-12-09 16:56 기준)
+## 오늘의 카드 (2026-12-10 19:41 기준)
 
 **6세트**가 올리기를 기다리고 있습니다.
 
-### 1. [무순위 줍줍] 인천 계양구 동양동 계양신도시 카이브 유보라(AC3BL)
+### 1. [무순위 줍줍] 경기 용인시 기흥구 마북동 중앙하이츠 구성 플랫폼시티
 
-- 접수 12.9(수) · 오늘 마감 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910310&pblancNo=2026910310)
-- 84㎡ 최고 8.3억 · 주변 매매 중위 4.2억 (8건) (+96% 수준)
-- 잔금대출 최대 5.8억(LTV 70%) → 필요 현금 약 2.5억
-- 전매 3년 · 실거주 없음 · 재당첨 없음
-- 성년 무주택 세대구성원 · 수도권(인천, 서울, 경기) 거주자
-- 박촌역 직선 712m
-- 같은 날 발표: 계양신도시 카이브 유보라(AC4BL) (중복 청약 주의)
+- 접수 12.14(월) · 접수 D-4 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910315&pblancNo=2026910315)
+- 84㎡ 최고 8.5억 · 주변 매매 중위 11.5억 (6건) (-26% 수준)
+- 잔금대출 최대 3.4억(LTV 40%) → 필요 현금 약 5.1억
+- 전매 3년 · 실거주 없음 · 재당첨 10년
+- 성년 무주택 세대구성원 · 수도권(경기도·서울특별시·인천광역시) 거주
+- 구성역 직선 1,101m
+- 같은 날 발표: 세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L8블록, 꽃나루마을 26단지), 청라 아크원 푸르지오, 평택 고덕 우미 린 더 프리미어 (중복 청약 주의)
 
 <p>
-<img src="cards/applyhome-2026910310-2026910310/1.png" width="180">
-<img src="cards/applyhome-2026910310-2026910310/2.png" width="180">
-<img src="cards/applyhome-2026910310-2026910310/3.png" width="180">
-<img src="cards/applyhome-2026910310-2026910310/4.png" width="180">
+<img src="cards/applyhome-2026910315-2026910315/1.png" width="180">
+<img src="cards/applyhome-2026910315-2026910315/2.png" width="180">
+<img src="cards/applyhome-2026910315-2026910315/3.png" width="180">
+<img src="cards/applyhome-2026910315-2026910315/4.png" width="180">
 </p>
-
-▶ [릴스 25초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261209/draft01.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261209/draft01_cover.jpg" width="110">
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 계양신도시 카이브 유보라 / 무순위 줍줍 오늘 접수 마감이에요
-- 1. 인천 계양구 동양동에 위치한 계양신도시 카이브 유보라 무순위 줍줍 공고입니다.  _(자막: 인천 계양구 동양동 / 무순위 줍줍 공고 · 표정: `surprised`)_
-- 2. 분양가는 84㎡ 최고 8.3억 원이며 잔금대출을 제외하고 필요 현금은 약 2.5억 원입니다.  _(자막: 최고 8.3억 원 / 필요 현금 약 2.5억 원 · 표정: `serious`)_
-- 3. 수도권에 거주하는 성년 무주택 세대구성원이라면 청약을 신청하실 수 있어요.  _(자막: 수도권 거주 성년 / 무주택 세대구성원 · 표정: `smile`)_
-- 4. 접수는 오늘 12월 9일에 진행되니 일정을 꼭 확인해 주세요.  _(자막: 접수 12.9 / 오늘 마감 · 표정: `worried`)_
-- 5. 같은 날 발표되는 AC4BL 블록과 중복 청약은 안 되니 주의하셔야 합니다.  _(자막: 같은 날 발표 / 중복 청약 주의 · 표정: `serious`)_
-
-</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
-[무순위 줍줍] 인천 계양구 동양동 계양신도시 카이브 유보라(AC3BL)
+[무순위 줍줍] 경기 용인시 기흥구 마북동 중앙하이츠 구성 플랫폼시티
 
-📅 접수 12.9(수) · 발표 12.14(월)
-💰 84㎡ 최고 8.3억 / 주변 매매 중위 4.2억 (8건) (+96% 수준)
-🏦 잔금대출 최대 5.8억(LTV 70%) → 필요 현금 약 2.5억
-🔒 전매 3년 · 실거주 없음 · 재당첨 없음
-✅ 성년 무주택 세대구성원 · 수도권(인천, 서울, 경기) 거주자
-🚇 박촌역 직선 712m
-⚠️ 같은 날 발표: 계양신도시 카이브 유보라(AC4BL) (중복 청약 주의)
+📅 접수 12.14(월) · 발표 12.17(목)
+💰 84㎡ 최고 8.5억 / 주변 매매 중위 11.5억 (6건) (-26% 수준)
+🏦 잔금대출 최대 3.4억(LTV 40%) → 필요 현금 약 5.1억
+🔒 전매 3년 · 실거주 없음 · 재당첨 10년
+✅ 성년 무주택 세대구성원 · 수도권(경기도·서울특별시·인천광역시) 거주
+🚇 구성역 직선 1,101m
+⚠️ 같은 날 발표: 세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L8블록, 꽃나루마을 26단지), 청라 아크원 푸르지오, 평택 고덕 우미 린 더 프리미어 (중복 청약 주의)
 
-※ 주변 거래가: 인천 동양동 아파트 매매 실거래, 같은 면적대(±7%), 최근 6개월 신고분 중위값 · 국토교통부. 호가가 아닌 신고된 계약이며, 차익을 보장하지 않습니다.
+※ 주변 거래가: 경기 용인시 기흥구 준공 10년 이내 아파트 매매 실거래, 같은 면적대(±7%), 최근 6개월 신고분 중위값 · 국토교통부. 호가가 아닌 신고된 계약이며, 차익을 보장하지 않습니다.
 ※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.
 ※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.
 
 출처: 청약홈, 국토교통부 실거래가, 카카오맵
 
-#청약 #메타아재 #내집마련 #줍줍 #무순위청약 #인천청약 #계양구
+#청약 #메타아재 #내집마련 #줍줍 #무순위청약 #경기청약 #기흥구
 ```
 
 </details>
@@ -82,13 +69,13 @@
 
 ### 2. [무순위 줍줍] 인천 서해구 청라동 청라 아크원 푸르지오
 
-- 접수 12.14(월) · 접수 D-5 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910321&pblancNo=2026910321)
+- 접수 12.14(월) · 접수 D-4 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910321&pblancNo=2026910321)
 - 84㎡ 최고 9.2억
 - 잔금대출 최대 6억(LTV 70%) → 필요 현금 약 3.2억
 - 전매 3년 · 실거주 없음 · 재당첨 없음
 - 성년 무주택 세대구성원 · 전국에 거주하는 무주택세대구성원
 - 청라국제도시역 직선 2,244m
-- 같은 날 발표: 세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L8블록, 꽃나루마을 26단지), 평택 고덕 우미 린 더 프리미어 (중복 청약 주의)
+- 같은 날 발표: 세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L8블록, 꽃나루마을 26단지), 중앙하이츠 구성 플랫폼시티, 평택 고덕 우미 린 더 프리미어 (중복 청약 주의)
 - ⚠️ 확인 필요: 주변 실거래: 주소에서 시군구를 찾지 못해 실거래 비교를 못 했습니다
 
 <p>
@@ -97,19 +84,6 @@
 <img src="cards/applyhome-2026910321-2026910321/3.png" width="180">
 <img src="cards/applyhome-2026910321-2026910321/4.png" width="180">
 </p>
-
-▶ [릴스 24초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261209/draft02.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261209/draft02_cover.jpg" width="110">
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 인천 청라 아크원 푸르지오 / 무순위 줍줍 청약 정보 확인하세요
-- 1. 인천 서해구 청라동에 청라 아크원 푸르지오 무순위 줍줍 공고가 나왔습니다.  _(자막: 인천 청라 아크원 푸르지오 / 무순위 줍줍 공고 · 표정: `happy`)_
-- 2. 84제곱미터 분양가는 최고 9.2억 원이며 잔금대출 최대 6억 원을 제외하면 필요 현금은 약 3.2억 원입니다.  _(자막: 최고 9.2억 원 / 필요 현금 약 3.2억 원 · 표정: `serious`)_
-- 3. 전국에 거주하는 성년 무주택세대구성원이라면 신청할 수 있습니다.  _(자막: 전국 거주 / 성년 무주택세대구성원 · 표정: `smile`)_
-- 4. 접수는 12월 14일 월요일 하루 동안 진행됩니다.  _(자막: 접수 12.14(월) / 접수 D-5 · 표정: `surprised`)_
-- 5. 같은 날 발표되는 다른 단지와 중복 청약이 불가능하니 주의해야 합니다.  _(자막: 같은 날 발표 / 중복 청약 주의 · 표정: `worried`)_
-
-</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
@@ -122,7 +96,7 @@
 🔒 전매 3년 · 실거주 없음 · 재당첨 없음
 ✅ 성년 무주택 세대구성원 · 전국에 거주하는 무주택세대구성원
 🚇 청라국제도시역 직선 2,244m
-⚠️ 같은 날 발표: 세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L8블록, 꽃나루마을 26단지), 평택 고덕 우미 린 더 프리미어 (중복 청약 주의)
+⚠️ 같은 날 발표: 세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L8블록, 꽃나루마을 26단지), 중앙하이츠 구성 플랫폼시티, 평택 고덕 우미 린 더 프리미어 (중복 청약 주의)
 ※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.
 ※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.
 
@@ -137,13 +111,13 @@
 
 ### 3. [무순위 줍줍] 경기 평택시 평택 고덕 우미 린 더 프리미어
 
-- 접수 12.14(월) · 접수 D-5 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910320&pblancNo=2026910320)
+- 접수 12.14(월) · 접수 D-4 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910320&pblancNo=2026910320)
 - 111㎡ 최고 6.7억 · 주변 매매 중위 6.9억 (19건) (-3% 수준)
 - 잔금대출 최대 4.7억(LTV 70%) → 필요 현금 약 2억
 - 전매 3년 · 실거주 없음 · 재당첨 없음
 - 성년 무주택 세대구성원 · 전국에 거주하는 무주택세대구성원
 - 서정리역 직선 2,186m
-- 같은 날 발표: 세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L8블록, 꽃나루마을 26단지), 청라 아크원 푸르지오 (중복 청약 주의)
+- 같은 날 발표: 세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L8블록, 꽃나루마을 26단지), 중앙하이츠 구성 플랫폼시티, 청라 아크원 푸르지오 (중복 청약 주의)
 
 <p>
 <img src="cards/applyhome-2026910320-2026910320/1.png" width="180">
@@ -151,18 +125,6 @@
 <img src="cards/applyhome-2026910320-2026910320/3.png" width="180">
 <img src="cards/applyhome-2026910320-2026910320/4.png" width="180">
 </p>
-
-▶ [릴스 20초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261209/draft03.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261209/draft03_cover.jpg" width="110">
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 평택 고덕 우미 린 더 프리미어 / 전국 무주택자 주목할 무순위 줍줍 공고
-- 1. 평택 고덕 우미 린 더 프리미어 무순위 줍줍 공고가 나왔습니다.  _(자막: 평택 고덕 우미 린 더 프리미어 / 무순위 줍줍 공고 · 표정: `happy`)_
-- 2. 111제곱미터 분양가는 최고 6억 7천만 원이며 잔금대출은 최대 4억 7천만 원까지 가능해요.  _(자막: 최고 분양가 6.7억 원 / 필요 현금 약 2억 원 · 표정: `thinking`)_
-- 3. 전국에 거주하는 성년 무주택세대구성원이면 누구나 신청할 수 있습니다.  _(자막: 전국 거주 무주택자 / 성년 세대구성원 · 표정: `smile`)_
-- 4. 접수일은 12월 14일 월요일이며 같은 날 발표하는 다른 단지와 중복 청약은 안 돼요.  _(자막: 접수 12.14(월) / 중복 청약 주의 · 표정: `serious`)_
-
-</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
@@ -175,7 +137,7 @@
 🔒 전매 3년 · 실거주 없음 · 재당첨 없음
 ✅ 성년 무주택 세대구성원 · 전국에 거주하는 무주택세대구성원
 🚇 서정리역 직선 2,186m
-⚠️ 같은 날 발표: 세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L8블록, 꽃나루마을 26단지), 청라 아크원 푸르지오 (중복 청약 주의)
+⚠️ 같은 날 발표: 세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L8블록, 꽃나루마을 26단지), 중앙하이츠 구성 플랫폼시티, 청라 아크원 푸르지오 (중복 청약 주의)
 
 ※ 주변 거래가: 경기 평택시 준공 10년 이내 아파트 매매 실거래, 같은 면적대(±7%), 최근 6개월 신고분 중위값 · 국토교통부. 호가가 아닌 신고된 계약이며, 차익을 보장하지 않습니다.
 ※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.
@@ -190,9 +152,48 @@
 
 ---
 
-### 4. [공공분양] 경기 화성시 병점구 진안동 병점복합타운 주복1블록 공공분양
+### 4. [임의공급] 경기 김포시 풍무역세권 수자인 그라센트 2차(6차)
 
-- 접수 12.7(월)~12.10(목) · 마감 D-1 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611)
+- 접수 12.11(금)~12.15(화) · 접수 D-1 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940269&pblancNo=2026940269)
+- 105㎡ 최고 8.3억 · 주변 매매 중위 6.9억 (55건) (+20% 수준)
+- 잔금대출 최대 5.8억(LTV 70%) → 필요 현금 약 2.5억
+- 전매 3년 · 실거주 없음 · 재당첨 10년
+- 성년 무주택 세대구성원 · 국내에 거주하는 만19세 이상인 분
+
+<p>
+<img src="cards/applyhome-2026940269-2026940269/1.png" width="180">
+<img src="cards/applyhome-2026940269-2026940269/2.png" width="180">
+<img src="cards/applyhome-2026940269-2026940269/3.png" width="180">
+<img src="cards/applyhome-2026940269-2026940269/4.png" width="180">
+</p>
+
+<details><summary>인스타 글(캡션) 보기</summary>
+
+```
+[임의공급] 경기 김포시 풍무역세권 수자인 그라센트 2차(6차)
+
+📅 접수 12.11(금)~12.15(화) · 발표 12.18(금)
+💰 105㎡ 최고 8.3억 / 주변 매매 중위 6.9억 (55건) (+20% 수준)
+🏦 잔금대출 최대 5.8억(LTV 70%) → 필요 현금 약 2.5억
+🔒 전매 3년 · 실거주 없음 · 재당첨 10년
+✅ 성년 무주택 세대구성원 · 국내에 거주하는 만19세 이상인 분
+
+※ 주변 거래가: 경기 김포시 준공 10년 이내 아파트 매매 실거래, 같은 면적대(±7%), 최근 6개월 신고분 중위값 · 국토교통부. 호가가 아닌 신고된 계약이며, 차익을 보장하지 않습니다.
+※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.
+※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.
+
+출처: 청약홈, 국토교통부 실거래가
+
+#청약 #메타아재 #내집마련 #경기청약 #김포시
+```
+
+</details>
+
+---
+
+### 5. [공공분양] 경기 화성시 병점구 진안동 병점복합타운 주복1블록 공공분양
+
+- 접수 12.7(월)~12.10(목) · 오늘 마감 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611)
 - 84㎡ 최고 6.9억 · 주변 매매 중위 3.5억 (40건) (+96% 수준)
 - 잔금대출 최대 4.8억(LTV 70%) → 필요 현금 약 2.1억
 - 전매 6개월 · 실거주 2~3년 · 재당첨 10년
@@ -232,53 +233,10 @@
 
 ---
 
-### 5. [아파트 분양] 인천 연수구 송도동 송도 대광로제비앙 모아엘가
-
-- 접수 12.7(월)~12.9(수) · 오늘 마감 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000574&pblancNo=2026000574)
-- 84㎡ 최고 8.9억 · 주변 매매 중위 7.3억 (409건) (+22% 수준)
-- 잔금대출 최대 6억(LTV 70%) → 필요 현금 약 2.9억
-- 전매 6개월 · 실거주 없음 · 재당첨 없음
-- 가입 12개월 이상 · 세대원도 1순위 가능
-- 캠퍼스타운역 직선 2,365m
-- 같은 날 발표: 경북도청 푸르지오 퍼스티온, 사천선인지구 S4블록(한림풀에버), 세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L6블록, 꽃나루마을 16단지) (중복 청약 주의)
-
-<p>
-<img src="cards/applyhome-2026000574-2026000574/1.png" width="180">
-<img src="cards/applyhome-2026000574-2026000574/2.png" width="180">
-<img src="cards/applyhome-2026000574-2026000574/3.png" width="180">
-<img src="cards/applyhome-2026000574-2026000574/4.png" width="180">
-</p>
-
-<details><summary>인스타 글(캡션) 보기</summary>
-
-```
-[아파트 분양] 인천 연수구 송도동 송도 대광로제비앙 모아엘가
-
-📅 접수 12.7(월)~12.9(수) · 발표 12.15(화)
-💰 84㎡ 최고 8.9억 / 주변 매매 중위 7.3억 (409건) (+22% 수준)
-🏦 잔금대출 최대 6억(LTV 70%) → 필요 현금 약 2.9억
-🔒 전매 6개월 · 실거주 없음 · 재당첨 없음
-✅ 가입 12개월 이상 · 세대원도 1순위 가능
-🚇 캠퍼스타운역 직선 2,365m
-⚠️ 같은 날 발표: 경북도청 푸르지오 퍼스티온, 사천선인지구 S4블록(한림풀에버), 세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L6블록, 꽃나루마을 16단지) (중복 청약 주의)
-
-※ 주변 거래가: 인천 송도동 준공 10년 이내 아파트 매매 실거래, 같은 면적대(±7%), 최근 6개월 신고분 중위값 · 국토교통부. 호가가 아닌 신고된 계약이며, 차익을 보장하지 않습니다.
-※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.
-※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.
-
-출처: 청약홈, 국토교통부 실거래가, 카카오맵
-
-#청약 #메타아재 #내집마련 #인천청약 #연수구
-```
-
-</details>
-
----
-
 ### 6. [아파트 분양] 경기 용인시 처인구 원삼면 용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)
 
-- 접수 12.7(월)~12.10(목) · 마감 D-1 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000612&pblancNo=2026000612)
-- 84㎡ 최고 5.7억 · 주변 매매 중위 5.2억 (234건) (+8% 수준)
+- 접수 12.7(월)~12.10(목) · 오늘 마감 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000612&pblancNo=2026000612)
+- 84㎡ 최고 5.7억 · 주변 매매 중위 5.3억 (236건) (+7% 수준)
 - 잔금대출 최대 4억(LTV 70%) → 필요 현금 약 1.7억
 - 전매 3년 · 실거주 없음 · 재당첨 10년
 - 가입 12개월 이상 · 세대원도 1순위 가능
@@ -298,7 +256,7 @@
 [아파트 분양] 경기 용인시 처인구 원삼면 용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)
 
 📅 접수 12.7(월)~12.10(목) · 발표 12.16(수)
-💰 84㎡ 최고 5.7억 / 주변 매매 중위 5.2억 (234건) (+8% 수준)
+💰 84㎡ 최고 5.7억 / 주변 매매 중위 5.3억 (236건) (+7% 수준)
 🏦 잔금대출 최대 4억(LTV 70%) → 필요 현금 약 1.7억
 🔒 전매 3년 · 실거주 없음 · 재당첨 10년
 ✅ 가입 12개월 이상 · 세대원도 1순위 가능
@@ -327,12 +285,10 @@
 | 아파트 분양 | [의왕역 한신더휴(조합원 취소분)](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618) | 경기 의왕시 삼동 | 접수 12.14(월)~12.17(목) | 청약홈 |
 | 공공분양 | [의정부법조타운지구 S1블록 공공분양주택](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000621&pblancNo=2026000621) | 경기 의정부시 고산동 | 접수 12.15(화)~12.18(금) | 청약홈 |
 | 공공분양 | [의정부법조타운지구 S3블록 공공분양주택](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617) | 경기 의정부시 고산동 | 접수 12.15(화)~12.18(금) | 청약홈 |
-| 분양주택 | [병점복합타운 주복1블록 공공분양주택](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061217&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027) | 경기 | 마감 12.10(목) | LH |
-| 분양주택 | [의정부우정 A-1블록 공공분양주택 잔여세대 추가입주자모집공고(순번추첨 동](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061211&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027) | 경기 | 마감 12.10(목) | LH |
+| 분양주택 | [화성동탄2 C-27블록 오피스텔 분양광고](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061218&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027) | 경기 | 마감 12.17(목) | LH |
 | 분양주택 | [의정부법조타운 S1블록 공공분양주택](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061222&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027) | 경기 | 마감 12.18(금) | LH |
 | 분양주택 | [의정부법조타운 S3블록 공공분양주택](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061221&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027) | 경기 | 마감 12.18(금) | LH |
-| 영구임대 | [옹진백령 영구임대(마을정비형) 예비입주자 모집](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021055&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026) | 인천 | 마감 12.9(수) | LH |
-| 행복주택(신혼희망) | [의왕월암 A-1, A-3블록 신혼희망타운 행복주택](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021137&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026) | 경기 | 마감 12.10(목) | LH |
+| 장기전세 | [[정정공고]2026 하남시 장기전세 예비입주자 모집](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021192&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026) | 경기 | 마감 12.23(수) | LH |
 | 행복주택 | [서울가좌,휘경 행복주택 예비입주자 모집](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021145&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026) | 서울 | 마감 12.15(화) | LH |
 | 매입임대 | [[서울지역본부] 26년 4차 기숙사형 청년주택 예비입주자 모집](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026) | 서울 | 마감 12.16(수) | LH |
 | 매입임대 | [[서울지역본부] 26년 4차 신혼·신생아 매입임대Ⅰ 예비입주자 모집](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021156&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026) | 서울 | 마감 12.16(수) | LH |
@@ -340,7 +296,9 @@
 | 매입임대 | [[서울지역본부] 26년 4차 청년 매입임대주택 예비입주자 모집](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021160&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026) | 서울 | 마감 12.16(수) | LH |
 | 국민임대 | [하남풍산3단지 국민임대 예비입주자 모집](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021161&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026) | 경기 | 마감 12.16(수) | LH |
 | 집주인임대 | [[경기남부] 집주인 임대주택 예비입주자 모집](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021166&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=36&mi=1026) | 경기 | 마감 12.22(화) | LH |
-| 행복주택 | [20261207_부천시 행복주택 예비입주자 모집](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026) | 경기 | 마감 12.23(수) | LH |
+| 매입임대 | [[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021154&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026) | 경기 | 마감 12.23(수) | LH |
+| 매입임대 | [[경기북부] 2026년 기숙사형 청년주택 예비입주자 모집공고 (구리시, ](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021150&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026) | 경기 | 마감 12.23(수) | LH |
+| 행복주택 | [[정정공고]20261207_부천시 행복주택 예비입주자 모집](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026) | 경기 | 마감 12.23(수) | LH |
 | 도시형생활주택 | [2026-2차 신내의료안심주택 잔여세대](https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314144) | 서울 | 공고 11.30(월) | SH |
 | 영구임대주택 | [2026년 영구임대주택 예비입주자 모집](https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313610) | 서울 | 공고 11.19(목) | SH |
 | 장기안심주택 | [2026년 제2차 보증금지원형 장기안심주택](https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313843) | 서울 | 공고 11.25(수) | SH |
@@ -350,7 +308,7 @@
 
 | 경로 | 상태 |
 | --- | --- |
-| 청약홈 | OK 358건 |
+| 청약홈 | OK 360건 |
 | 마이홈 | 건너뜀: 마이홈: NODATA_ERROR |
 | LH | OK 15건 |
 | 서울 SH | OK 4건 |

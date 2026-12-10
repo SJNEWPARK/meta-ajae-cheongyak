@@ -1,6 +1,6 @@
 {
  "status": {
-  "청약홈": "OK 358건",
+  "청약홈": "OK 360건",
   "마이홈": "건너뜀: 마이홈: NODATA_ERROR",
   "LH": "OK 15건",
   "서울 SH": "OK 4건",
@@ -62,19 +62,11 @@
   },
   {
    "category": "분양주택",
-   "name": "병점복합타운 주복1블록 공공분양주택",
+   "name": "화성동탄2 C-27블록 오피스텔 분양광고",
    "region": "경기",
-   "schedule": "마감 12.10(목)",
+   "schedule": "마감 12.17(목)",
    "source": "LH",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061217&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
-  },
-  {
-   "category": "분양주택",
-   "name": "의정부우정 A-1블록 공공분양주택 잔여세대 추가입주자모집공고(순번추첨 동호지정)",
-   "region": "경기",
-   "schedule": "마감 12.10(목)",
-   "source": "LH",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061211&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061218&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
   },
   {
    "category": "분양주택",
@@ -93,20 +85,12 @@
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061221&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
   },
   {
-   "category": "영구임대",
-   "name": "옹진백령 영구임대(마을정비형) 예비입주자 모집",
-   "region": "인천",
-   "schedule": "마감 12.9(수)",
-   "source": "LH",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021055&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
-  },
-  {
-   "category": "행복주택(신혼희망)",
-   "name": "의왕월암 A-1, A-3블록 신혼희망타운 행복주택",
+   "category": "장기전세",
+   "name": "[정정공고]2026 하남시 장기전세 예비입주자 모집",
    "region": "경기",
-   "schedule": "마감 12.10(목)",
+   "schedule": "마감 12.23(수)",
    "source": "LH",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021137&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026"
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021192&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026"
   },
   {
    "category": "행복주택",
@@ -165,12 +149,28 @@
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021166&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=36&mi=1026"
   },
   {
-   "category": "행복주택",
-   "name": "20261207_부천시 행복주택 예비입주자 모집",
+   "category": "매입임대",
+   "name": "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집",
    "region": "경기",
    "schedule": "마감 12.23(수)",
    "source": "LH",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021154&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+  },
+  {
+   "category": "매입임대",
+   "name": "[경기북부] 2026년 기숙사형 청년주택 예비입주자 모집공고 (구리시, 남성전용)",
+   "region": "경기",
+   "schedule": "마감 12.23(수)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021150&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+  },
+  {
+   "category": "행복주택",
+   "name": "[정정공고]20261207_부천시 행복주택 예비입주자 모집",
+   "region": "경기",
+   "schedule": "마감 12.23(수)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
   },
   {
    "category": "도시형생활주택",

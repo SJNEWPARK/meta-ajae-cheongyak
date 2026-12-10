@@ -1,0 +1,48 @@
+{
+  "address": "경기도 용인시 기흥구 마북동 298-1번지",
+  "total_households": 130,
+  "supply_count": 21,
+  "payment": {
+    "contract_pct": 10,
+    "middle_pct": 60,
+    "balance_pct": 30,
+    "middle_count": 6
+  },
+  "middle_loan": {
+    "group_loan": null,
+    "interest": null,
+    "note": null
+  },
+  "resale_limit": "3년",
+  "residence_duty": "없음",
+  "rewin_limit": "10년",
+  "residence_requirement": "수도권(경기도·서울특별시·인천광역시) 거주",
+  "who": "무주택세대구성원",
+  "income_asset": null,
+  "layout": {
+    "bay": null,
+    "type": null,
+    "note": null
+  },
+  "rents": [],
+  "lease_term": null,
+  "conversion": null,
+  "schedule": {
+    "announce": "2026-12-09",
+    "receipt_start": "2026-12-14",
+    "receipt_end": "2026-12-14",
+    "docs": "2026-12-22",
+    "winner": "2026-12-17",
+    "contract_start": "2026-12-22",
+    "contract_end": "2026-12-22",
+    "move_in": "2028-06"
+  },
+  "highlights": [
+    "중앙하이츠 구성 플랫폼시티 무순위",
+    "수도권 거주 무주택세대구성원 대상",
+    "총 21세대 잔여세대 공급"
+  ],
+  "_model": "gemini-3.5-flash-lite",
+  "_source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910315&pblancNo=2026910315&atchmnflSeqNo=2050159&atchmnflSn=2",
+  "_hash": "a6643c0997ee"
+}
