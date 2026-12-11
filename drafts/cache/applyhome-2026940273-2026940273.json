@@ -1,0 +1,56 @@
+{
+  "address": "서울특별시 관악구 신림동 316-62번지",
+  "total_households": 571,
+  "supply_count": 1,
+  "payment": {
+    "contract_pct": 10,
+    "middle_pct": null,
+    "balance_pct": 90,
+    "middle_count": null
+  },
+  "middle_loan": {
+    "group_loan": "미알선",
+    "interest": "자납",
+    "note": "분양대금 대출 알선은 없으며 자납해야 함"
+  },
+  "resale_limit": "3년",
+  "residence_duty": "없음",
+  "rewin_limit": "10년",
+  "residence_requirement": "국내에 거주하는 만 19세 이상인 분 또는 세대주",
+  "who": "국내 거주 만 19세 이상 또는 세대주",
+  "income_asset": null,
+  "layout": {
+    "bay": null,
+    "type": null,
+    "note": null
+  },
+  "rents": [
+    {
+      "type": "84A",
+      "area": 84.9843,
+      "deposit": 937960000,
+      "monthly": 0,
+      "deposit_text": "937,960,000"
+    }
+  ],
+  "lease_term": null,
+  "conversion": null,
+  "schedule": {
+    "announce": "2026-12-10",
+    "receipt_start": "2026-12-14",
+    "receipt_end": "2026-12-14",
+    "docs": "2026-12-22",
+    "winner": "2026-12-17",
+    "contract_start": "2027-01-28",
+    "contract_end": "2027-01-28",
+    "move_in": "2027-02"
+  },
+  "highlights": [
+    "준공 후 공급되는 잔여세대 임의공급",
+    "발코니 확장 및 옵션 기존계약 승계 조건",
+    "대출 알선 미실시로 전액 자납 필요"
+  ],
+  "_model": "gemini-3.5-flash-lite",
+  "_source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026940273&pblancNo=2026940273&atchmnflSeqNo=2050426&atchmnflSn=3",
+  "_hash": "7d91a46ae926"
+}

@@ -1,47 +1,51 @@
 {
-  "notice_key": "applyhome-2026940269-2026940269",
+  "notice_key": "applyhome-2026910314-2026910314",
   "keyword": "청약",
-  "badge": "임의공급",
-  "region_text": "경기 김포시",
-  "series_title": "풍무역세권 수자인 그라센트 2차(6차)",
-  "title": "풍무역세권 수자인 그라센트 2차(6차)",
+  "badge": "무순위 줍줍",
+  "region_text": "서울 구로구",
+  "series_title": "천왕역 모아엘가 트레뷰(12차)",
+  "title": "천왕역 모아엘가 트레뷰(12차)",
   "source": "청약홈",
-  "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940269&pblancNo=2026940269",
-  "schedule_text": "접수 12.11(금)~12.15(화)",
-  "dday": "접수 D-1",
+  "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910314&pblancNo=2026910314",
+  "schedule_text": "접수 12.15(화)",
+  "dday": "접수 D-4",
   "facts": [
-    "105㎡ 최고 8.3억 · 주변 매매 중위 6.9억 (55건) (+20% 수준)",
-    "잔금대출 최대 5.8억(LTV 70%) → 필요 현금 약 2.5억",
+    "84㎡ 최고 10.9억 · 주변 매매 중위 8.3억 (34건) (+30% 수준)",
+    "잔금대출 최대 4.3억(LTV 40%) → 필요 현금 약 6.5억",
     "전매 3년 · 실거주 없음 · 재당첨 10년",
-    "성년 무주택 세대구성원 · 국내에 거주하는 만19세 이상인 분"
+    "성년 무주택 세대구성원 · 수도권 거주 무주택세대구성원",
+    "천왕역 직선 119m",
+    "같은 날 발표: 남춘천 센트레빌, 연산 센텀 월드메르디앙, 풍무역세권 수자인 그라센트 2차(6차) (중복 청약 주의)"
   ],
-  "warnings": [],
+  "warnings": [
+    "납부 비율은 공고문에서 못 읽어 통상 비율로 표시"
+  ],
   "card_titles": [
     "돈: 분양가·대출·현금",
     "자격·규제",
     "입지·상품성",
     "일정"
   ],
-  "caption": "[임의공급] 경기 김포시 풍무역세권 수자인 그라센트 2차(6차)\n\n📅 접수 12.11(금)~12.15(화) · 발표 12.18(금)\n💰 105㎡ 최고 8.3억 / 주변 매매 중위 6.9억 (55건) (+20% 수준)\n🏦 잔금대출 최대 5.8억(LTV 70%) → 필요 현금 약 2.5억\n🔒 전매 3년 · 실거주 없음 · 재당첨 10년\n✅ 성년 무주택 세대구성원 · 국내에 거주하는 만19세 이상인 분\n\n※ 주변 거래가: 경기 김포시 준공 10년 이내 아파트 매매 실거래, 같은 면적대(±7%), 최근 6개월 신고분 중위값 · 국토교통부. 호가가 아닌 신고된 계약이며, 차익을 보장하지 않습니다.\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: 청약홈, 국토교통부 실거래가\n\n#청약 #메타아재 #내집마련 #경기청약 #김포시",
+  "caption": "[무순위 줍줍] 서울 구로구 천왕역 모아엘가 트레뷰(12차)\n\n📅 접수 12.15(화) · 발표 12.18(금)\n💰 84㎡ 최고 10.9억 / 주변 매매 중위 8.3억 (34건) (+30% 수준)\n🏦 잔금대출 최대 4.3억(LTV 40%) → 필요 현금 약 6.5억\n🔒 전매 3년 · 실거주 없음 · 재당첨 10년\n✅ 성년 무주택 세대구성원 · 수도권 거주 무주택세대구성원\n🚇 천왕역 직선 119m\n⚠️ 같은 날 발표: 남춘천 센트레빌, 연산 센텀 월드메르디앙, 풍무역세권 수자인 그라센트 2차(6차) (중복 청약 주의)\n\n※ 주변 거래가: 서울 구로구 준공 10년 이내 아파트 매매 실거래, 같은 면적대(±7%), 최근 6개월 신고분 중위값 · 국토교통부. 호가가 아닌 신고된 계약이며, 차익을 보장하지 않습니다.\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: 청약홈, 국토교통부 실거래가, 카카오맵\n\n#청약 #메타아재 #내집마련 #줍줍 #무순위청약 #서울청약 #구로구",
   "alt_texts": [
-    "풍무역세권 수자인 그라센트 2차(6차) 자금 계획",
-    "풍무역세권 수자인 그라센트 2차(6차) 청약 자격과 규제",
-    "풍무역세권 수자인 그라센트 2차(6차) 입지와 단지 정보",
-    "풍무역세권 수자인 그라센트 2차(6차) 청약 일정"
+    "천왕역 모아엘가 트레뷰(12차) 자금 계획",
+    "천왕역 모아엘가 트레뷰(12차) 청약 자격과 규제",
+    "천왕역 모아엘가 트레뷰(12차) 입지와 단지 정보",
+    "천왕역 모아엘가 트레뷰(12차) 청약 일정"
   ],
   "image_paths": [
-    "cards/applyhome-2026940269-2026940269/1.png",
-    "cards/applyhome-2026940269-2026940269/2.png",
-    "cards/applyhome-2026940269-2026940269/3.png",
-    "cards/applyhome-2026940269-2026940269/4.png"
+    "cards/applyhome-2026910314-2026910314/1.png",
+    "cards/applyhome-2026910314-2026910314/2.png",
+    "cards/applyhome-2026910314-2026910314/3.png",
+    "cards/applyhome-2026910314-2026910314/4.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026940269-2026940269/1.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026940269-2026940269/2.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026940269-2026940269/3.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026940269-2026940269/4.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910314-2026910314/1.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910314-2026910314/2.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910314-2026910314/3.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910314-2026910314/4.png"
   ],
-  "created_at": "2026-12-10T19:36:35+09:00",
+  "created_at": "2026-12-11T20:41:14+09:00",
   "used_model": "gemini-3.5-flash-lite",
   "number": 4
 }

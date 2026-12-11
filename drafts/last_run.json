@@ -1,17 +1,25 @@
 {
  "status": {
-  "청약홈": "OK 360건",
+  "청약홈": "OK 363건",
   "마이홈": "건너뜀: 마이홈: NODATA_ERROR",
-  "LH": "OK 15건",
+  "LH": "OK 17건",
   "서울 SH": "OK 4건",
   "실거래가": "키 있음",
   "공고문 읽기(Gemini)": "켜짐",
   "입지": "카카오맵"
  },
- "active": 30,
+ "active": 31,
  "made": 6,
  "skipped_published": 0,
  "list_only": [
+  {
+   "category": "임의공급",
+   "name": "숭의역 라온프라이빗 스카이브(2차)",
+   "region": "인천 제물포구 신흥동3가",
+   "schedule": "접수 12.14(월)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940272&pblancNo=2026940272"
+  },
   {
    "category": "아파트 분양",
    "name": "서초 롯데캐슬 아트팰리스",
@@ -85,6 +93,14 @@
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061221&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
   },
   {
+   "category": "분양주택",
+   "name": "시흥거모 A-10블록 공공분양주택",
+   "region": "경기",
+   "schedule": "마감 1.5(화)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061220&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+  },
+  {
    "category": "장기전세",
    "name": "[정정공고]2026 하남시 장기전세 예비입주자 모집",
    "region": "경기",
@@ -134,11 +150,11 @@
   },
   {
    "category": "국민임대",
-   "name": "하남풍산3단지 국민임대 예비입주자 모집",
+   "name": "[정정공고]하남풍산3단지 국민임대 예비입주자 모집",
    "region": "경기",
    "schedule": "마감 12.16(수)",
    "source": "LH",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021161&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021201&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
   },
   {
    "category": "집주인임대",
@@ -179,14 +195,6 @@
    "schedule": "공고 11.30(월)",
    "source": "SH",
    "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314144"
-  },
-  {
-   "category": "영구임대주택",
-   "name": "2026년 영구임대주택 예비입주자 모집",
-   "region": "서울",
-   "schedule": "공고 11.19(목)",
-   "source": "SH",
-   "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313610"
   },
   {
    "category": "장기안심주택",
