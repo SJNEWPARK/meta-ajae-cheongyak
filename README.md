@@ -20,7 +20,7 @@
 
 ---
 
-## 오늘의 카드 (2026-12-11 20:41 기준)
+## 오늘의 카드 (2026-12-11 21:28 기준)
 
 **6세트**가 올리기를 기다리고 있습니다.
 
@@ -40,6 +40,19 @@
 <img src="cards/applyhome-2026910315-2026910315/3.png" width="180">
 <img src="cards/applyhome-2026910315-2026910315/4.png" width="180">
 </p>
+
+▶ [릴스 27초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261211/draft01.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261211/draft01_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 시세보다 3억 저렴한 / 중앙하이츠 구성 무순위 줍줍
+- 1. 경기 용인시 기흥구 마북동에 중앙하이츠 구성 플랫폼시티 무순위 줍줍 공고가 나왔습니다.  _(자막: 경기 용인시 기흥구 마북동 / 중앙하이츠 구성 플랫폼시티 무순위 · 표정: `smile`)_
+- 2. 분양가는 최고 8억 5천만 원이고 잔금대출 최대 3억 4천만 원을 제외하면 현금 약 5억 1천만 원이 필요해요.  _(자막: 분양가 최고 8.5억 / 필요 현금 약 5.1억 · 표정: `serious`)_
+- 3. 수도권에 거주하는 성년 무주택 세대구성원이라면 청약을 신청할 수 있습니다.  _(자막: 수도권 거주 성년 무주택 / 세대구성원 대상 · 표정: `thinking`)_
+- 4. 접수일은 12월 14일 월요일이며 전매는 3년이고 실거주 의무는 없습니다.  _(자막: 접수 12.14(월) / 전매 3년·실거주 없음 · 표정: `surprised`)_
+- 5. 같은 날 발표하는 다른 단지와 중복 청약할 수 없으니 주의해야 합니다.  _(자막: 같은 날 발표 단지 / 중복 청약 주의 · 표정: `worried`)_
+
+</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
@@ -85,6 +98,18 @@
 <img src="cards/applyhome-2026910321-2026910321/4.png" width="180">
 </p>
 
+▶ [릴스 19초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261211/draft02.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261211/draft02_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 인천 서해구 청라동 / 청라 아크원 푸르지오 무순위 줍줍 해설
+- 1. 청라 아크원 푸르지오 무순위 줍줍 공고가 나왔습니다.  _(자막: 청라 아크원 푸르지오 / 무순위 줍줍 공고 · 표정: `smile`)_
+- 2. 84제곱미터 최고 분양가는 9.2억 원이며 잔금대출은 최대 6억 원까지 가능합니다.  _(자막: 최고 분양가 9.2억 / 잔금대출 최대 6억 · 표정: `serious`)_
+- 3. 전국에 거주하는 성년 무주택세대구성원이라면 누구나 청약할 수 있습니다.  _(자막: 성년 무주택세대구성원 / 전국 거주 가능 · 표정: `happy`)_
+- 4. 접수일은 12월 14일 월요일이며 같은 날 발표하는 다른 단지와 중복 청약은 주의해야 합니다.  _(자막: 접수 12.14(월) / 중복 청약 주의 · 표정: `angry`)_
+
+</details>
+
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
@@ -125,6 +150,19 @@
 <img src="cards/applyhome-2026910320-2026910320/3.png" width="180">
 <img src="cards/applyhome-2026910320-2026910320/4.png" width="180">
 </p>
+
+▶ [릴스 21초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261211/draft03.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261211/draft03_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 평택 고덕 우미 린 / 무순위 줍줍 공고가 나왔습니다
+- 1. 평택 고덕 우미 린 더 프리미어 무순위 청약 공고가 나왔습니다.  _(자막: 평택 고덕 우미 린 더 프리미어 / 무순위 청약 공고 · 표정: `surprised`)_
+- 2. 분양가는 최고 6억 7천만 원이며 필요 현금은 약 2억 원 정도가 필요해요.  _(자막: 분양가 최고 6.7억 / 필요 현금 약 2억 · 표정: `thinking`)_
+- 3. 전국에 거주하는 성년 무주택세대구성원이라면 누구나 청약할 수 있습니다.  _(자막: 전국 거주 / 무주택세대구성원 · 표정: `smile`)_
+- 4. 접수일은 12월 14일 월요일이라 일정을 꼭 확인하셔야 해요.  _(자막: 접수 12.14(월) / 일정 확인 필수 · 표정: `serious`)_
+- 5. 같은 날 발표되는 다른 단지와 중복 청약이 불가능하니 주의하세요.  _(자막: 같은 날 발표 단지 / 중복 청약 주의 · 표정: `worried`)_
+
+</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 

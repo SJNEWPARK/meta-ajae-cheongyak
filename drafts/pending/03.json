@@ -45,5 +45,72 @@
   ],
   "created_at": "2026-12-11T20:41:02+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 3
+  "number": 3,
+  "reels": {
+    "headline": [
+      "평택 고덕 우미 린",
+      "무순위 줍줍 공고가 나왔습니다"
+    ],
+    "sentences": [
+      {
+        "text": "평택 고덕 우미 린 더 프리미어 무순위 청약 공고가 나왔습니다.",
+        "emotion": "surprised",
+        "caption": [
+          "평택 고덕 우미 린 더 프리미어",
+          "무순위 청약 공고"
+        ],
+        "badge": "무순위 줍줍"
+      },
+      {
+        "text": "분양가는 최고 6억 7천만 원이며 필요 현금은 약 2억 원 정도가 필요해요.",
+        "emotion": "thinking",
+        "caption": [
+          "분양가 최고 6.7억",
+          "필요 현금 약 2억"
+        ],
+        "badge": "분양가"
+      },
+      {
+        "text": "전국에 거주하는 성년 무주택세대구성원이라면 누구나 청약할 수 있습니다.",
+        "emotion": "smile",
+        "caption": [
+          "전국 거주",
+          "무주택세대구성원"
+        ],
+        "badge": "청약 자격"
+      },
+      {
+        "text": "접수일은 12월 14일 월요일이라 일정을 꼭 확인하셔야 해요.",
+        "emotion": "serious",
+        "caption": [
+          "접수 12.14(월)",
+          "일정 확인 필수"
+        ],
+        "badge": "접수 일정"
+      },
+      {
+        "text": "같은 날 발표되는 다른 단지와 중복 청약이 불가능하니 주의하세요.",
+        "emotion": "worried",
+        "caption": [
+          "같은 날 발표 단지",
+          "중복 청약 주의"
+        ],
+        "badge": "주의사항"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026910320-2026910320/1.png",
+      "cards/applyhome-2026910320-2026910320/2.png",
+      "cards/applyhome-2026910320-2026910320/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261211/draft03.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261211/draft03.mp4",
+    "cover_path": "reels/20261211/draft03_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261211/draft03_cover.jpg",
+    "duration": 21.18,
+    "rendered_at": "2026-12-11T21:28:49+09:00"
+  }
 }
