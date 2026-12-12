@@ -45,5 +45,63 @@
   ],
   "created_at": "2026-12-12T20:55:41+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 1
+  "number": 1,
+  "reels": {
+    "headline": [
+      "용인 중앙하이츠 구성",
+      "플랫폼시티 무순위 줍줍 공고 안내"
+    ],
+    "sentences": [
+      {
+        "text": "경기도 용인시 기흥구 마북동에 중앙하이츠 구성 플랫폼시티 무순위 줍줍 공고가 나왔습니다.",
+        "emotion": "smile",
+        "caption": [
+          "용인 기흥구 마북동",
+          "무순위 줍줍 공고"
+        ],
+        "badge": "무순위 줍줍"
+      },
+      {
+        "text": "84제곱미터 최고 분양가는 8점5억 원이고 잔금대출은 최대 3점4억 원까지 가능해서 필요 현금은 약 5점1억 원입니다.",
+        "emotion": "thinking",
+        "caption": [
+          "최고 분양가 8.5억",
+          "필요 현금 약 5.1억"
+        ],
+        "badge": "분양가"
+      },
+      {
+        "text": "신청 자격은 수도권에 거주하는 성년 무주택 세대구성원이며 접수일은 12월 14일 월요일입니다.",
+        "emotion": "surprised",
+        "caption": [
+          "수도권 무주택 세대",
+          "접수 12.14(월)"
+        ],
+        "badge": "청약 자격"
+      },
+      {
+        "text": "같은 날에 발표하는 다른 단지들과 중복 청약이 불가능하니까 주의하시기 바랍니다.",
+        "emotion": "serious",
+        "caption": [
+          "같은 날 발표 단지",
+          "중복 청약 주의"
+        ],
+        "badge": "주의사항"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026910315-2026910315/1.png",
+      "cards/applyhome-2026910315-2026910315/2.png",
+      "cards/applyhome-2026910315-2026910315/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261212/draft01.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261212/draft01.mp4",
+    "cover_path": "reels/20261212/draft01_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261212/draft01_cover.jpg",
+    "duration": 25.07,
+    "rendered_at": "2026-12-12T21:29:46+09:00"
+  }
 }

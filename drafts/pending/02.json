@@ -47,5 +47,72 @@
   ],
   "created_at": "2026-12-12T20:55:42+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 2
+  "number": 2,
+  "reels": {
+    "headline": [
+      "청라 아크원 푸르지오",
+      "무순위 줍줍 공고 확인하세요"
+    ],
+    "sentences": [
+      {
+        "text": "인천 서해구 청라동에 청라 아크원 푸르지오 무순위 줍줍 공고가 나왔습니다.",
+        "emotion": "smile",
+        "caption": [
+          "인천 서해구 청라동",
+          "무순위 줍줍 공고"
+        ],
+        "badge": "무순위 줍줍"
+      },
+      {
+        "text": "84㎡ 최고 분양가는 9.2억 원이며 잔금대출 최대 6억 원을 받으면 필요 현금은 약 3.2억 원입니다.",
+        "emotion": "thinking",
+        "caption": [
+          "84㎡ 최고 9.2억",
+          "필요 현금 약 3.2억"
+        ],
+        "badge": "분양가"
+      },
+      {
+        "text": "성년인 무주택 세대구성원이라면 전국 어디서나 청약할 수 있습니다.",
+        "emotion": "happy",
+        "caption": [
+          "성년 무주택 세대구성원",
+          "전국 거주자 청약 가능"
+        ],
+        "badge": "신청자격"
+      },
+      {
+        "text": "접수일은 12.14(월) 하루 동안 진행됩니다.",
+        "emotion": "serious",
+        "caption": [
+          "접수 12.14(월)",
+          "접수 D-2"
+        ],
+        "badge": "일정"
+      },
+      {
+        "text": "같은 날 발표되는 다른 단지와 중복 청약하면 모두 무효가 되니 주의해야 합니다.",
+        "emotion": "worried",
+        "caption": [
+          "같은 날 발표 단지",
+          "중복 청약 주의"
+        ],
+        "badge": "주의사항"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026910321-2026910321/1.png",
+      "cards/applyhome-2026910321-2026910321/2.png",
+      "cards/applyhome-2026910321-2026910321/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261212/draft02.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261212/draft02.mp4",
+    "cover_path": "reels/20261212/draft02_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261212/draft02_cover.jpg",
+    "duration": 25.84,
+    "rendered_at": "2026-12-12T21:30:43+09:00"
+  }
 }
