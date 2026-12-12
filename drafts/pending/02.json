@@ -8,7 +8,7 @@
   "source": "청약홈",
   "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910321&pblancNo=2026910321",
   "schedule_text": "접수 12.14(월)",
-  "dday": "접수 D-3",
+  "dday": "접수 D-2",
   "facts": [
     "84㎡ 최고 9.2억",
     "잔금대출 최대 6억(LTV 70%) → 필요 현금 약 3.2억",
@@ -45,65 +45,7 @@
     "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910321-2026910321/3.png",
     "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910321-2026910321/4.png"
   ],
-  "created_at": "2026-12-11T20:40:55+09:00",
+  "created_at": "2026-12-12T20:55:42+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 2,
-  "reels": {
-    "headline": [
-      "인천 서해구 청라동",
-      "청라 아크원 푸르지오 무순위 줍줍 해설"
-    ],
-    "sentences": [
-      {
-        "text": "청라 아크원 푸르지오 무순위 줍줍 공고가 나왔습니다.",
-        "emotion": "smile",
-        "caption": [
-          "청라 아크원 푸르지오",
-          "무순위 줍줍 공고"
-        ],
-        "badge": "무순위 줍줍"
-      },
-      {
-        "text": "84제곱미터 최고 분양가는 9.2억 원이며 잔금대출은 최대 6억 원까지 가능합니다.",
-        "emotion": "serious",
-        "caption": [
-          "최고 분양가 9.2억",
-          "잔금대출 최대 6억"
-        ],
-        "badge": ""
-      },
-      {
-        "text": "전국에 거주하는 성년 무주택세대구성원이라면 누구나 청약할 수 있습니다.",
-        "emotion": "happy",
-        "caption": [
-          "성년 무주택세대구성원",
-          "전국 거주 가능"
-        ],
-        "badge": ""
-      },
-      {
-        "text": "접수일은 12월 14일 월요일이며 같은 날 발표하는 다른 단지와 중복 청약은 주의해야 합니다.",
-        "emotion": "angry",
-        "caption": [
-          "접수 12.14(월)",
-          "중복 청약 주의"
-        ],
-        "badge": ""
-      }
-    ],
-    "credit": "자료: 청약홈",
-    "source": "ai:gemini-3.5-flash-lite",
-    "backgrounds": [
-      "cards/applyhome-2026910321-2026910321/1.png",
-      "cards/applyhome-2026910321-2026910321/2.png",
-      "cards/applyhome-2026910321-2026910321/3.png"
-    ],
-    "background_blur": 26,
-    "video_path": "reels/20261211/draft02.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261211/draft02.mp4",
-    "cover_path": "reels/20261211/draft02_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261211/draft02_cover.jpg",
-    "duration": 19.34,
-    "rendered_at": "2026-12-11T21:27:50+09:00"
-  }
+  "number": 2
 }

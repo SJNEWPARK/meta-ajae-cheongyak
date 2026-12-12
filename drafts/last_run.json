@@ -1,6 +1,6 @@
 {
  "status": {
-  "청약홈": "OK 363건",
+  "청약홈": "OK 366건",
   "마이홈": "건너뜀: 마이홈: NODATA_ERROR",
   "LH": "OK 17건",
   "서울 SH": "OK 4건",
@@ -8,7 +8,7 @@
   "공고문 읽기(Gemini)": "켜짐",
   "입지": "카카오맵"
  },
- "active": 31,
+ "active": 34,
  "made": 6,
  "skipped_published": 0,
  "list_only": [
@@ -67,6 +67,30 @@
    "schedule": "접수 12.15(화)~12.18(금)",
    "source": "청약홈",
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617"
+  },
+  {
+   "category": "아파트 분양",
+   "name": "남한산성입구역 한신더휴 아르크엘",
+   "region": "경기 성남시 중원구 금광동",
+   "schedule": "접수 12.21(월)~12.24(목)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610"
+  },
+  {
+   "category": "아파트 분양",
+   "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
+   "region": "경기 시흥시 은행동",
+   "schedule": "접수 12.21(월)~12.22(화)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000635&pblancNo=2026000635"
+  },
+  {
+   "category": "공공분양",
+   "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
+   "region": "경기 시흥시 군자동",
+   "schedule": "접수 12.21(월)~1.5(화)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644"
   },
   {
    "category": "분양주택",

@@ -20,13 +20,13 @@
 
 ---
 
-## 오늘의 카드 (2026-12-11 21:28 기준)
+## 오늘의 카드 (2026-12-12 20:56 기준)
 
 **6세트**가 올리기를 기다리고 있습니다.
 
 ### 1. [무순위 줍줍] 경기 용인시 기흥구 마북동 중앙하이츠 구성 플랫폼시티
 
-- 접수 12.14(월) · 접수 D-3 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910315&pblancNo=2026910315)
+- 접수 12.14(월) · 접수 D-2 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910315&pblancNo=2026910315)
 - 84㎡ 최고 8.5억 · 주변 매매 중위 11.5억 (6건) (-26% 수준)
 - 잔금대출 최대 3.4억(LTV 40%) → 필요 현금 약 5.1억
 - 전매 3년 · 실거주 없음 · 재당첨 10년
@@ -40,19 +40,6 @@
 <img src="cards/applyhome-2026910315-2026910315/3.png" width="180">
 <img src="cards/applyhome-2026910315-2026910315/4.png" width="180">
 </p>
-
-▶ [릴스 27초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261211/draft01.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261211/draft01_cover.jpg" width="110">
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 시세보다 3억 저렴한 / 중앙하이츠 구성 무순위 줍줍
-- 1. 경기 용인시 기흥구 마북동에 중앙하이츠 구성 플랫폼시티 무순위 줍줍 공고가 나왔습니다.  _(자막: 경기 용인시 기흥구 마북동 / 중앙하이츠 구성 플랫폼시티 무순위 · 표정: `smile`)_
-- 2. 분양가는 최고 8억 5천만 원이고 잔금대출 최대 3억 4천만 원을 제외하면 현금 약 5억 1천만 원이 필요해요.  _(자막: 분양가 최고 8.5억 / 필요 현금 약 5.1억 · 표정: `serious`)_
-- 3. 수도권에 거주하는 성년 무주택 세대구성원이라면 청약을 신청할 수 있습니다.  _(자막: 수도권 거주 성년 무주택 / 세대구성원 대상 · 표정: `thinking`)_
-- 4. 접수일은 12월 14일 월요일이며 전매는 3년이고 실거주 의무는 없습니다.  _(자막: 접수 12.14(월) / 전매 3년·실거주 없음 · 표정: `surprised`)_
-- 5. 같은 날 발표하는 다른 단지와 중복 청약할 수 없으니 주의해야 합니다.  _(자막: 같은 날 발표 단지 / 중복 청약 주의 · 표정: `worried`)_
-
-</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
@@ -82,7 +69,7 @@
 
 ### 2. [무순위 줍줍] 인천 서해구 청라동 청라 아크원 푸르지오
 
-- 접수 12.14(월) · 접수 D-3 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910321&pblancNo=2026910321)
+- 접수 12.14(월) · 접수 D-2 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910321&pblancNo=2026910321)
 - 84㎡ 최고 9.2억
 - 잔금대출 최대 6억(LTV 70%) → 필요 현금 약 3.2억
 - 전매 3년 · 실거주 없음 · 재당첨 없음
@@ -97,18 +84,6 @@
 <img src="cards/applyhome-2026910321-2026910321/3.png" width="180">
 <img src="cards/applyhome-2026910321-2026910321/4.png" width="180">
 </p>
-
-▶ [릴스 19초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261211/draft02.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261211/draft02_cover.jpg" width="110">
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 인천 서해구 청라동 / 청라 아크원 푸르지오 무순위 줍줍 해설
-- 1. 청라 아크원 푸르지오 무순위 줍줍 공고가 나왔습니다.  _(자막: 청라 아크원 푸르지오 / 무순위 줍줍 공고 · 표정: `smile`)_
-- 2. 84제곱미터 최고 분양가는 9.2억 원이며 잔금대출은 최대 6억 원까지 가능합니다.  _(자막: 최고 분양가 9.2억 / 잔금대출 최대 6억 · 표정: `serious`)_
-- 3. 전국에 거주하는 성년 무주택세대구성원이라면 누구나 청약할 수 있습니다.  _(자막: 성년 무주택세대구성원 / 전국 거주 가능 · 표정: `happy`)_
-- 4. 접수일은 12월 14일 월요일이며 같은 날 발표하는 다른 단지와 중복 청약은 주의해야 합니다.  _(자막: 접수 12.14(월) / 중복 청약 주의 · 표정: `angry`)_
-
-</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
@@ -136,7 +111,7 @@
 
 ### 3. [무순위 줍줍] 경기 평택시 평택 고덕 우미 린 더 프리미어
 
-- 접수 12.14(월) · 접수 D-3 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910320&pblancNo=2026910320)
+- 접수 12.14(월) · 접수 D-2 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910320&pblancNo=2026910320)
 - 111㎡ 최고 6.7억 · 주변 매매 중위 6.9억 (19건) (-3% 수준)
 - 잔금대출 최대 4.7억(LTV 70%) → 필요 현금 약 2억
 - 전매 3년 · 실거주 없음 · 재당첨 없음
@@ -150,19 +125,6 @@
 <img src="cards/applyhome-2026910320-2026910320/3.png" width="180">
 <img src="cards/applyhome-2026910320-2026910320/4.png" width="180">
 </p>
-
-▶ [릴스 21초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261211/draft03.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261211/draft03_cover.jpg" width="110">
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 평택 고덕 우미 린 / 무순위 줍줍 공고가 나왔습니다
-- 1. 평택 고덕 우미 린 더 프리미어 무순위 청약 공고가 나왔습니다.  _(자막: 평택 고덕 우미 린 더 프리미어 / 무순위 청약 공고 · 표정: `surprised`)_
-- 2. 분양가는 최고 6억 7천만 원이며 필요 현금은 약 2억 원 정도가 필요해요.  _(자막: 분양가 최고 6.7억 / 필요 현금 약 2억 · 표정: `thinking`)_
-- 3. 전국에 거주하는 성년 무주택세대구성원이라면 누구나 청약할 수 있습니다.  _(자막: 전국 거주 / 무주택세대구성원 · 표정: `smile`)_
-- 4. 접수일은 12월 14일 월요일이라 일정을 꼭 확인하셔야 해요.  _(자막: 접수 12.14(월) / 일정 확인 필수 · 표정: `serious`)_
-- 5. 같은 날 발표되는 다른 단지와 중복 청약이 불가능하니 주의하세요.  _(자막: 같은 날 발표 단지 / 중복 청약 주의 · 표정: `worried`)_
-
-</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
@@ -192,7 +154,7 @@
 
 ### 4. [무순위 줍줍] 서울 구로구 천왕역 모아엘가 트레뷰(12차)
 
-- 접수 12.15(화) · 접수 D-4 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910314&pblancNo=2026910314)
+- 접수 12.15(화) · 접수 D-3 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910314&pblancNo=2026910314)
 - 84㎡ 최고 10.9억 · 주변 매매 중위 8.3억 (34건) (+30% 수준)
 - 잔금대출 최대 4.3억(LTV 40%) → 필요 현금 약 6.5억
 - 전매 3년 · 실거주 없음 · 재당첨 10년
@@ -236,7 +198,7 @@
 
 ### 5. [임의공급] 경기 김포시 풍무역세권 수자인 그라센트 2차(6차)
 
-- 접수 12.11(금)~12.15(화) · 마감 D-4 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940269&pblancNo=2026940269)
+- 접수 12.11(금)~12.15(화) · 마감 D-3 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940269&pblancNo=2026940269)
 - 105㎡ 최고 8.3억 · 주변 매매 중위 6.9억 (55건) (+20% 수준)
 - 잔금대출 최대 5.8억(LTV 70%) → 필요 현금 약 2.5억
 - 전매 3년 · 실거주 없음 · 재당첨 10년
@@ -277,7 +239,7 @@
 
 ### 6. [임의공급] 서울 관악구 신림동 서울대벤처타운역 푸르지오
 
-- 접수 12.14(월) · 접수 D-3 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940273&pblancNo=2026940273)
+- 접수 12.14(월) · 접수 D-2 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940273&pblancNo=2026940273)
 - 84㎡ 최고 9.4억 · 주변 매매 중위 7.5억 (125건) (+25% 수준)
 - 잔금대출 최대 3.8억(LTV 40%) → 필요 현금 약 5.6억
 - 전매 3년 · 실거주 없음 · 재당첨 10년
@@ -330,6 +292,9 @@
 | 아파트 분양 | [의왕역 한신더휴(조합원 취소분)](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618) | 경기 의왕시 삼동 | 접수 12.14(월)~12.17(목) | 청약홈 |
 | 공공분양 | [의정부법조타운지구 S1블록 공공분양주택](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000621&pblancNo=2026000621) | 경기 의정부시 고산동 | 접수 12.15(화)~12.18(금) | 청약홈 |
 | 공공분양 | [의정부법조타운지구 S3블록 공공분양주택](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617) | 경기 의정부시 고산동 | 접수 12.15(화)~12.18(금) | 청약홈 |
+| 아파트 분양 | [남한산성입구역 한신더휴 아르크엘](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610) | 경기 성남시 중원구 금광동 | 접수 12.21(월)~12.24(목) | 청약홈 |
+| 아파트 분양 | [시흥 은계 에피트(조합원 취소분)(2회차)](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000635&pblancNo=2026000635) | 경기 시흥시 은행동 | 접수 12.21(월)~12.22(화) | 청약홈 |
+| 공공분양 | [시흥거모지구 A-10블록 공공분양주택(본청약)](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644) | 경기 시흥시 군자동 | 접수 12.21(월)~1.5(화) | 청약홈 |
 | 분양주택 | [화성동탄2 C-27블록 오피스텔 분양광고](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061218&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027) | 경기 | 마감 12.17(목) | LH |
 | 분양주택 | [의정부법조타운 S1블록 공공분양주택](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061222&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027) | 경기 | 마감 12.18(금) | LH |
 | 분양주택 | [의정부법조타운 S3블록 공공분양주택](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061221&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027) | 경기 | 마감 12.18(금) | LH |
@@ -353,7 +318,7 @@
 
 | 경로 | 상태 |
 | --- | --- |
-| 청약홈 | OK 363건 |
+| 청약홈 | OK 366건 |
 | 마이홈 | 건너뜀: 마이홈: NODATA_ERROR |
 | LH | OK 17건 |
 | 서울 SH | OK 4건 |
@@ -361,6 +326,6 @@
 | 공고문 읽기(Gemini) | 켜짐 |
 | 입지 | 카카오맵 |
 
-공고 31건 중 카드 6세트 · 이미 올린 공고 0건 제외
+공고 34건 중 카드 6세트 · 이미 올린 공고 0건 제외
 
 </details>
