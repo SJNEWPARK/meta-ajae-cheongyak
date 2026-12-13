@@ -20,13 +20,13 @@
 
 ---
 
-## 오늘의 카드 (2026-12-12 21:31 기준)
+## 오늘의 카드 (2026-12-13 18:45 기준)
 
 **6세트**가 올리기를 기다리고 있습니다.
 
 ### 1. [무순위 줍줍] 경기 용인시 기흥구 마북동 중앙하이츠 구성 플랫폼시티
 
-- 접수 12.14(월) · 접수 D-2 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910315&pblancNo=2026910315)
+- 접수 12.14(월) · 접수 D-1 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910315&pblancNo=2026910315)
 - 84㎡ 최고 8.5억 · 주변 매매 중위 11.5억 (6건) (-26% 수준)
 - 잔금대출 최대 3.4억(LTV 40%) → 필요 현금 약 5.1억
 - 전매 3년 · 실거주 없음 · 재당첨 10년
@@ -40,18 +40,6 @@
 <img src="cards/applyhome-2026910315-2026910315/3.png" width="180">
 <img src="cards/applyhome-2026910315-2026910315/4.png" width="180">
 </p>
-
-▶ [릴스 25초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261212/draft01.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261212/draft01_cover.jpg" width="110">
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 용인 중앙하이츠 구성 / 플랫폼시티 무순위 줍줍 공고 안내
-- 1. 경기도 용인시 기흥구 마북동에 중앙하이츠 구성 플랫폼시티 무순위 줍줍 공고가 나왔습니다.  _(자막: 용인 기흥구 마북동 / 무순위 줍줍 공고 · 표정: `smile`)_
-- 2. 84제곱미터 최고 분양가는 8점5억 원이고 잔금대출은 최대 3점4억 원까지 가능해서 필요 현금은 약 5점1억 원입니다.  _(자막: 최고 분양가 8.5억 / 필요 현금 약 5.1억 · 표정: `thinking`)_
-- 3. 신청 자격은 수도권에 거주하는 성년 무주택 세대구성원이며 접수일은 12월 14일 월요일입니다.  _(자막: 수도권 무주택 세대 / 접수 12.14(월) · 표정: `surprised`)_
-- 4. 같은 날에 발표하는 다른 단지들과 중복 청약이 불가능하니까 주의하시기 바랍니다.  _(자막: 같은 날 발표 단지 / 중복 청약 주의 · 표정: `serious`)_
-
-</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
@@ -81,7 +69,7 @@
 
 ### 2. [무순위 줍줍] 인천 서해구 청라동 청라 아크원 푸르지오
 
-- 접수 12.14(월) · 접수 D-2 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910321&pblancNo=2026910321)
+- 접수 12.14(월) · 접수 D-1 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910321&pblancNo=2026910321)
 - 84㎡ 최고 9.2억
 - 잔금대출 최대 6억(LTV 70%) → 필요 현금 약 3.2억
 - 전매 3년 · 실거주 없음 · 재당첨 없음
@@ -96,19 +84,6 @@
 <img src="cards/applyhome-2026910321-2026910321/3.png" width="180">
 <img src="cards/applyhome-2026910321-2026910321/4.png" width="180">
 </p>
-
-▶ [릴스 26초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261212/draft02.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261212/draft02_cover.jpg" width="110">
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 청라 아크원 푸르지오 / 무순위 줍줍 공고 확인하세요
-- 1. 인천 서해구 청라동에 청라 아크원 푸르지오 무순위 줍줍 공고가 나왔습니다.  _(자막: 인천 서해구 청라동 / 무순위 줍줍 공고 · 표정: `smile`)_
-- 2. 84㎡ 최고 분양가는 9.2억 원이며 잔금대출 최대 6억 원을 받으면 필요 현금은 약 3.2억 원입니다.  _(자막: 84㎡ 최고 9.2억 / 필요 현금 약 3.2억 · 표정: `thinking`)_
-- 3. 성년인 무주택 세대구성원이라면 전국 어디서나 청약할 수 있습니다.  _(자막: 성년 무주택 세대구성원 / 전국 거주자 청약 가능 · 표정: `happy`)_
-- 4. 접수일은 12.14(월) 하루 동안 진행됩니다.  _(자막: 접수 12.14(월) / 접수 D-2 · 표정: `serious`)_
-- 5. 같은 날 발표되는 다른 단지와 중복 청약하면 모두 무효가 되니 주의해야 합니다.  _(자막: 같은 날 발표 단지 / 중복 청약 주의 · 표정: `worried`)_
-
-</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
@@ -136,7 +111,7 @@
 
 ### 3. [무순위 줍줍] 경기 평택시 평택 고덕 우미 린 더 프리미어
 
-- 접수 12.14(월) · 접수 D-2 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910320&pblancNo=2026910320)
+- 접수 12.14(월) · 접수 D-1 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910320&pblancNo=2026910320)
 - 111㎡ 최고 6.7억 · 주변 매매 중위 6.9억 (19건) (-3% 수준)
 - 잔금대출 최대 4.7억(LTV 70%) → 필요 현금 약 2억
 - 전매 3년 · 실거주 없음 · 재당첨 없음
@@ -150,19 +125,6 @@
 <img src="cards/applyhome-2026910320-2026910320/3.png" width="180">
 <img src="cards/applyhome-2026910320-2026910320/4.png" width="180">
 </p>
-
-▶ [릴스 21초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261212/draft03.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261212/draft03_cover.jpg" width="110">
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 평택 고덕 우미 린 더 프리미어 / 무순위 줍줍 전국 무주택자 도전해봐요
-- 1. 평택 고덕 우미 린 더 프리미어 무순위 줍줍 공고가 나왔습니다.  _(자막: 평택 고덕 우미 린 더 프리미어 / 무순위 줍줍 공고 · 표정: `smile`)_
-- 2. 111제곱미터 분양가는 최고 6억 7천만 원이고 필요 현금은 약 2억 원입니다.  _(자막: 최고 6억 7천만 원 / 필요 현금 약 2억 원 · 표정: `thinking`)_
-- 3. 전국에 거주하는 성년 무주택세대구성원이라면 누구나 신청할 수 있어요.  _(자막: 전국 거주 성년 / 무주택세대구성원 · 표정: `happy`)_
-- 4. 접수일은 12월 14일 월요일이니 일정을 꼭 확인해 주세요.  _(자막: 접수 12.14(월) / 일정 확인 · 표정: `serious`)_
-- 5. 같은 날 발표되는 다른 단지와 중복 청약하면 안 되니 주의하세요.  _(자막: 같은 날 발표 단지 / 중복 청약 주의 · 표정: `worried`)_
-
-</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
@@ -192,7 +154,7 @@
 
 ### 4. [무순위 줍줍] 서울 구로구 천왕역 모아엘가 트레뷰(12차)
 
-- 접수 12.15(화) · 접수 D-3 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910314&pblancNo=2026910314)
+- 접수 12.15(화) · 접수 D-2 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910314&pblancNo=2026910314)
 - 84㎡ 최고 10.9억 · 주변 매매 중위 8.3억 (34건) (+30% 수준)
 - 잔금대출 최대 4.3억(LTV 40%) → 필요 현금 약 6.5억
 - 전매 3년 · 실거주 없음 · 재당첨 10년
@@ -236,7 +198,7 @@
 
 ### 5. [임의공급] 경기 김포시 풍무역세권 수자인 그라센트 2차(6차)
 
-- 접수 12.11(금)~12.15(화) · 마감 D-3 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940269&pblancNo=2026940269)
+- 접수 12.11(금)~12.15(화) · 마감 D-2 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940269&pblancNo=2026940269)
 - 105㎡ 최고 8.3억 · 주변 매매 중위 6.9억 (55건) (+20% 수준)
 - 잔금대출 최대 5.8억(LTV 70%) → 필요 현금 약 2.5억
 - 전매 3년 · 실거주 없음 · 재당첨 10년
@@ -277,7 +239,7 @@
 
 ### 6. [임의공급] 서울 관악구 신림동 서울대벤처타운역 푸르지오
 
-- 접수 12.14(월) · 접수 D-2 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940273&pblancNo=2026940273)
+- 접수 12.14(월) · 접수 D-1 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940273&pblancNo=2026940273)
 - 84㎡ 최고 9.4억 · 주변 매매 중위 7.5억 (125건) (+25% 수준)
 - 잔금대출 최대 3.8억(LTV 40%) → 필요 현금 약 5.6억
 - 전매 3년 · 실거주 없음 · 재당첨 10년
@@ -356,7 +318,7 @@
 
 | 경로 | 상태 |
 | --- | --- |
-| 청약홈 | OK 366건 |
+| 청약홈 | OK 365건 |
 | 마이홈 | 건너뜀: 마이홈: NODATA_ERROR |
 | LH | OK 17건 |
 | 서울 SH | OK 4건 |
