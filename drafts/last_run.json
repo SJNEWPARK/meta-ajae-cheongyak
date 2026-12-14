@@ -2,7 +2,7 @@
  "status": {
   "청약홈": "OK 365건",
   "마이홈": "건너뜀: 마이홈: NODATA_ERROR",
-  "LH": "OK 17건",
+  "LH": "OK 20건",
   "서울 SH": "OK 4건",
   "실거래가": "키 있음",
   "공고문 읽기(Gemini)": "켜짐",
@@ -102,27 +102,27 @@
   },
   {
    "category": "분양주택",
-   "name": "의정부법조타운 S1블록 공공분양주택",
+   "name": "[정정공고]의정부법조타운 S1블록 공공분양주택",
    "region": "경기",
    "schedule": "마감 12.18(금)",
    "source": "LH",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061222&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061233&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
   },
   {
    "category": "분양주택",
-   "name": "의정부법조타운 S3블록 공공분양주택",
+   "name": "[정정공고]의정부법조타운 S3블록 공공분양주택",
    "region": "경기",
    "schedule": "마감 12.18(금)",
    "source": "LH",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061221&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061232&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
   },
   {
    "category": "분양주택",
-   "name": "시흥거모 A-10블록 공공분양주택",
+   "name": "[정정공고]시흥거모 A-10블록 공공분양주택",
    "region": "경기",
    "schedule": "마감 1.5(화)",
    "source": "LH",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061220&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061230&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
   },
   {
    "category": "장기전세",

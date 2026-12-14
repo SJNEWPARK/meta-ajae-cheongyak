@@ -8,7 +8,7 @@
   "source": "청약홈",
   "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910320&pblancNo=2026910320",
   "schedule_text": "접수 12.14(월)",
-  "dday": "접수 D-1",
+  "dday": "오늘 마감",
   "facts": [
     "111㎡ 최고 6.7억 · 주변 매매 중위 6.9억 (19건) (-3% 수준)",
     "잔금대출 최대 4.7억(LTV 70%) → 필요 현금 약 2억",
@@ -43,74 +43,7 @@
     "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910320-2026910320/3.png",
     "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910320-2026910320/4.png"
   ],
-  "created_at": "2026-12-13T18:45:11+09:00",
+  "created_at": "2026-12-14T19:05:50+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 3,
-  "reels": {
-    "headline": [
-      "평택 고덕 우미 린 무순위!",
-      "전국 무주택자 주목할 줍줍 공고"
-    ],
-    "sentences": [
-      {
-        "text": "평택 고덕 우미 린 더 프리미어 무순위 줍줍 공고가 나왔습니다.",
-        "emotion": "happy",
-        "caption": [
-          "평택 고덕 우미 린",
-          "무순위 줍줍 공고"
-        ],
-        "badge": "무순위 줍줍"
-      },
-      {
-        "text": "111제곱미터 분양가는 최고 6억 7천만 원이며 잔금대출을 받으면 필요 현금은 약 2억 원입니다.",
-        "emotion": "thinking",
-        "caption": [
-          "분양가 최고 6.7억",
-          "필요 현금 약 2억"
-        ],
-        "badge": "분양가"
-      },
-      {
-        "text": "성년인 무주택 세대구성원이면 전국 어디서나 청약할 수 있습니다.",
-        "emotion": "smile",
-        "caption": [
-          "전국 무주택자",
-          "청약 가능"
-        ],
-        "badge": "자격요건"
-      },
-      {
-        "text": "접수일은 12월 14일 월요일입니다.",
-        "emotion": "serious",
-        "caption": [
-          "접수 12.14(월)",
-          "일정 확인"
-        ],
-        "badge": "일정"
-      },
-      {
-        "text": "같은 날 발표되는 다른 단지와 중복 청약할 수 없으니 주의하세요.",
-        "emotion": "surprised",
-        "caption": [
-          "같은 날 발표 단지",
-          "중복 청약 주의"
-        ],
-        "badge": "주의사항"
-      }
-    ],
-    "credit": "자료: 청약홈",
-    "source": "ai:gemini-3.5-flash-lite",
-    "backgrounds": [
-      "cards/applyhome-2026910320-2026910320/1.png",
-      "cards/applyhome-2026910320-2026910320/2.png",
-      "cards/applyhome-2026910320-2026910320/3.png"
-    ],
-    "background_blur": 26,
-    "video_path": "reels/20261213/draft03.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261213/draft03.mp4",
-    "cover_path": "reels/20261213/draft03_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261213/draft03_cover.jpg",
-    "duration": 20.85,
-    "rendered_at": "2026-12-13T19:20:04+09:00"
-  }
+  "number": 3
 }
