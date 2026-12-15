@@ -44,5 +44,72 @@
   ],
   "created_at": "2026-12-16T01:12:51+09:00",
   "used_model": "gemini-3.1-flash-lite",
-  "number": 2
+  "number": 2,
+  "reels": {
+    "headline": [
+      "용인 라온프라이빗 파크원",
+      "아파트 분양 청약 정보"
+    ],
+    "sentences": [
+      {
+        "text": "경기 용인시 처인구 원삼면 용인반도체클러스터 라온프라이빗 파크원 아파트 분양입니다.",
+        "emotion": "smile",
+        "caption": [
+          "경기 용인시 처인구 원삼면",
+          "라온프라이빗 파크원 분양"
+        ],
+        "badge": "아파트 분양"
+      },
+      {
+        "text": "84㎡ 최고 5.6억으로 잔금대출 최대 3.9억 활용 시 필요 현금은 약 1.7억입니다.",
+        "emotion": "thinking",
+        "caption": [
+          "84㎡ 최고 5.6억 원",
+          "필요 현금 약 1.7억 원"
+        ],
+        "badge": "분양가·대출"
+      },
+      {
+        "text": "통장 가입 12개월 이상 세대원도 1순위 가능하며 실거주 의무 없이 전매 제한 3년입니다.",
+        "emotion": "happy",
+        "caption": [
+          "세대원도 1순위 가능",
+          "전매 3년 · 실거주 없음"
+        ],
+        "badge": "자격 및 규제"
+      },
+      {
+        "text": "접수 기간은 12.14(월)부터 12.17(목)까지 진행되니 신청 날짜를 확인해 주세요.",
+        "emotion": "serious",
+        "caption": [
+          "접수 12.14(월)~12.17(",
+          "마감 D-1"
+        ],
+        "badge": "청약 일정"
+      },
+      {
+        "text": "당첨자 발표일이 같은 다른 단지와 중복 청약이 되지 않도록 유의하시기 바랍니다.",
+        "emotion": "worried",
+        "caption": [
+          "발표일 동일 단지 확인",
+          "중복 청약 주의"
+        ],
+        "badge": "주의사항"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash",
+    "backgrounds": [
+      "cards/applyhome-2026000595-2026000595/1.png",
+      "cards/applyhome-2026000595-2026000595/2.png",
+      "cards/applyhome-2026000595-2026000595/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261216/draft02.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261216/draft02.mp4",
+    "cover_path": "reels/20261216/draft02_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261216/draft02_cover.jpg",
+    "duration": 31.49,
+    "rendered_at": "2026-12-16T02:06:16+09:00"
+  }
 }

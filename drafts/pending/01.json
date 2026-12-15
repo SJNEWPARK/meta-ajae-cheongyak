@@ -47,5 +47,72 @@
   ],
   "created_at": "2026-12-16T01:08:23+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 1
+  "number": 1,
+  "reels": {
+    "headline": [
+      "서초 롯데캐슬 아트팰리스",
+      "아파트 분양 정보를 알려드려요"
+    ],
+    "sentences": [
+      {
+        "text": "서울 서초구 서초동에 서초 롯데캐슬 아트팰리스 아파트 분양 공고가 나왔습니다.",
+        "emotion": "smile",
+        "caption": [
+          "서울 서초구 서초동",
+          "아파트 분양 공고"
+        ],
+        "badge": "아파트 분양"
+      },
+      {
+        "text": "39제곱미터 최고 분양가는 10.9억 원이며 잔금대출은 최대 4.4억 원까지 가능해요.",
+        "emotion": "thinking",
+        "caption": [
+          "최고 10.9억 원",
+          "잔금대출 최대 4.4억"
+        ],
+        "badge": "분양가"
+      },
+      {
+        "text": "청약 1순위 자격은 가입 24개월 이상이면서 세대주만 신청할 수 있습니다.",
+        "emotion": "serious",
+        "caption": [
+          "가입 24개월 이상",
+          "세대주만 1순위 가능"
+        ],
+        "badge": "청약 자격"
+      },
+      {
+        "text": "접수 일정은 12월 14일 월요일부터 12월 17일 목요일까지 진행돼요.",
+        "emotion": "surprised",
+        "caption": [
+          "접수 12.14(월)",
+          "~12.17(목)"
+        ],
+        "badge": "접수 일정"
+      },
+      {
+        "text": "같은 날 발표하는 다른 단지와 중복 청약이 불가능하니 주의하셔야 합니다.",
+        "emotion": "worried",
+        "caption": [
+          "같은 날 발표 단지",
+          "중복 청약 주의"
+        ],
+        "badge": "주의사항"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026000547-2026000547/1.png",
+      "cards/applyhome-2026000547-2026000547/2.png",
+      "cards/applyhome-2026000547-2026000547/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261216/draft01.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261216/draft01.mp4",
+    "cover_path": "reels/20261216/draft01_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261216/draft01_cover.jpg",
+    "duration": 24.78,
+    "rendered_at": "2026-12-16T02:04:03+09:00"
+  }
 }

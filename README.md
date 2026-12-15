@@ -20,7 +20,7 @@
 
 ---
 
-## 오늘의 카드 (2026-12-16 01:19 기준)
+## 오늘의 카드 (2026-12-16 02:07 기준)
 
 **6세트**가 올리기를 기다리고 있습니다.
 
@@ -41,6 +41,19 @@
 <img src="cards/applyhome-2026000547-2026000547/3.png" width="180">
 <img src="cards/applyhome-2026000547-2026000547/4.png" width="180">
 </p>
+
+▶ [릴스 25초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261216/draft01.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261216/draft01_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 서초 롯데캐슬 아트팰리스 / 아파트 분양 정보를 알려드려요
+- 1. 서울 서초구 서초동에 서초 롯데캐슬 아트팰리스 아파트 분양 공고가 나왔습니다.  _(자막: 서울 서초구 서초동 / 아파트 분양 공고 · 표정: `smile`)_
+- 2. 39제곱미터 최고 분양가는 10.9억 원이며 잔금대출은 최대 4.4억 원까지 가능해요.  _(자막: 최고 10.9억 원 / 잔금대출 최대 4.4억 · 표정: `thinking`)_
+- 3. 청약 1순위 자격은 가입 24개월 이상이면서 세대주만 신청할 수 있습니다.  _(자막: 가입 24개월 이상 / 세대주만 1순위 가능 · 표정: `serious`)_
+- 4. 접수 일정은 12월 14일 월요일부터 12월 17일 목요일까지 진행돼요.  _(자막: 접수 12.14(월) / ~12.17(목) · 표정: `surprised`)_
+- 5. 같은 날 발표하는 다른 단지와 중복 청약이 불가능하니 주의하셔야 합니다.  _(자막: 같은 날 발표 단지 / 중복 청약 주의 · 표정: `worried`)_
+
+</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
@@ -84,6 +97,19 @@
 <img src="cards/applyhome-2026000595-2026000595/4.png" width="180">
 </p>
 
+▶ [릴스 31초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261216/draft02.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261216/draft02_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 용인 라온프라이빗 파크원 / 아파트 분양 청약 정보
+- 1. 경기 용인시 처인구 원삼면 용인반도체클러스터 라온프라이빗 파크원 아파트 분양입니다.  _(자막: 경기 용인시 처인구 원삼면 / 라온프라이빗 파크원 분양 · 표정: `smile`)_
+- 2. 84㎡ 최고 5.6억으로 잔금대출 최대 3.9억 활용 시 필요 현금은 약 1.7억입니다.  _(자막: 84㎡ 최고 5.6억 원 / 필요 현금 약 1.7억 원 · 표정: `thinking`)_
+- 3. 통장 가입 12개월 이상 세대원도 1순위 가능하며 실거주 의무 없이 전매 제한 3년입니다.  _(자막: 세대원도 1순위 가능 / 전매 3년 · 실거주 없음 · 표정: `happy`)_
+- 4. 접수 기간은 12.14(월)부터 12.17(목)까지 진행되니 신청 날짜를 확인해 주세요.  _(자막: 접수 12.14(월)~12.17( / 마감 D-1 · 표정: `serious`)_
+- 5. 당첨자 발표일이 같은 다른 단지와 중복 청약이 되지 않도록 유의하시기 바랍니다.  _(자막: 발표일 동일 단지 확인 / 중복 청약 주의 · 표정: `worried`)_
+
+</details>
+
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
@@ -125,6 +151,19 @@
 <img src="cards/applyhome-2026000618-2026000618/3.png" width="180">
 <img src="cards/applyhome-2026000618-2026000618/4.png" width="180">
 </p>
+
+▶ [릴스 23초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261216/draft03.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261216/draft03_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 의왕역 한신더휴 조합원 취소분 아파트 / 접수 일정과 분양가 확인하세요
+- 1. 의왕역 한신더휴 조합원 취소분 아파트 분양 공고가 나왔습니다.  _(자막: 의왕역 한신더휴 / 조합원 취소분 분양 · 표정: `smile`)_
+- 2. 85제곱미터 최고 분양가는 9.6억 원이고 잔금대출은 최대 3.8억 원까지 가능합니다.  _(자막: 최고 9.6억 원 / 잔금대출 최대 3.8억 · 표정: `serious`)_
+- 3. 가입 24개월 이상인 세대주만 1순위 청약을 신청할 수 있어요.  _(자막: 가입 24개월 이상 / 세대주만 1순위 · 표정: `thinking`)_
+- 4. 접수 일정은 12월 14일 월요일부터 12월 17일 목요일까지입니다.  _(자막: 접수 12.14~12.17 / 마감 D-1 · 표정: `surprised`)_
+- 5. 같은 날 발표되는 단지와 중복 청약이 불가능하니 주의해 주세요.  _(자막: 같은 날 발표 단지 / 중복 청약 주의 · 표정: `worried`)_
+
+</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 

@@ -45,5 +45,72 @@
   ],
   "created_at": "2026-12-16T01:17:50+09:00",
   "used_model": "gemini-3.1-flash-lite",
-  "number": 3
+  "number": 3,
+  "reels": {
+    "headline": [
+      "의왕역 한신더휴 조합원 취소분 아파트",
+      "접수 일정과 분양가 확인하세요"
+    ],
+    "sentences": [
+      {
+        "text": "의왕역 한신더휴 조합원 취소분 아파트 분양 공고가 나왔습니다.",
+        "emotion": "smile",
+        "caption": [
+          "의왕역 한신더휴",
+          "조합원 취소분 분양"
+        ],
+        "badge": "아파트 분양"
+      },
+      {
+        "text": "85제곱미터 최고 분양가는 9.6억 원이고 잔금대출은 최대 3.8억 원까지 가능합니다.",
+        "emotion": "serious",
+        "caption": [
+          "최고 9.6억 원",
+          "잔금대출 최대 3.8억"
+        ],
+        "badge": "분양가"
+      },
+      {
+        "text": "가입 24개월 이상인 세대주만 1순위 청약을 신청할 수 있어요.",
+        "emotion": "thinking",
+        "caption": [
+          "가입 24개월 이상",
+          "세대주만 1순위"
+        ],
+        "badge": "자격"
+      },
+      {
+        "text": "접수 일정은 12월 14일 월요일부터 12월 17일 목요일까지입니다.",
+        "emotion": "surprised",
+        "caption": [
+          "접수 12.14~12.17",
+          "마감 D-1"
+        ],
+        "badge": "일정"
+      },
+      {
+        "text": "같은 날 발표되는 단지와 중복 청약이 불가능하니 주의해 주세요.",
+        "emotion": "worried",
+        "caption": [
+          "같은 날 발표 단지",
+          "중복 청약 주의"
+        ],
+        "badge": "주의"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026000618-2026000618/1.png",
+      "cards/applyhome-2026000618-2026000618/2.png",
+      "cards/applyhome-2026000618-2026000618/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261216/draft03.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261216/draft03.mp4",
+    "cover_path": "reels/20261216/draft03_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261216/draft03_cover.jpg",
+    "duration": 22.73,
+    "rendered_at": "2026-12-16T02:07:25+09:00"
+  }
 }
