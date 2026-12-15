@@ -1,81 +1,17 @@
 {
  "status": {
-  "청약홈": "OK 365건",
+  "청약홈": "OK 362건",
   "마이홈": "건너뜀: 마이홈: NODATA_ERROR",
-  "LH": "OK 20건",
-  "서울 SH": "OK 4건",
+  "LH": "OK 17건",
+  "서울 SH": "OK 5건",
   "실거래가": "키 있음",
   "공고문 읽기(Gemini)": "켜짐",
   "입지": "카카오맵"
  },
- "active": 34,
+ "active": 25,
  "made": 6,
  "skipped_published": 0,
  "list_only": [
-  {
-   "category": "임의공급",
-   "name": "숭의역 라온프라이빗 스카이브(2차)",
-   "region": "인천 제물포구 신흥동3가",
-   "schedule": "접수 12.14(월)",
-   "source": "청약홈",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940272&pblancNo=2026940272"
-  },
-  {
-   "category": "아파트 분양",
-   "name": "서초 롯데캐슬 아트팰리스",
-   "region": "서울 서초구 서초동",
-   "schedule": "접수 12.14(월)~12.17(목)",
-   "source": "청약홈",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547"
-  },
-  {
-   "category": "아파트 분양",
-   "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
-   "region": "경기 용인시 처인구 양지읍",
-   "schedule": "접수 12.14(월)~12.15(화)",
-   "source": "청약홈",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619"
-  },
-  {
-   "category": "아파트 분양",
-   "name": "용인반도체클러스터 라온프라이빗 파크원",
-   "region": "경기 용인시 처인구 원삼면",
-   "schedule": "접수 12.14(월)~12.17(목)",
-   "source": "청약홈",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595"
-  },
-  {
-   "category": "아파트 분양",
-   "name": "의왕역 한신더휴(조합원 취소분)",
-   "region": "경기 의왕시 삼동",
-   "schedule": "접수 12.14(월)~12.17(목)",
-   "source": "청약홈",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618"
-  },
-  {
-   "category": "공공분양",
-   "name": "의정부법조타운지구 S1블록 공공분양주택",
-   "region": "경기 의정부시 고산동",
-   "schedule": "접수 12.15(화)~12.18(금)",
-   "source": "청약홈",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000621&pblancNo=2026000621"
-  },
-  {
-   "category": "공공분양",
-   "name": "의정부법조타운지구 S3블록 공공분양주택",
-   "region": "경기 의정부시 고산동",
-   "schedule": "접수 12.15(화)~12.18(금)",
-   "source": "청약홈",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617"
-  },
-  {
-   "category": "아파트 분양",
-   "name": "남한산성입구역 한신더휴 아르크엘",
-   "region": "경기 성남시 중원구 금광동",
-   "schedule": "접수 12.21(월)~12.24(목)",
-   "source": "청약홈",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610"
-  },
   {
    "category": "아파트 분양",
    "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
@@ -133,14 +69,6 @@
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021192&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026"
   },
   {
-   "category": "행복주택",
-   "name": "서울가좌,휘경 행복주택 예비입주자 모집",
-   "region": "서울",
-   "schedule": "마감 12.15(화)",
-   "source": "LH",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021145&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
-  },
-  {
    "category": "매입임대",
    "name": "[서울지역본부] 26년 4차 기숙사형 청년주택 예비입주자 모집",
    "region": "서울",
@@ -171,14 +99,6 @@
    "schedule": "마감 12.16(수)",
    "source": "LH",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021160&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
-  },
-  {
-   "category": "국민임대",
-   "name": "[정정공고]하남풍산3단지 국민임대 예비입주자 모집",
-   "region": "경기",
-   "schedule": "마감 12.16(수)",
-   "source": "LH",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021201&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
   },
   {
    "category": "집주인임대",
@@ -227,6 +147,14 @@
    "schedule": "공고 11.25(수)",
    "source": "SH",
    "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313843"
+  },
+  {
+   "category": "수요자맞춤형",
+   "name": "동작구 신혼부부(수요자맞춤형)주택 잔여세대",
+   "region": "서울",
+   "schedule": "공고 12.14(월)",
+   "source": "SH",
+   "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314821"
   },
   {
    "category": "매입임대주택",
