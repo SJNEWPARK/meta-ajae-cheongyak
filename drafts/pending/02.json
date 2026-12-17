@@ -44,5 +44,72 @@
   ],
   "created_at": "2026-12-17T11:39:12+09:00",
   "used_model": "gemini-3.1-flash-lite",
-  "number": 2
+  "number": 2,
+  "reels": {
+    "headline": [
+      "용인반도체클러스터",
+      "라온프라이빗 파크원 분양해요"
+    ],
+    "sentences": [
+      {
+        "text": "경기 용인시 처인구 원삼면에 들어서는 용인반도체클러스터 라온프라이빗 파크원 아파트 분양 공고입니다.",
+        "emotion": "smile",
+        "caption": [
+          "용인반도체클러스터",
+          "라온프라이빗 파크원 분양"
+        ],
+        "badge": "아파트 분양"
+      },
+      {
+        "text": "84제곱미터 최고 분양가는 5억 6천만 원이며 잔금대출 최대 3억 9천만 원을 제외하면 필요 현금은 약 1억 7천만 원입니다.",
+        "emotion": "thinking",
+        "caption": [
+          "최고 5.6억",
+          "필요 현금 약 1.7억"
+        ],
+        "badge": "분양가·대출"
+      },
+      {
+        "text": "청약 통장 가입 12개월 이상이면 세대원도 1순위로 청약할 수 있어요.",
+        "emotion": "happy",
+        "caption": [
+          "가입 12개월 이상",
+          "세대원도 1순위 가능"
+        ],
+        "badge": "청약 자격"
+      },
+      {
+        "text": "접수 일정은 12월 14일 월요일부터 12월 17일 목요일까지 진행됩니다.",
+        "emotion": "surprised",
+        "caption": [
+          "접수 12.14(월)~12.17(",
+          "오늘 마감"
+        ],
+        "badge": "접수 일정"
+      },
+      {
+        "text": "같은 날 발표하는 다른 단지와 중복 청약이 불가능하니 주의해야 합니다.",
+        "emotion": "serious",
+        "caption": [
+          "같은 날 발표 단지",
+          "중복 청약 주의"
+        ],
+        "badge": "주의 사항"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026000595-2026000595/1.png",
+      "cards/applyhome-2026000595-2026000595/2.png",
+      "cards/applyhome-2026000595-2026000595/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261217/draft02.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261217/draft02.mp4",
+    "cover_path": "reels/20261217/draft02_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261217/draft02_cover.jpg",
+    "duration": 28.23,
+    "rendered_at": "2026-12-17T12:32:49+09:00"
+  }
 }

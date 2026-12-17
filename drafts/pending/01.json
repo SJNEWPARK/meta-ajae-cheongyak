@@ -47,5 +47,72 @@
   ],
   "created_at": "2026-12-17T11:39:04+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 1
+  "number": 1,
+  "reels": {
+    "headline": [
+      "서초 롯데캐슬 아트팰리스",
+      "아파트 분양 공고 핵심 해설"
+    ],
+    "sentences": [
+      {
+        "text": "서울 서초구 서초동에 서초 롯데캐슬 아트팰리스 아파트 분양 공고가 나왔습니다.",
+        "emotion": "smile",
+        "caption": [
+          "서울 서초구 서초동",
+          "아파트 분양 공고"
+        ],
+        "badge": "아파트 분양"
+      },
+      {
+        "text": "39㎡ 최고 분양가는 10.9억 원이고 필요 현금은 약 6.6억 원이 필요해요.",
+        "emotion": "serious",
+        "caption": [
+          "39㎡ 최고 10.9억 원",
+          "필요 현금 약 6.6억 원"
+        ],
+        "badge": "분양가·현금"
+      },
+      {
+        "text": "청약 자격은 가입 24개월 이상이고 세대주만 1순위로 신청할 수 있습니다.",
+        "emotion": "thinking",
+        "caption": [
+          "가입 24개월 이상",
+          "세대주만 1순위 신청"
+        ],
+        "badge": "청약 자격"
+      },
+      {
+        "text": "접수 일정은 12월 14일 월요일부터 12월 17일 목요일까지 진행됩니다.",
+        "emotion": "surprised",
+        "caption": [
+          "접수 12.14(월)~12.17(",
+          "오늘 마감"
+        ],
+        "badge": "접수 일정"
+      },
+      {
+        "text": "같은 날 발표하는 다른 단지와 중복 청약이 불가하니 주의하시기 바랍니다.",
+        "emotion": "worried",
+        "caption": [
+          "같은 날 발표 단지",
+          "중복 청약 주의"
+        ],
+        "badge": "주의사항"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026000547-2026000547/1.png",
+      "cards/applyhome-2026000547-2026000547/2.png",
+      "cards/applyhome-2026000547-2026000547/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261217/draft01.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261217/draft01.mp4",
+    "cover_path": "reels/20261217/draft01_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261217/draft01_cover.jpg",
+    "duration": 24.96,
+    "rendered_at": "2026-12-17T12:31:43+09:00"
+  }
 }
