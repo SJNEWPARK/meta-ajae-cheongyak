@@ -20,14 +20,14 @@
 
 ---
 
-## 오늘의 카드 (2026-12-16 02:07 기준)
+## 오늘의 카드 (2026-12-17 11:39 기준)
 
 **6세트**가 올리기를 기다리고 있습니다.
 
 ### 1. [아파트 분양] 서울 서초구 서초동 서초 롯데캐슬 아트팰리스
 
-- 접수 12.14(월)~12.17(목) · 마감 D-1 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547)
-- 39㎡ 최고 10.9억 · 주변 매매 중위 5억 (7건) (+119% 수준)
+- 접수 12.14(월)~12.17(목) · 오늘 마감 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547)
+- 39㎡ 최고 10.9억 · 주변 매매 중위 5억 (6건) (+119% 수준)
 - 잔금대출 최대 4.4억(LTV 40%) → 필요 현금 약 6.6억
 - 전매 3년 · 실거주 없음 · 재당첨 10년
 - 가입 24개월 이상 · 세대주만 1순위 (세대원 불가)
@@ -42,26 +42,13 @@
 <img src="cards/applyhome-2026000547-2026000547/4.png" width="180">
 </p>
 
-▶ [릴스 25초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261216/draft01.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261216/draft01_cover.jpg" width="110">
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 서초 롯데캐슬 아트팰리스 / 아파트 분양 정보를 알려드려요
-- 1. 서울 서초구 서초동에 서초 롯데캐슬 아트팰리스 아파트 분양 공고가 나왔습니다.  _(자막: 서울 서초구 서초동 / 아파트 분양 공고 · 표정: `smile`)_
-- 2. 39제곱미터 최고 분양가는 10.9억 원이며 잔금대출은 최대 4.4억 원까지 가능해요.  _(자막: 최고 10.9억 원 / 잔금대출 최대 4.4억 · 표정: `thinking`)_
-- 3. 청약 1순위 자격은 가입 24개월 이상이면서 세대주만 신청할 수 있습니다.  _(자막: 가입 24개월 이상 / 세대주만 1순위 가능 · 표정: `serious`)_
-- 4. 접수 일정은 12월 14일 월요일부터 12월 17일 목요일까지 진행돼요.  _(자막: 접수 12.14(월) / ~12.17(목) · 표정: `surprised`)_
-- 5. 같은 날 발표하는 다른 단지와 중복 청약이 불가능하니 주의하셔야 합니다.  _(자막: 같은 날 발표 단지 / 중복 청약 주의 · 표정: `worried`)_
-
-</details>
-
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
 [아파트 분양] 서울 서초구 서초동 서초 롯데캐슬 아트팰리스
 
 📅 접수 12.14(월)~12.17(목) · 발표 12.23(수)
-💰 39㎡ 최고 10.9억 / 주변 매매 중위 5억 (7건) (+119% 수준)
+💰 39㎡ 최고 10.9억 / 주변 매매 중위 5억 (6건) (+119% 수준)
 🏦 잔금대출 최대 4.4억(LTV 40%) → 필요 현금 약 6.6억
 🔒 전매 3년 · 실거주 없음 · 재당첨 10년
 ✅ 가입 24개월 이상 · 세대주만 1순위 (세대원 불가)
@@ -83,7 +70,7 @@
 
 ### 2. [아파트 분양] 경기 용인시 처인구 원삼면 용인반도체클러스터 라온프라이빗 파크원
 
-- 접수 12.14(월)~12.17(목) · 마감 D-1 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595)
+- 접수 12.14(월)~12.17(목) · 오늘 마감 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595)
 - 84㎡ 최고 5.6억 · 주변 매매 중위 5.3억 (243건) (+6% 수준)
 - 잔금대출 최대 3.9억(LTV 70%) → 필요 현금 약 1.7억
 - 전매 3년 · 실거주 없음 · 재당첨 10년
@@ -96,19 +83,6 @@
 <img src="cards/applyhome-2026000595-2026000595/3.png" width="180">
 <img src="cards/applyhome-2026000595-2026000595/4.png" width="180">
 </p>
-
-▶ [릴스 31초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261216/draft02.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261216/draft02_cover.jpg" width="110">
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 용인 라온프라이빗 파크원 / 아파트 분양 청약 정보
-- 1. 경기 용인시 처인구 원삼면 용인반도체클러스터 라온프라이빗 파크원 아파트 분양입니다.  _(자막: 경기 용인시 처인구 원삼면 / 라온프라이빗 파크원 분양 · 표정: `smile`)_
-- 2. 84㎡ 최고 5.6억으로 잔금대출 최대 3.9억 활용 시 필요 현금은 약 1.7억입니다.  _(자막: 84㎡ 최고 5.6억 원 / 필요 현금 약 1.7억 원 · 표정: `thinking`)_
-- 3. 통장 가입 12개월 이상 세대원도 1순위 가능하며 실거주 의무 없이 전매 제한 3년입니다.  _(자막: 세대원도 1순위 가능 / 전매 3년 · 실거주 없음 · 표정: `happy`)_
-- 4. 접수 기간은 12.14(월)부터 12.17(목)까지 진행되니 신청 날짜를 확인해 주세요.  _(자막: 접수 12.14(월)~12.17( / 마감 D-1 · 표정: `serious`)_
-- 5. 당첨자 발표일이 같은 다른 단지와 중복 청약이 되지 않도록 유의하시기 바랍니다.  _(자막: 발표일 동일 단지 확인 / 중복 청약 주의 · 표정: `worried`)_
-
-</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
@@ -137,7 +111,7 @@
 
 ### 3. [아파트 분양] 경기 의왕시 삼동 의왕역 한신더휴(조합원 취소분)
 
-- 접수 12.14(월)~12.17(목) · 마감 D-1 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618)
+- 접수 12.14(월)~12.17(목) · 오늘 마감 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618)
 - 85㎡ 최고 9.6억 · 주변 매매 중위 7.3억 (20건) (+33% 수준)
 - 잔금대출 최대 3.8억(LTV 40%) → 필요 현금 약 5.8억
 - 전매 3년 · 실거주 없음 · 재당첨 10년
@@ -151,19 +125,6 @@
 <img src="cards/applyhome-2026000618-2026000618/3.png" width="180">
 <img src="cards/applyhome-2026000618-2026000618/4.png" width="180">
 </p>
-
-▶ [릴스 23초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261216/draft03.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261216/draft03_cover.jpg" width="110">
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 의왕역 한신더휴 조합원 취소분 아파트 / 접수 일정과 분양가 확인하세요
-- 1. 의왕역 한신더휴 조합원 취소분 아파트 분양 공고가 나왔습니다.  _(자막: 의왕역 한신더휴 / 조합원 취소분 분양 · 표정: `smile`)_
-- 2. 85제곱미터 최고 분양가는 9.6억 원이고 잔금대출은 최대 3.8억 원까지 가능합니다.  _(자막: 최고 9.6억 원 / 잔금대출 최대 3.8억 · 표정: `serious`)_
-- 3. 가입 24개월 이상인 세대주만 1순위 청약을 신청할 수 있어요.  _(자막: 가입 24개월 이상 / 세대주만 1순위 · 표정: `thinking`)_
-- 4. 접수 일정은 12월 14일 월요일부터 12월 17일 목요일까지입니다.  _(자막: 접수 12.14~12.17 / 마감 D-1 · 표정: `surprised`)_
-- 5. 같은 날 발표되는 단지와 중복 청약이 불가능하니 주의해 주세요.  _(자막: 같은 날 발표 단지 / 중복 청약 주의 · 표정: `worried`)_
-
-</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
@@ -193,7 +154,7 @@
 
 ### 4. [공공분양] 경기 의정부시 고산동 의정부법조타운지구 S1블록 공공분양주택
 
-- 접수 12.15(화)~12.18(금) · 마감 D-2 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000621&pblancNo=2026000621)
+- 접수 12.15(화)~12.18(금) · 마감 D-1 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000621&pblancNo=2026000621)
 - 84㎡ 최고 6.2억 · 주변 매매 중위 5.3억 (15건) (+15% 수준)
 - 잔금대출 최대 4.3억(LTV 70%) → 필요 현금 약 1.8억
 - 전매 3년 · 실거주 3~5년 · 재당첨 10년
@@ -235,7 +196,7 @@
 
 ### 5. [공공분양] 경기 의정부시 고산동 의정부법조타운지구 S3블록 공공분양주택
 
-- 접수 12.15(화)~12.18(금) · 마감 D-2 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617)
+- 접수 12.15(화)~12.18(금) · 마감 D-1 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617)
 - 81㎡ 최고 5.9억 · 주변 매매 중위 5.3억 (15건) (+11% 수준)
 - 잔금대출 최대 4.2억(LTV 70%) → 필요 현금 약 1.8억
 - 전매 3년 · 실거주 3~5년 · 재당첨 10년
@@ -277,7 +238,7 @@
 
 ### 6. [아파트 분양] 경기 성남시 중원구 금광동 남한산성입구역 한신더휴 아르크엘
 
-- 접수 12.21(월)~12.24(목) · 접수 D-5 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610)
+- 접수 12.21(월)~12.24(목) · 접수 D-4 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610)
 - 84㎡ 최고 14억 · 주변 매매 중위 13.5억 (8건) (+4% 수준)
 - 잔금대출 최대 5.6억(LTV 40%) → 필요 현금 약 8.4억
 - 전매 3년 · 실거주 없음 · 재당첨 10년
@@ -328,17 +289,13 @@
 | 분양주택 | [[정정공고]의정부법조타운 S1블록 공공분양주택](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061233&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027) | 경기 | 마감 12.18(금) | LH |
 | 분양주택 | [[정정공고]의정부법조타운 S3블록 공공분양주택](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061232&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027) | 경기 | 마감 12.18(금) | LH |
 | 분양주택 | [[정정공고]시흥거모 A-10블록 공공분양주택](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061230&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027) | 경기 | 마감 1.5(화) | LH |
-| 장기전세 | [[정정공고]2026 하남시 장기전세 예비입주자 모집](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021192&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026) | 경기 | 마감 12.23(수) | LH |
-| 매입임대 | [[서울지역본부] 26년 4차 기숙사형 청년주택 예비입주자 모집](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026) | 서울 | 마감 12.16(수) | LH |
-| 매입임대 | [[서울지역본부] 26년 4차 신혼·신생아 매입임대Ⅰ 예비입주자 모집](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021156&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026) | 서울 | 마감 12.16(수) | LH |
-| 매입임대 | [[서울지역본부] 26년 4차 신혼·신생아매입임대주택Ⅱ(전세형) 예비입주자](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021157&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026) | 서울 | 마감 12.16(수) | LH |
-| 매입임대 | [[서울지역본부] 26년 4차 청년 매입임대주택 예비입주자 모집](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021160&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026) | 서울 | 마감 12.16(수) | LH |
+| 장기전세 | [[정정공고]2026 하남시 장기전세 예비입주자 모집](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021224&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026) | 경기 | 마감 12.23(수) | LH |
 | 집주인임대 | [[경기남부] 집주인 임대주택 예비입주자 모집](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021166&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=36&mi=1026) | 경기 | 마감 12.22(화) | LH |
 | 매입임대 | [[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021154&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026) | 경기 | 마감 12.23(수) | LH |
 | 매입임대 | [[경기북부] 2026년 기숙사형 청년주택 예비입주자 모집공고 (구리시, ](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021150&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026) | 경기 | 마감 12.23(수) | LH |
 | 행복주택 | [[정정공고]20261207_부천시 행복주택 예비입주자 모집](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026) | 경기 | 마감 12.23(수) | LH |
+| 행복주택(신혼희망) | [과천주암 C2블록 신혼희망타운 행복주택](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021178&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026) | 경기 | 마감 12.30(수) | LH |
 | 도시형생활주택 | [2026-2차 신내의료안심주택 잔여세대](https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314144) | 서울 | 공고 11.30(월) | SH |
-| 장기안심주택 | [2026년 제2차 보증금지원형 장기안심주택](https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313843) | 서울 | 공고 11.25(수) | SH |
 | 수요자맞춤형 | [동작구 신혼부부(수요자맞춤형)주택 잔여세대](https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314821) | 서울 | 공고 12.14(월) | SH |
 | 매입임대주택 | [자립준비청년 2026년 하반기 청년 매입임대주택 우선공급](https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314150) | 서울 | 공고 11.30(월) | SH |
 
@@ -346,14 +303,14 @@
 
 | 경로 | 상태 |
 | --- | --- |
-| 청약홈 | OK 362건 |
+| 청약홈 | OK 358건 |
 | 마이홈 | 건너뜀: 마이홈: NODATA_ERROR |
-| LH | OK 17건 |
+| LH | OK 14건 |
 | 서울 SH | OK 5건 |
 | 실거래가 | 키 있음 |
 | 공고문 읽기(Gemini) | 켜짐 |
 | 입지 | 카카오맵 |
 
-공고 25건 중 카드 6세트 · 이미 올린 공고 0건 제외
+공고 21건 중 카드 6세트 · 이미 올린 공고 0건 제외
 
 </details>

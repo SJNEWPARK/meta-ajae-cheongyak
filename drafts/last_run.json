@@ -1,14 +1,14 @@
 {
  "status": {
-  "청약홈": "OK 362건",
+  "청약홈": "OK 358건",
   "마이홈": "건너뜀: 마이홈: NODATA_ERROR",
-  "LH": "OK 17건",
+  "LH": "OK 14건",
   "서울 SH": "OK 5건",
   "실거래가": "키 있음",
   "공고문 읽기(Gemini)": "켜짐",
   "입지": "카카오맵"
  },
- "active": 25,
+ "active": 21,
  "made": 6,
  "skipped_published": 0,
  "list_only": [
@@ -66,39 +66,7 @@
    "region": "경기",
    "schedule": "마감 12.23(수)",
    "source": "LH",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021192&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026"
-  },
-  {
-   "category": "매입임대",
-   "name": "[서울지역본부] 26년 4차 기숙사형 청년주택 예비입주자 모집",
-   "region": "서울",
-   "schedule": "마감 12.16(수)",
-   "source": "LH",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
-  },
-  {
-   "category": "매입임대",
-   "name": "[서울지역본부] 26년 4차 신혼·신생아 매입임대Ⅰ 예비입주자 모집",
-   "region": "서울",
-   "schedule": "마감 12.16(수)",
-   "source": "LH",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021156&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
-  },
-  {
-   "category": "매입임대",
-   "name": "[서울지역본부] 26년 4차 신혼·신생아매입임대주택Ⅱ(전세형) 예비입주자 모집",
-   "region": "서울",
-   "schedule": "마감 12.16(수)",
-   "source": "LH",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021157&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
-  },
-  {
-   "category": "매입임대",
-   "name": "[서울지역본부] 26년 4차 청년 매입임대주택 예비입주자 모집",
-   "region": "서울",
-   "schedule": "마감 12.16(수)",
-   "source": "LH",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021160&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021224&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026"
   },
   {
    "category": "집주인임대",
@@ -133,20 +101,20 @@
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
   },
   {
+   "category": "행복주택(신혼희망)",
+   "name": "과천주암 C2블록 신혼희망타운 행복주택",
+   "region": "경기",
+   "schedule": "마감 12.30(수)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021178&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026"
+  },
+  {
    "category": "도시형생활주택",
    "name": "2026-2차 신내의료안심주택 잔여세대",
    "region": "서울",
    "schedule": "공고 11.30(월)",
    "source": "SH",
    "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314144"
-  },
-  {
-   "category": "장기안심주택",
-   "name": "2026년 제2차 보증금지원형 장기안심주택",
-   "region": "서울",
-   "schedule": "공고 11.25(수)",
-   "source": "SH",
-   "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313843"
   },
   {
    "category": "수요자맞춤형",
