@@ -1,115 +1,51 @@
 {
-  "notice_key": "applyhome-2026000595-2026000595",
+  "notice_key": "applyhome-2026000617-2026000617",
   "keyword": "청약",
-  "badge": "아파트 분양",
-  "region_text": "경기 용인시 처인구 원삼면",
-  "series_title": "용인반도체클러스터 라온프라이빗 파크원",
-  "title": "용인반도체클러스터 라온프라이빗 파크원",
+  "badge": "공공분양",
+  "region_text": "경기 의정부시 고산동",
+  "series_title": "의정부법조타운지구 S3블록 공공분양주택",
+  "title": "의정부법조타운지구 S3블록 공공분양주택",
   "source": "청약홈",
-  "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
-  "schedule_text": "접수 12.14(월)~12.17(목)",
+  "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617",
+  "schedule_text": "접수 12.15(화)~12.18(금)",
   "dday": "오늘 마감",
   "facts": [
-    "84㎡ 최고 5.6억 · 주변 매매 중위 5.3억 (243건) (+6% 수준)",
-    "잔금대출 최대 3.9억(LTV 70%) → 필요 현금 약 1.7억",
-    "전매 3년 · 실거주 없음 · 재당첨 10년",
-    "가입 12개월 이상 · 세대원도 1순위 가능",
-    "같은 날 발표: 병점복합타운 주복1블록 공공분양, 서초 롯데캐슬 아트팰리스, 의왕역 한신더휴(조합원 취소분) (중복 청약 주의)"
+    "81㎡ 최고 5.9억 · 주변 매매 중위 5.3억 (15건) (+11% 수준)",
+    "잔금대출 최대 4.2억(LTV 70%) → 필요 현금 약 1.8억",
+    "전매 3년 · 실거주 3~5년 · 재당첨 10년",
+    "가입 12개월 이상 · 납입 12회 · 세대원도 1순위 가능",
+    "같은 날 발표: 힐스테이트 고덕엘리스트 A34BL (중복 청약 주의)"
   ],
-  "warnings": [],
+  "warnings": [
+    "입지: 접속 실패: https://dapi.kakao.com/v2/local/search/address.json (",
+    "납부 비율은 공고문에서 못 읽어 통상 비율로 표시"
+  ],
   "card_titles": [
     "돈: 분양가·대출·현금",
     "자격·규제",
     "입지·상품성",
     "일정"
   ],
-  "caption": "[아파트 분양] 경기 용인시 처인구 원삼면 용인반도체클러스터 라온프라이빗 파크원\n\n📅 접수 12.14(월)~12.17(목) · 발표 12.23(수)\n💰 84㎡ 최고 5.6억 / 주변 매매 중위 5.3억 (243건) (+6% 수준)\n🏦 잔금대출 최대 3.9억(LTV 70%) → 필요 현금 약 1.7억\n🔒 전매 3년 · 실거주 없음 · 재당첨 10년\n✅ 가입 12개월 이상 · 세대원도 1순위 가능\n⚠️ 같은 날 발표: 병점복합타운 주복1블록 공공분양, 서초 롯데캐슬 아트팰리스, 의왕역 한신더휴(조합원 취소분) (중복 청약 주의)\n\n※ 주변 거래가: 경기 용인시 처인구 준공 10년 이내 아파트 매매 실거래, 같은 면적대(±7%), 최근 6개월 신고분 중위값 · 국토교통부. 호가가 아닌 신고된 계약이며, 차익을 보장하지 않습니다.\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: 청약홈, 국토교통부 실거래가, 카카오맵\n\n#청약 #메타아재 #내집마련 #경기청약 #처인구",
+  "caption": "[공공분양] 경기 의정부시 고산동 의정부법조타운지구 S3블록 공공분양주택\n\n📅 접수 12.15(화)~12.18(금) · 발표 1.5(화)\n💰 81㎡ 최고 5.9억 / 주변 매매 중위 5.3억 (15건) (+11% 수준)\n🏦 잔금대출 최대 4.2억(LTV 70%) → 필요 현금 약 1.8억\n🔒 전매 3년 · 실거주 3~5년 · 재당첨 10년\n✅ 가입 12개월 이상 · 납입 12회 · 세대원도 1순위 가능\n⚠️ 같은 날 발표: 힐스테이트 고덕엘리스트 A34BL (중복 청약 주의)\n\n※ 주변 거래가: 경기 고산동 준공 10년 이내 아파트 매매 실거래, 같은 면적대(±7%), 최근 6개월 신고분 중위값 · 국토교통부. 호가가 아닌 신고된 계약이며, 차익을 보장하지 않습니다.\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: 청약홈, 국토교통부 실거래가\n\n#청약 #메타아재 #내집마련 #경기청약 #의정부시",
   "alt_texts": [
-    "용인반도체클러스터 라온프라이빗 파크원 자금 계획",
-    "용인반도체클러스터 라온프라이빗 파크원 청약 자격과 규제",
-    "용인반도체클러스터 라온프라이빗 파크원 입지와 단지 정보",
-    "용인반도체클러스터 라온프라이빗 파크원 청약 일정"
+    "의정부법조타운지구 S3블록 공공분양주택 자금 계획",
+    "의정부법조타운지구 S3블록 공공분양주택 청약 자격과 규제",
+    "의정부법조타운지구 S3블록 공공분양주택 입지와 단지 정보",
+    "의정부법조타운지구 S3블록 공공분양주택 청약 일정"
   ],
   "image_paths": [
-    "cards/applyhome-2026000595-2026000595/1.png",
-    "cards/applyhome-2026000595-2026000595/2.png",
-    "cards/applyhome-2026000595-2026000595/3.png",
-    "cards/applyhome-2026000595-2026000595/4.png"
+    "cards/applyhome-2026000617-2026000617/1.png",
+    "cards/applyhome-2026000617-2026000617/2.png",
+    "cards/applyhome-2026000617-2026000617/3.png",
+    "cards/applyhome-2026000617-2026000617/4.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026000595-2026000595/1.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026000595-2026000595/2.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026000595-2026000595/3.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026000595-2026000595/4.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026000617-2026000617/1.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026000617-2026000617/2.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026000617-2026000617/3.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026000617-2026000617/4.png"
   ],
-  "created_at": "2026-12-17T11:39:12+09:00",
-  "used_model": "gemini-3.1-flash-lite",
-  "number": 2,
-  "reels": {
-    "headline": [
-      "용인반도체클러스터",
-      "라온프라이빗 파크원 분양해요"
-    ],
-    "sentences": [
-      {
-        "text": "경기 용인시 처인구 원삼면에 들어서는 용인반도체클러스터 라온프라이빗 파크원 아파트 분양 공고입니다.",
-        "emotion": "smile",
-        "caption": [
-          "용인반도체클러스터",
-          "라온프라이빗 파크원 분양"
-        ],
-        "badge": "아파트 분양"
-      },
-      {
-        "text": "84제곱미터 최고 분양가는 5억 6천만 원이며 잔금대출 최대 3억 9천만 원을 제외하면 필요 현금은 약 1억 7천만 원입니다.",
-        "emotion": "thinking",
-        "caption": [
-          "최고 5.6억",
-          "필요 현금 약 1.7억"
-        ],
-        "badge": "분양가·대출"
-      },
-      {
-        "text": "청약 통장 가입 12개월 이상이면 세대원도 1순위로 청약할 수 있어요.",
-        "emotion": "happy",
-        "caption": [
-          "가입 12개월 이상",
-          "세대원도 1순위 가능"
-        ],
-        "badge": "청약 자격"
-      },
-      {
-        "text": "접수 일정은 12월 14일 월요일부터 12월 17일 목요일까지 진행됩니다.",
-        "emotion": "surprised",
-        "caption": [
-          "접수 12.14(월)~12.17(",
-          "오늘 마감"
-        ],
-        "badge": "접수 일정"
-      },
-      {
-        "text": "같은 날 발표하는 다른 단지와 중복 청약이 불가능하니 주의해야 합니다.",
-        "emotion": "serious",
-        "caption": [
-          "같은 날 발표 단지",
-          "중복 청약 주의"
-        ],
-        "badge": "주의 사항"
-      }
-    ],
-    "credit": "자료: 청약홈",
-    "source": "ai:gemini-3.5-flash-lite",
-    "backgrounds": [
-      "cards/applyhome-2026000595-2026000595/1.png",
-      "cards/applyhome-2026000595-2026000595/2.png",
-      "cards/applyhome-2026000595-2026000595/3.png"
-    ],
-    "background_blur": 26,
-    "video_path": "reels/20261217/draft02.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261217/draft02.mp4",
-    "cover_path": "reels/20261217/draft02_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261217/draft02_cover.jpg",
-    "duration": 28.23,
-    "rendered_at": "2026-12-17T12:32:49+09:00"
-  }
+  "created_at": "2026-12-18T10:43:43+09:00",
+  "used_model": "",
+  "number": 2
 }

@@ -1,0 +1,48 @@
+{
+  "address": "경기도 시흥시 은행동 289-31번지 일원",
+  "total_households": 218,
+  "supply_count": 3,
+  "payment": {
+    "contract_pct": 10,
+    "middle_pct": 0,
+    "balance_pct": 90,
+    "middle_count": 0
+  },
+  "middle_loan": {
+    "group_loan": null,
+    "interest": null,
+    "note": null
+  },
+  "resale_limit": "1년",
+  "residence_duty": "없음",
+  "rewin_limit": "없음",
+  "residence_requirement": "경기도 시흥시 1년 이상 계속 거주자 우선",
+  "who": "입주자모집공고일 현재 만19세 이상인 자 또는 세대주",
+  "income_asset": null,
+  "layout": {
+    "bay": null,
+    "type": null,
+    "note": null
+  },
+  "rents": [],
+  "lease_term": null,
+  "conversion": null,
+  "schedule": {
+    "announce": "2026-12-11",
+    "receipt_start": "2026-12-21",
+    "receipt_end": "2026-12-22",
+    "docs": "2026-12-30~2027-01-06",
+    "winner": "2026-12-29",
+    "contract_start": "2027-01-09",
+    "contract_end": "2027-01-11",
+    "move_in": "2027-01"
+  },
+  "highlights": [
+    "조합원 취소분 2회차 총 3세대 공급",
+    "준공 완료된 단지로 현 상태 분양",
+    "발코니 확장 기본 무상"
+  ],
+  "_model": "gemini-3.5-flash-lite",
+  "_source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000635&pblancNo=2026000635&atchmnflSeqNo=2048067&atchmnflSn=5",
+  "_hash": "2131bdb60f15"
+}

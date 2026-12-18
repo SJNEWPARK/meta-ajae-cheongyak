@@ -1,40 +1,32 @@
 {
  "status": {
-  "청약홈": "OK 358건",
+  "청약홈": "OK 361건",
   "마이홈": "건너뜀: 마이홈: NODATA_ERROR",
-  "LH": "OK 14건",
+  "LH": "OK 13건",
   "서울 SH": "OK 5건",
   "실거래가": "키 있음",
   "공고문 읽기(Gemini)": "켜짐",
   "입지": "카카오맵"
  },
- "active": 21,
+ "active": 20,
  "made": 6,
  "skipped_published": 0,
  "list_only": [
   {
-   "category": "아파트 분양",
-   "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
-   "region": "경기 시흥시 은행동",
-   "schedule": "접수 12.21(월)~12.22(화)",
+   "category": "공공분양",
+   "name": "힐스테이트 고덕엘리스트 A34BL",
+   "region": "경기 평택시 고덕동",
+   "schedule": "접수 12.22(화)~12.24(목)",
    "source": "청약홈",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000635&pblancNo=2026000635"
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000645&pblancNo=2026000645"
   },
   {
    "category": "공공분양",
-   "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
-   "region": "경기 시흥시 군자동",
-   "schedule": "접수 12.21(월)~1.5(화)",
+   "name": "힐스테이트 고덕엘리스트 A35BL",
+   "region": "경기 평택시 고덕동",
+   "schedule": "접수 12.22(화)~12.24(목)",
    "source": "청약홈",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644"
-  },
-  {
-   "category": "분양주택",
-   "name": "화성동탄2 C-27블록 오피스텔 분양광고",
-   "region": "경기",
-   "schedule": "마감 12.17(목)",
-   "source": "LH",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061218&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000646&pblancNo=2026000646"
   },
   {
    "category": "분양주택",
