@@ -47,5 +47,72 @@
   ],
   "created_at": "2026-12-18T10:41:00+09:00",
   "used_model": "",
-  "number": 1
+  "number": 1,
+  "reels": {
+    "headline": [
+      "의정부법조타운 S1블록",
+      "공공분양주택 청약 정보 확인해요"
+    ],
+    "sentences": [
+      {
+        "text": "의정부법조타운지구 S1블록 공공분양주택 청약이 나왔습니다.",
+        "emotion": "smile",
+        "caption": [
+          "의정부법조타운지구 S1블록",
+          "공공분양주택 청약"
+        ],
+        "badge": "공공분양"
+      },
+      {
+        "text": "84제곱미터 최고 분양가는 6억 2천만 원이고 필요 현금은 약 1억 8천만 원입니다.",
+        "emotion": "thinking",
+        "caption": [
+          "84㎡ 최고 6.2억",
+          "필요 현금 약 1.8억"
+        ],
+        "badge": "분양가"
+      },
+      {
+        "text": "청약 통장 가입 12개월 이상이며 납입 12회 이상인 세대원도 1순위가 가능해요.",
+        "emotion": "smile",
+        "caption": [
+          "가입 12개월 이상 12회",
+          "세대원도 1순위 가능"
+        ],
+        "badge": "자격"
+      },
+      {
+        "text": "접수 일정은 12월 15일 화요일부터 12월 18일 금요일까지 진행됩니다.",
+        "emotion": "serious",
+        "caption": [
+          "접수 12.15(화)",
+          "~ 12.18(금)"
+        ],
+        "badge": "일정"
+      },
+      {
+        "text": "같은 날 발표되는 다른 단지와 중복 청약이 불가하니 주의하시기 바랍니다.",
+        "emotion": "worried",
+        "caption": [
+          "같은 날 발표 단지",
+          "중복 청약 주의"
+        ],
+        "badge": "주의"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026000621-2026000621/1.png",
+      "cards/applyhome-2026000621-2026000621/2.png",
+      "cards/applyhome-2026000621-2026000621/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261218/draft01.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261218/draft01.mp4",
+    "cover_path": "reels/20261218/draft01_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261218/draft01_cover.jpg",
+    "duration": 24.31,
+    "rendered_at": "2026-12-18T11:44:01+09:00"
+  }
 }

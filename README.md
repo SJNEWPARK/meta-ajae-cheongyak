@@ -20,7 +20,7 @@
 
 ---
 
-## 오늘의 카드 (2026-12-18 10:53 기준)
+## 오늘의 카드 (2026-12-18 11:46 기준)
 
 **6세트**가 올리기를 기다리고 있습니다.
 
@@ -40,6 +40,19 @@
 <img src="cards/applyhome-2026000621-2026000621/3.png" width="180">
 <img src="cards/applyhome-2026000621-2026000621/4.png" width="180">
 </p>
+
+▶ [릴스 24초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261218/draft01.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261218/draft01_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 의정부법조타운 S1블록 / 공공분양주택 청약 정보 확인해요
+- 1. 의정부법조타운지구 S1블록 공공분양주택 청약이 나왔습니다.  _(자막: 의정부법조타운지구 S1블록 / 공공분양주택 청약 · 표정: `smile`)_
+- 2. 84제곱미터 최고 분양가는 6억 2천만 원이고 필요 현금은 약 1억 8천만 원입니다.  _(자막: 84㎡ 최고 6.2억 / 필요 현금 약 1.8억 · 표정: `thinking`)_
+- 3. 청약 통장 가입 12개월 이상이며 납입 12회 이상인 세대원도 1순위가 가능해요.  _(자막: 가입 12개월 이상 12회 / 세대원도 1순위 가능 · 표정: `smile`)_
+- 4. 접수 일정은 12월 15일 화요일부터 12월 18일 금요일까지 진행됩니다.  _(자막: 접수 12.15(화) / ~ 12.18(금) · 표정: `serious`)_
+- 5. 같은 날 발표되는 다른 단지와 중복 청약이 불가하니 주의하시기 바랍니다.  _(자막: 같은 날 발표 단지 / 중복 청약 주의 · 표정: `worried`)_
+
+</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
@@ -83,6 +96,19 @@
 <img src="cards/applyhome-2026000617-2026000617/4.png" width="180">
 </p>
 
+▶ [릴스 26초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261218/draft02.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261218/draft02_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 의정부법조타운 S3블록 / 공공분양 청약 일정을 알려드려요
+- 1. 의정부법조타운지구 S3블록 공공분양주택 청약이 시작되었어요.  _(자막: 의정부법조타운 S3블록 / 공공분양 주택 청약 · 표정: `smile`)_
+- 2. 81제곱미터 최고 분양가는 5억 9천만 원이고 잔금대출은 최대 4억 2천만 원까지 가능해요.  _(자막: 최고 분양가 5.9억 / 잔금대출 최대 4.2억 · 표정: `thinking`)_
+- 3. 청약통장 가입 12개월 이상이며 납입 횟수 12회를 채운 세대원도 1순위 자격이 돼요.  _(자막: 가입 12개월 이상 / 세대원 1순위 가능 · 표정: `serious`)_
+- 4. 접수 기간은 12월 15일 화요일부터 12월 18일 금요일까지 진행됩니다.  _(자막: 접수 기간 / 12.15~12.18 · 표정: `surprised`)_
+- 5. 같은 날에 당첨자 발표를 하는 힐스테이트 고덕엘리스트 A34BL과 중복 청약은 안 돼요.  _(자막: 같은 날 당첨자 발표 / 중복 청약 주의 · 표정: `worried`)_
+
+</details>
+
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
@@ -124,6 +150,19 @@
 <img src="cards/applyhome-2026000610-2026000610/3.png" width="180">
 <img src="cards/applyhome-2026000610-2026000610/4.png" width="180">
 </p>
+
+▶ [릴스 32초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261218/draft03.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261218/draft03_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 남한산성입구역 한신더휴 / 아파트 분양 청약 정보 알려드려요
+- 1. 이번에 경기 성남시 중원구 금광동에 남한산성입구역 한신더휴 아르크엘 아파트 분양 공고가 나왔습니다.  _(자막: 경기 성남시 중원구 금광동 / 남한산성입구역 한신더휴 아르크엘 · 표정: `smile`)_
+- 2. 분양가는 84㎡ 최고 14억 원이고 잔금대출은 최대 5.6억 원까지 가능해서 필요 현금은 약 8.4억 원입니다.  _(자막: 84㎡ 최고 14억 · 잔금대출 / 필요 현금 약 8.4억 원 · 표정: `serious`)_
+- 3. 청약 자격은 청약통장 가입 24개월 이상이면서 세대주만 1순위로 신청할 수 있고 세대원은 불가능해요.  _(자막: 가입 24개월 이상 세대주 / 세대원 청약 불가 · 표정: `thinking`)_
+- 4. 접수 일정은 12월 21일 월요일부터 12월 24일 목요일까지 진행됩니다.  _(자막: 접수 기간 12.21(월) / 접수 D-3 · 표정: `surprised`)_
+- 5. 양정엘리온과 당첨자 발표일이 같은 날이라서 중복 청약하시면 안 된다는 점을 꼭 기억해 주세요.  _(자막: 양정엘리온과 발표일 동일 / 중복 청약 주의 · 표정: `worried`)_
+
+</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 

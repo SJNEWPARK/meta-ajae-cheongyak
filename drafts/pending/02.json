@@ -47,5 +47,72 @@
   ],
   "created_at": "2026-12-18T10:43:43+09:00",
   "used_model": "",
-  "number": 2
+  "number": 2,
+  "reels": {
+    "headline": [
+      "의정부법조타운 S3블록",
+      "공공분양 청약 일정을 알려드려요"
+    ],
+    "sentences": [
+      {
+        "text": "의정부법조타운지구 S3블록 공공분양주택 청약이 시작되었어요.",
+        "emotion": "smile",
+        "caption": [
+          "의정부법조타운 S3블록",
+          "공공분양 주택 청약"
+        ],
+        "badge": "공공분양"
+      },
+      {
+        "text": "81제곱미터 최고 분양가는 5억 9천만 원이고 잔금대출은 최대 4억 2천만 원까지 가능해요.",
+        "emotion": "thinking",
+        "caption": [
+          "최고 분양가 5.9억",
+          "잔금대출 최대 4.2억"
+        ],
+        "badge": "분양가"
+      },
+      {
+        "text": "청약통장 가입 12개월 이상이며 납입 횟수 12회를 채운 세대원도 1순위 자격이 돼요.",
+        "emotion": "serious",
+        "caption": [
+          "가입 12개월 이상",
+          "세대원 1순위 가능"
+        ],
+        "badge": "자격요건"
+      },
+      {
+        "text": "접수 기간은 12월 15일 화요일부터 12월 18일 금요일까지 진행됩니다.",
+        "emotion": "surprised",
+        "caption": [
+          "접수 기간",
+          "12.15~12.18"
+        ],
+        "badge": "접수일정"
+      },
+      {
+        "text": "같은 날에 당첨자 발표를 하는 힐스테이트 고덕엘리스트 A34BL과 중복 청약은 안 돼요.",
+        "emotion": "worried",
+        "caption": [
+          "같은 날 당첨자 발표",
+          "중복 청약 주의"
+        ],
+        "badge": "주의사항"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026000617-2026000617/1.png",
+      "cards/applyhome-2026000617-2026000617/2.png",
+      "cards/applyhome-2026000617-2026000617/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261218/draft02.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261218/draft02.mp4",
+    "cover_path": "reels/20261218/draft02_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261218/draft02_cover.jpg",
+    "duration": 26.14,
+    "rendered_at": "2026-12-18T11:45:18+09:00"
+  }
 }
