@@ -1,25 +1,17 @@
 {
  "status": {
-  "청약홈": "OK 361건",
+  "청약홈": "OK 366건",
   "마이홈": "건너뜀: 마이홈: NODATA_ERROR",
-  "LH": "OK 13건",
+  "LH": "OK 10건",
   "서울 SH": "OK 5건",
   "실거래가": "키 있음",
   "공고문 읽기(Gemini)": "켜짐",
   "입지": "카카오맵"
  },
- "active": 20,
+ "active": 22,
  "made": 6,
  "skipped_published": 0,
  "list_only": [
-  {
-   "category": "공공분양",
-   "name": "힐스테이트 고덕엘리스트 A34BL",
-   "region": "경기 평택시 고덕동",
-   "schedule": "접수 12.22(화)~12.24(목)",
-   "source": "청약홈",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000645&pblancNo=2026000645"
-  },
   {
    "category": "공공분양",
    "name": "힐스테이트 고덕엘리스트 A35BL",
@@ -29,20 +21,44 @@
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000646&pblancNo=2026000646"
   },
   {
-   "category": "분양주택",
-   "name": "[정정공고]의정부법조타운 S1블록 공공분양주택",
-   "region": "경기",
-   "schedule": "마감 12.18(금)",
-   "source": "LH",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061233&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+   "category": "아파트 분양",
+   "name": "검단 서해그랑블 라비에",
+   "region": "인천 검단구 왕길동",
+   "schedule": "접수 12.28(월)~12.30(수)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616"
+  },
+  {
+   "category": "공공분양",
+   "name": "수원당수지구 B-3블록 공공분양주택",
+   "region": "경기 수원시 권선구 당수동",
+   "schedule": "접수 12.28(월)~12.30(수)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648"
+  },
+  {
+   "category": "아파트 분양",
+   "name": "영종에테르자이르네",
+   "region": "인천 영종구 운남동",
+   "schedule": "접수 12.28(월)~12.30(수)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628"
+  },
+  {
+   "category": "아파트 분양",
+   "name": "지웰 엘리움 양주 덕계역(2회차)",
+   "region": "경기 양주시 덕계동",
+   "schedule": "접수 12.28(월)~12.30(수)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000642"
   },
   {
    "category": "분양주택",
-   "name": "[정정공고]의정부법조타운 S3블록 공공분양주택",
+   "name": "수원당수 B-3블록 공공분양주택",
    "region": "경기",
-   "schedule": "마감 12.18(금)",
+   "schedule": "마감 12.30(수)",
    "source": "LH",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061232&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061235&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
   },
   {
    "category": "분양주택",
