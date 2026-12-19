@@ -45,5 +45,72 @@
   ],
   "created_at": "2026-12-19T10:29:28+09:00",
   "used_model": "gemini-3.1-flash-lite",
-  "number": 2
+  "number": 2,
+  "reels": {
+    "headline": [
+      "남한산성입구역 한신더휴",
+      "아르크엘 아파트 분양 정보예요"
+    ],
+    "sentences": [
+      {
+        "text": "성남 중원구에 남한산성입구역 한신더휴 아르크엘 분양이 시작됩니다.",
+        "emotion": "smile",
+        "caption": [
+          "성남 중원구에",
+          "분양이 시작돼요"
+        ],
+        "badge": "아파트 분양"
+      },
+      {
+        "text": "84㎡ 분양가는 최고 14억 원이고 잔금대출은 최대 5.6억 원까지 가능해요.",
+        "emotion": "thinking",
+        "caption": [
+          "최고 14억 원",
+          "대출은 5.6억 원"
+        ],
+        "badge": "분양가·대출"
+      },
+      {
+        "text": "청약 1순위 자격은 가입 24개월 이상이고 세대주만 신청할 수 있습니다.",
+        "emotion": "serious",
+        "caption": [
+          "가입 24개월 이상",
+          "세대주만 1순위"
+        ],
+        "badge": "청약 자격"
+      },
+      {
+        "text": "접수 일정은 12월 21일 월요일부터 12월 24일 목요일까지예요.",
+        "emotion": "happy",
+        "caption": [
+          "12월 21일부터",
+          "12월 24일까지"
+        ],
+        "badge": "접수 일정"
+      },
+      {
+        "text": "같은 날 당첨자 발표인 양정엘리온과 중복 청약은 주의해야 합니다.",
+        "emotion": "worried",
+        "caption": [
+          "같은 날 발표인",
+          "양정엘리온 주의"
+        ],
+        "badge": "중복 청약 주의"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026000610-2026000610/1.png",
+      "cards/applyhome-2026000610-2026000610/2.png",
+      "cards/applyhome-2026000610-2026000610/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261219/draft02.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261219/draft02.mp4",
+    "cover_path": "reels/20261219/draft02_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261219/draft02_cover.jpg",
+    "duration": 23.57,
+    "rendered_at": "2026-12-19T11:40:38+09:00"
+  }
 }

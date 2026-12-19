@@ -46,5 +46,72 @@
   ],
   "created_at": "2026-12-19T10:29:22+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 1
+  "number": 1,
+  "reels": {
+    "headline": [
+      "동탄신도시 금강펜테리움 6차",
+      "무순위 줍줍 청약 정보 알려드려요"
+    ],
+    "sentences": [
+      {
+        "text": "경기 화성시 동탄구에 위치한 동탄신도시 금강펜테리움 6차 센트럴파크 4차 무순위 줍줍 공고입니다.",
+        "emotion": "smile",
+        "caption": [
+          "동탄신도시 금강펜테리움 6차",
+          "무순위 줍줍 공고"
+        ],
+        "badge": "무순위 줍줍"
+      },
+      {
+        "text": "84㎡ 최고 분양가는 4.9억원이고 잔금대출 최대 2억원을 제외하면 필요 현금은 약 3억원입니다.",
+        "emotion": "thinking",
+        "caption": [
+          "분양가 4.9억",
+          "필요 현금 약 3억"
+        ],
+        "badge": "분양가"
+      },
+      {
+        "text": "경기도에 거주하는 성년 무주택 세대구성원이라면 청약을 신청할 수 있습니다.",
+        "emotion": "happy",
+        "caption": [
+          "경기도 거주",
+          "성년 무주택 세대구성원"
+        ],
+        "badge": "신청 자격"
+      },
+      {
+        "text": "접수일은 12월 23일 수요일이니 일정을 꼭 확인해 주세요.",
+        "emotion": "surprised",
+        "caption": [
+          "접수일 12.23(수)",
+          "일정 확인 필수"
+        ],
+        "badge": "접수 일정"
+      },
+      {
+        "text": "같은 날에 발표하는 시흥 은계 에피트와 중복 청약이 불가능하니 주의하셔야 합니다.",
+        "emotion": "serious",
+        "caption": [
+          "같은 날 발표",
+          "중복 청약 주의"
+        ],
+        "badge": "주의사항"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026910323-2026910323/1.png",
+      "cards/applyhome-2026910323-2026910323/2.png",
+      "cards/applyhome-2026910323-2026910323/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261219/draft01.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261219/draft01.mp4",
+    "cover_path": "reels/20261219/draft01_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261219/draft01_cover.jpg",
+    "duration": 27.15,
+    "rendered_at": "2026-12-19T11:39:25+09:00"
+  }
 }

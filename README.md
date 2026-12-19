@@ -20,7 +20,7 @@
 
 ---
 
-## 오늘의 카드 (2026-12-19 10:32 기준)
+## 오늘의 카드 (2026-12-19 11:41 기준)
 
 **6세트**가 올리기를 기다리고 있습니다.
 
@@ -40,6 +40,19 @@
 <img src="cards/applyhome-2026910323-2026910323/3.png" width="180">
 <img src="cards/applyhome-2026910323-2026910323/4.png" width="180">
 </p>
+
+▶ [릴스 27초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261219/draft01.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261219/draft01_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 동탄신도시 금강펜테리움 6차 / 무순위 줍줍 청약 정보 알려드려요
+- 1. 경기 화성시 동탄구에 위치한 동탄신도시 금강펜테리움 6차 센트럴파크 4차 무순위 줍줍 공고입니다.  _(자막: 동탄신도시 금강펜테리움 6차 / 무순위 줍줍 공고 · 표정: `smile`)_
+- 2. 84㎡ 최고 분양가는 4.9억원이고 잔금대출 최대 2억원을 제외하면 필요 현금은 약 3억원입니다.  _(자막: 분양가 4.9억 / 필요 현금 약 3억 · 표정: `thinking`)_
+- 3. 경기도에 거주하는 성년 무주택 세대구성원이라면 청약을 신청할 수 있습니다.  _(자막: 경기도 거주 / 성년 무주택 세대구성원 · 표정: `happy`)_
+- 4. 접수일은 12월 23일 수요일이니 일정을 꼭 확인해 주세요.  _(자막: 접수일 12.23(수) / 일정 확인 필수 · 표정: `surprised`)_
+- 5. 같은 날에 발표하는 시흥 은계 에피트와 중복 청약이 불가능하니 주의하셔야 합니다.  _(자막: 같은 날 발표 / 중복 청약 주의 · 표정: `serious`)_
+
+</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
@@ -83,6 +96,19 @@
 <img src="cards/applyhome-2026000610-2026000610/4.png" width="180">
 </p>
 
+▶ [릴스 24초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261219/draft02.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261219/draft02_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 남한산성입구역 한신더휴 / 아르크엘 아파트 분양 정보예요
+- 1. 성남 중원구에 남한산성입구역 한신더휴 아르크엘 분양이 시작됩니다.  _(자막: 성남 중원구에 / 분양이 시작돼요 · 표정: `smile`)_
+- 2. 84㎡ 분양가는 최고 14억 원이고 잔금대출은 최대 5.6억 원까지 가능해요.  _(자막: 최고 14억 원 / 대출은 5.6억 원 · 표정: `thinking`)_
+- 3. 청약 1순위 자격은 가입 24개월 이상이고 세대주만 신청할 수 있습니다.  _(자막: 가입 24개월 이상 / 세대주만 1순위 · 표정: `serious`)_
+- 4. 접수 일정은 12월 21일 월요일부터 12월 24일 목요일까지예요.  _(자막: 12월 21일부터 / 12월 24일까지 · 표정: `happy`)_
+- 5. 같은 날 당첨자 발표인 양정엘리온과 중복 청약은 주의해야 합니다.  _(자막: 같은 날 발표인 / 양정엘리온 주의 · 표정: `worried`)_
+
+</details>
+
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
@@ -125,6 +151,19 @@
 <img src="cards/applyhome-2026000635-2026000635/3.png" width="180">
 <img src="cards/applyhome-2026000635-2026000635/4.png" width="180">
 </p>
+
+▶ [릴스 26초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261219/draft03.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261219/draft03_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 시흥 은계 에피트 조합원 취소분 / 청약 접수일과 주의사항 알려드려요
+- 1. 시흥 은계 에피트 조합원 취소분 아파트 분양 공고가 나왔습니다.  _(자막: 시흥 은계 에피트 / 조합원 취소분 분양 · 표정: `smile`)_
+- 2. 분양가는 59제곱미터 기준 최고 4억 5천만 원이며 잔금대출을 받으면 필요 현금은 약 1억 3천만 원입니다.  _(자막: 최고 4.5억 분양가 / 필요 현금 약 1.3억 · 표정: `thinking`)_
+- 3. 청약 자격은 가입 12개월 이상이며 세대원도 1순위로 청약할 수 있습니다.  _(자막: 가입 12개월 이상 / 세대원 1순위 가능 · 표정: `smile`)_
+- 4. 접수 일정은 12월 21일 월요일부터 12월 22일 화요일까지 진행됩니다.  _(자막: 접수 12.21~12.22 / 일정 확인 필수 · 표정: `serious`)_
+- 5. 같은 날에 발표되는 동탄신도시 금강펜테리움 6차와는 중복 청약을 할 수 없으니 주의하세요.  _(자막: 동탄 금강펜테리움 6차 / 중복 청약 주의 · 표정: `worried`)_
+
+</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
