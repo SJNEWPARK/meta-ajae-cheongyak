@@ -47,5 +47,72 @@
   ],
   "created_at": "2026-12-21T11:24:44+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 3
+  "number": 3,
+  "reels": {
+    "headline": [
+      "시흥 은계 에피트 조합원",
+      "취소분 2회차 분양 정보 확인하세요"
+    ],
+    "sentences": [
+      {
+        "text": "시흥 은계 에피트 조합원 취소분 2회차 아파트 분양 공고가 나왔습니다.",
+        "emotion": "surprised",
+        "caption": [
+          "시흥 은계 에피트",
+          "조합원 취소분 분양"
+        ],
+        "badge": "아파트 분양"
+      },
+      {
+        "text": "59제곱미터 최고 금액은 4억 5천만 원이고 필요 현금은 약 1억 3천만 원입니다.",
+        "emotion": "thinking",
+        "caption": [
+          "최고 4.5억 분양가",
+          "필요 현금 약 1.3억"
+        ],
+        "badge": "분양가"
+      },
+      {
+        "text": "청약 통장 가입 12개월 이상이면 세대원도 1순위 청약이 가능해요.",
+        "emotion": "smile",
+        "caption": [
+          "가입 12개월 이상",
+          "세대원도 1순위 가능"
+        ],
+        "badge": "청약 자격"
+      },
+      {
+        "text": "접수 기간은 12월 21일 월요일부터 12월 22일 화요일까지입니다.",
+        "emotion": "serious",
+        "caption": [
+          "접수 12.21~12.22",
+          "마감 D-1"
+        ],
+        "badge": "접수 일정"
+      },
+      {
+        "text": "같은 날 발표하는 동탄신도시 금강펜테리움 6차 센트럴파크와 중복 청약을 주의하세요.",
+        "emotion": "worried",
+        "caption": [
+          "동탄 금강펜테리움 6차",
+          "중복 청약 주의"
+        ],
+        "badge": "주의 사항"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026000635-2026000635/1.png",
+      "cards/applyhome-2026000635-2026000635/2.png",
+      "cards/applyhome-2026000635-2026000635/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261221/draft03.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261221/draft03.mp4",
+    "cover_path": "reels/20261221/draft03_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261221/draft03_cover.jpg",
+    "duration": 23.98,
+    "rendered_at": "2026-12-21T11:42:08+09:00"
+  }
 }

@@ -47,5 +47,72 @@
   ],
   "created_at": "2026-12-21T11:10:52+09:00",
   "used_model": "gemini-3.1-flash-lite",
-  "number": 2
+  "number": 2,
+  "reels": {
+    "headline": [
+      "남한산성입구역 한신더휴",
+      "아파트 분양 공고를 알려드려요"
+    ],
+    "sentences": [
+      {
+        "text": "경기 성남시 중원구 금광동에 남한산성입구역 한신더휴 아르크엘 아파트 분양 공고가 나왔습니다.",
+        "emotion": "smile",
+        "caption": [
+          "남한산성입구역 한신더휴",
+          "아파트 분양 공고"
+        ],
+        "badge": "아파트 분양"
+      },
+      {
+        "text": "84제곱미터 최고 분양가는 14억 원이고 잔금대출 최대 5억 6천만 원을 제외하면 필요 현금은 약 8억 4천만 원입니다.",
+        "emotion": "serious",
+        "caption": [
+          "84㎡ 최고 14억",
+          "필요 현금 약 8.4억"
+        ],
+        "badge": "분양가"
+      },
+      {
+        "text": "청약 자격은 청약통장 가입 24개월 이상인 세대주만 1순위로 신청할 수 있으며 세대원은 불가능해요.",
+        "emotion": "thinking",
+        "caption": [
+          "가입 24개월 이상",
+          "세대주만 1순위"
+        ],
+        "badge": "자격"
+      },
+      {
+        "text": "접수 일정은 12월 21일 월요일부터 12월 24일 목요일까지 진행됩니다.",
+        "emotion": "surprised",
+        "caption": [
+          "접수 12.21(월)~12.24(",
+          "마감 D-3"
+        ],
+        "badge": "일정"
+      },
+      {
+        "text": "같은 날 당첨자 발표를 하는 양정엘리온과 중복 청약이 안 되니 주의하셔야 해요.",
+        "emotion": "worried",
+        "caption": [
+          "양정엘리온 같은 날 발표",
+          "중복 청약 주의"
+        ],
+        "badge": "주의"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026000610-2026000610/1.png",
+      "cards/applyhome-2026000610-2026000610/2.png",
+      "cards/applyhome-2026000610-2026000610/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261221/draft02.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261221/draft02.mp4",
+    "cover_path": "reels/20261221/draft02_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261221/draft02_cover.jpg",
+    "duration": 30.17,
+    "rendered_at": "2026-12-21T11:40:53+09:00"
+  }
 }
