@@ -8,17 +8,17 @@
   "source": "청약홈",
   "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610",
   "schedule_text": "접수 12.21(월)~12.24(목)",
-  "dday": "접수 D-1",
+  "dday": "마감 D-3",
   "facts": [
     "84㎡ 최고 14억",
     "잔금대출 최대 5.6억(LTV 40%) → 필요 현금 약 8.4억",
     "전매 3년 · 실거주 없음 · 재당첨 10년",
     "가입 24개월 이상 · 세대주만 1순위 (세대원 불가)",
+    "남한산성입구역 직선 169m",
     "같은 날 발표: 양정엘리온 (중복 청약 주의)"
   ],
   "warnings": [
-    "주변 실거래: 접속 실패: https://apis.data.go.kr/1613000/RTMSDataSvcAptRent/getRTMSDataSvcAptRent (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1613000/RTMSDataSvcAptRent/getRTMSDataSvcAptRent?serviceKey=zXa)",
-    "입지: 접속 실패: https://dapi.kakao.com/v2/local/search/address.json ("
+    "주변 실거래: 접속 실패: https://apis.data.go.kr/1613000/RTMSDataSvcAptRent/getRTMSDataSvcAptRent (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1613000/RTMSDataSvcAptRent/getRTMSDataSvcAptRent?serviceKey=zXa)"
   ],
   "card_titles": [
     "돈: 분양가·대출·현금",
@@ -26,7 +26,7 @@
     "입지·상품성",
     "일정"
   ],
-  "caption": "[아파트 분양] 경기 성남시 중원구 금광동 남한산성입구역 한신더휴 아르크엘\n\n📅 접수 12.21(월)~12.24(목) · 발표 12.31(목)\n💰 84㎡ 최고 14억\n🏦 잔금대출 최대 5.6억(LTV 40%) → 필요 현금 약 8.4억\n🔒 전매 3년 · 실거주 없음 · 재당첨 10년\n✅ 가입 24개월 이상 · 세대주만 1순위 (세대원 불가)\n⚠️ 같은 날 발표: 양정엘리온 (중복 청약 주의)\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: 청약홈\n\n#청약 #메타아재 #내집마련 #경기청약 #중원구",
+  "caption": "[아파트 분양] 경기 성남시 중원구 금광동 남한산성입구역 한신더휴 아르크엘\n\n📅 접수 12.21(월)~12.24(목) · 발표 12.31(목)\n💰 84㎡ 최고 14억\n🏦 잔금대출 최대 5.6억(LTV 40%) → 필요 현금 약 8.4억\n🔒 전매 3년 · 실거주 없음 · 재당첨 10년\n✅ 가입 24개월 이상 · 세대주만 1순위 (세대원 불가)\n🚇 남한산성입구역 직선 169m\n⚠️ 같은 날 발표: 양정엘리온 (중복 청약 주의)\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: 청약홈, 카카오맵\n\n#청약 #메타아재 #내집마련 #경기청약 #중원구",
   "alt_texts": [
     "남한산성입구역 한신더휴 아르크엘 자금 계획",
     "남한산성입구역 한신더휴 아르크엘 청약 자격과 규제",
@@ -45,74 +45,7 @@
     "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026000610-2026000610/3.png",
     "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026000610-2026000610/4.png"
   ],
-  "created_at": "2026-12-20T11:05:27+09:00",
+  "created_at": "2026-12-21T11:10:52+09:00",
   "used_model": "gemini-3.1-flash-lite",
-  "number": 2,
-  "reels": {
-    "headline": [
-      "성남 남한산성입구역 분양",
-      "남한산성입구역 한신더휴 아르크엘 공고"
-    ],
-    "sentences": [
-      {
-        "text": "성남시 중원구 금광동에 남한산성입구역 한신더휴 아르크엘 아파트 분양 공고가 나왔습니다.",
-        "emotion": "smile",
-        "caption": [
-          "성남시 중원구 금광동",
-          "한신더휴 아르크엘 분양"
-        ],
-        "badge": "아파트 분양"
-      },
-      {
-        "text": "84제곱미터 최고 분양가는 14억 원이고 잔금대출은 최대 5억 6천만 원까지 가능해요.",
-        "emotion": "serious",
-        "caption": [
-          "84㎡ 최고 14억 원",
-          "잔금대출 최대 5.6억 원"
-        ],
-        "badge": "분양가 안내"
-      },
-      {
-        "text": "청약 1순위는 가입 24개월 이상인 세대주만 가능하고 세대원은 신청할 수 없습니다.",
-        "emotion": "thinking",
-        "caption": [
-          "가입 24개월 이상 세대주",
-          "세대원 1순위 청약 불가"
-        ],
-        "badge": "청약 자격"
-      },
-      {
-        "text": "접수 일정은 12월 21일 월요일부터 12월 24일 목요일까지 진행됩니다.",
-        "emotion": "surprised",
-        "caption": [
-          "접수 12.21(월)~12.24(",
-          "접수 D-1"
-        ],
-        "badge": "접수 일정"
-      },
-      {
-        "text": "같은 날에 양정엘리온 발표가 있으니 중복 청약에 주의하셔야 합니다.",
-        "emotion": "worried",
-        "caption": [
-          "같은 날 발표 양정엘리온",
-          "중복 청약 주의"
-        ],
-        "badge": "주의 사항"
-      }
-    ],
-    "credit": "자료: 청약홈",
-    "source": "ai:gemini-3.5-flash-lite",
-    "backgrounds": [
-      "cards/applyhome-2026000610-2026000610/1.png",
-      "cards/applyhome-2026000610-2026000610/2.png",
-      "cards/applyhome-2026000610-2026000610/3.png"
-    ],
-    "background_blur": 26,
-    "video_path": "reels/20261220/draft02.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261220/draft02.mp4",
-    "cover_path": "reels/20261220/draft02_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261220/draft02_cover.jpg",
-    "duration": 26.02,
-    "rendered_at": "2026-12-20T11:23:21+09:00"
-  }
+  "number": 2
 }
