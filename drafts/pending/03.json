@@ -1,118 +1,47 @@
 {
-  "notice_key": "applyhome-2026000635-2026000635",
+  "notice_key": "sh-315155",
   "keyword": "청약",
-  "badge": "아파트 분양",
-  "region_text": "경기 시흥시 은행동",
-  "series_title": "시흥 은계 에피트(조합원 취소분)(2회차)",
-  "title": "시흥 은계 에피트(조합원 취소분)(2회차)",
-  "source": "청약홈",
-  "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000635&pblancNo=2026000635",
-  "schedule_text": "접수 12.21(월)~12.22(화)",
-  "dday": "마감 D-1",
+  "badge": "장기전세주택",
+  "region_text": "서울",
+  "series_title": "제52차 장기전세주택",
+  "title": "제52차 장기전세주택 입주자 모집공고(2026.12.21. 공고)",
+  "source": "SH",
+  "link": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315155",
+  "schedule_text": "접수 1.14(목)~1.19(화)",
+  "dday": "접수 D-23",
   "facts": [
-    "59㎡ 최고 4.5억",
-    "잔금대출 최대 3.1억(LTV 70%) → 필요 현금 약 1.3억",
-    "전매 1년 · 실거주 없음 · 재당첨 없음",
-    "가입 12개월 이상 · 세대원도 1순위 가능",
-    "신천역 직선 1,196m",
-    "같은 날 발표: 동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차) (중복 청약 주의)"
+    "보증금 4.2억~",
+    "성년자인 무주택세대구성원 · 면적 및 순위별 상이, 총자산 6.62억·자동차 4,542만원 이하"
   ],
   "warnings": [
-    "주변 실거래: 접속 실패: https://apis.data.go.kr/1613000/RTMSDataSvcAptRent/getRTMSDataSvcAptRent (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1613000/RTMSDataSvcAptRent/getRTMSDataSvcAptRent?serviceKey=zXa)"
+    "주변 실거래: 주소에서 시군구를 찾지 못해 실거래 비교를 못 했습니다"
   ],
   "card_titles": [
-    "돈: 분양가·대출·현금",
+    "돈: 보증금·월세",
     "자격·규제",
     "입지·상품성",
     "일정"
   ],
-  "caption": "[아파트 분양] 경기 시흥시 은행동 시흥 은계 에피트(조합원 취소분)(2회차)\n\n📅 접수 12.21(월)~12.22(화) · 발표 12.29(화)\n💰 59㎡ 최고 4.5억\n🏦 잔금대출 최대 3.1억(LTV 70%) → 필요 현금 약 1.3억\n🔒 전매 1년 · 실거주 없음 · 재당첨 없음\n✅ 가입 12개월 이상 · 세대원도 1순위 가능\n🚇 신천역 직선 1,196m\n⚠️ 같은 날 발표: 동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차) (중복 청약 주의)\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: 청약홈, 카카오맵\n\n#청약 #메타아재 #내집마련 #경기청약 #시흥시",
+  "caption": "[장기전세주택] 서울 제52차 장기전세주택\n\n📅 접수 1.14(목)~1.19(화) · 발표 7.16(금)\n💰 보증금 4.2억~\n✅ 성년자인 무주택세대구성원 · 면적 및 순위별 상이, 총자산 6.62억·자동차 4,542만원 이하\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: SH\n\n#청약 #메타아재 #내집마련 #공공임대 #임대주택 #서울청약",
   "alt_texts": [
-    "시흥 은계 에피트(조합원 취소분)(2회차) 자금 계획",
-    "시흥 은계 에피트(조합원 취소분)(2회차) 청약 자격과 규제",
-    "시흥 은계 에피트(조합원 취소분)(2회차) 입지와 단지 정보",
-    "시흥 은계 에피트(조합원 취소분)(2회차) 청약 일정"
+    "제52차 장기전세주택 자금 계획",
+    "제52차 장기전세주택 청약 자격과 규제",
+    "제52차 장기전세주택 입지와 단지 정보",
+    "제52차 장기전세주택 청약 일정"
   ],
   "image_paths": [
-    "cards/applyhome-2026000635-2026000635/1.png",
-    "cards/applyhome-2026000635-2026000635/2.png",
-    "cards/applyhome-2026000635-2026000635/3.png",
-    "cards/applyhome-2026000635-2026000635/4.png"
+    "cards/sh-315155/1.png",
+    "cards/sh-315155/2.png",
+    "cards/sh-315155/3.png",
+    "cards/sh-315155/4.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026000635-2026000635/1.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026000635-2026000635/2.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026000635-2026000635/3.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026000635-2026000635/4.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/sh-315155/1.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/sh-315155/2.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/sh-315155/3.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/sh-315155/4.png"
   ],
-  "created_at": "2026-12-21T11:24:44+09:00",
+  "created_at": "2026-12-22T12:32:10+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 3,
-  "reels": {
-    "headline": [
-      "시흥 은계 에피트 조합원",
-      "취소분 2회차 분양 정보 확인하세요"
-    ],
-    "sentences": [
-      {
-        "text": "시흥 은계 에피트 조합원 취소분 2회차 아파트 분양 공고가 나왔습니다.",
-        "emotion": "surprised",
-        "caption": [
-          "시흥 은계 에피트",
-          "조합원 취소분 분양"
-        ],
-        "badge": "아파트 분양"
-      },
-      {
-        "text": "59제곱미터 최고 금액은 4억 5천만 원이고 필요 현금은 약 1억 3천만 원입니다.",
-        "emotion": "thinking",
-        "caption": [
-          "최고 4.5억 분양가",
-          "필요 현금 약 1.3억"
-        ],
-        "badge": "분양가"
-      },
-      {
-        "text": "청약 통장 가입 12개월 이상이면 세대원도 1순위 청약이 가능해요.",
-        "emotion": "smile",
-        "caption": [
-          "가입 12개월 이상",
-          "세대원도 1순위 가능"
-        ],
-        "badge": "청약 자격"
-      },
-      {
-        "text": "접수 기간은 12월 21일 월요일부터 12월 22일 화요일까지입니다.",
-        "emotion": "serious",
-        "caption": [
-          "접수 12.21~12.22",
-          "마감 D-1"
-        ],
-        "badge": "접수 일정"
-      },
-      {
-        "text": "같은 날 발표하는 동탄신도시 금강펜테리움 6차 센트럴파크와 중복 청약을 주의하세요.",
-        "emotion": "worried",
-        "caption": [
-          "동탄 금강펜테리움 6차",
-          "중복 청약 주의"
-        ],
-        "badge": "주의 사항"
-      }
-    ],
-    "credit": "자료: 청약홈",
-    "source": "ai:gemini-3.5-flash-lite",
-    "backgrounds": [
-      "cards/applyhome-2026000635-2026000635/1.png",
-      "cards/applyhome-2026000635-2026000635/2.png",
-      "cards/applyhome-2026000635-2026000635/3.png"
-    ],
-    "background_blur": 26,
-    "video_path": "reels/20261221/draft03.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261221/draft03.mp4",
-    "cover_path": "reels/20261221/draft03_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261221/draft03_cover.jpg",
-    "duration": 23.98,
-    "rendered_at": "2026-12-21T11:42:08+09:00"
-  }
+  "number": 3
 }

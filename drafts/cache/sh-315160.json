@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "total_households": null,
+  "supply_count": null,
+  "payment": {
+    "contract_pct": 10,
+    "middle_pct": null,
+    "balance_pct": 90,
+    "middle_count": null
+  },
+  "middle_loan": {
+    "group_loan": null,
+    "interest": null,
+    "note": null
+  },
+  "resale_limit": null,
+  "residence_duty": null,
+  "rewin_limit": null,
+  "residence_requirement": "입주자모집공고일 현재 서울특별시에 거주하는 자",
+  "who": "신혼부부 및 예비신혼부부",
+  "income_asset": "전용 60㎡ 이하 120%(맞벌이 180%) 이하",
+  "layout": {
+    "bay": null,
+    "type": null,
+    "note": null
+  },
+  "rents": [
+    {
+      "type": "51",
+      "area": 51.3,
+      "deposit": 426660000,
+      "monthly": 0,
+      "deposit_text": "426,660"
+    },
+    {
+      "type": "59",
+      "area": 59.55,
+      "deposit": 483600000,
+      "monthly": 0,
+      "deposit_text": "483,600"
+    },
+    {
+      "type": "84",
+      "area": 84.66,
+      "deposit": 619320000,
+      "monthly": 0,
+      "deposit_text": "619,320"
+    }
+  ],
+  "lease_term": "최장 10년 (출산 시 20년)",
+  "conversion": null,
+  "schedule": {
+    "announce": "2026-12-21",
+    "receipt_start": "2027-01-04",
+    "receipt_end": "2027-01-06",
+    "docs": "2027-02-15",
+    "winner": "2027-05-31",
+    "contract_start": "2027-06-30",
+    "contract_end": "2027-07-02",
+    "move_in": "2027-08"
+  },
+  "highlights": [
+    "장기전세주택2(아파트형 미리내집)",
+    "출산 가구 거주기간 20년 연장",
+    "최초 임대보증금 30% 납부유예 제도"
+  ],
+  "_model": "gemini-3.5-flash-lite",
+  "_source_url": "https://www.i-sh.co.kr/main/com/file/innoFD.do?brdId=GS0401&seq=315160&fileSeq=3&fileTp=A",
+  "_hash": "62cbe83cb704"
+}

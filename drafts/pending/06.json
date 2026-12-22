@@ -1,0 +1,49 @@
+{
+  "notice_key": "lh-2015122300021154",
+  "keyword": "청약",
+  "badge": "매입임대",
+  "region_text": "경기",
+  "series_title": "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집",
+  "title": "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집공고",
+  "source": "LH",
+  "link": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021154&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+  "schedule_text": "접수 12.21(월)~12.23(수)",
+  "dday": "마감 D-1",
+  "facts": [
+    "보증금 100만~",
+    "청년(19세~39세), 대학생, 취업준비생 · 1순위 수급자 등, 2순위 소득 100%·자산 3.45억, 3순위 소득 100%·자산 2.51억",
+    "광교중앙역 직선 168m"
+  ],
+  "warnings": [
+    "주변 실거래: 주소에서 시군구를 찾지 못해 실거래 비교를 못 했습니다",
+    "시군구를 몰라 규제지역 여부를 확인 못 함 → 대출·규제 문구 직접 확인"
+  ],
+  "card_titles": [
+    "돈: 보증금·월세",
+    "자격·규제",
+    "입지·상품성",
+    "일정"
+  ],
+  "caption": "[매입임대] 경기 [경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집\n\n📅 접수 12.21(월)~12.23(수) · 발표 3.19(금)\n💰 보증금 100만~\n✅ 청년(19세~39세), 대학생, 취업준비생 · 1순위 수급자 등, 2순위 소득 100%·자산 3.45억, 3순위 소득 100%·자산 2.51억\n🚇 광교중앙역 직선 168m\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: LH, 카카오맵\n\n#청약 #메타아재 #내집마련 #공공임대 #임대주택 #경기청약",
+  "alt_texts": [
+    "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집 자금 계획",
+    "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집 청약 자격과 규제",
+    "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집 입지와 단지 정보",
+    "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집 청약 일정"
+  ],
+  "image_paths": [
+    "cards/lh-2015122300021154/1.png",
+    "cards/lh-2015122300021154/2.png",
+    "cards/lh-2015122300021154/3.png",
+    "cards/lh-2015122300021154/4.png"
+  ],
+  "image_urls": [
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/lh-2015122300021154/1.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/lh-2015122300021154/2.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/lh-2015122300021154/3.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/lh-2015122300021154/4.png"
+  ],
+  "created_at": "2026-12-22T12:32:53+09:00",
+  "used_model": "gemini-3.5-flash-lite",
+  "number": 6
+}

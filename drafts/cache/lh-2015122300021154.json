@@ -1,0 +1,63 @@
+{
+  "address": "경기도",
+  "total_households": null,
+  "supply_count": 77,
+  "payment": {
+    "contract_pct": null,
+    "middle_pct": null,
+    "balance_pct": null,
+    "middle_count": null
+  },
+  "middle_loan": {
+    "group_loan": null,
+    "interest": null,
+    "note": null
+  },
+  "resale_limit": null,
+  "residence_duty": null,
+  "rewin_limit": null,
+  "residence_requirement": "시·군·구 내 주택군",
+  "who": "청년(19세~39세), 대학생, 취업준비생",
+  "income_asset": "1순위 수급자 등, 2순위 소득 100%·자산 3.45억, 3순위 소득 100%·자산 2.51억",
+  "layout": {
+    "bay": null,
+    "type": null,
+    "note": null
+  },
+  "rents": [
+    {
+      "type": "1순위",
+      "area": null,
+      "deposit": 1000000,
+      "monthly": null,
+      "deposit_text": "100만원"
+    },
+    {
+      "type": "2·3순위",
+      "area": null,
+      "deposit": 2000000,
+      "monthly": null,
+      "deposit_text": "200만원"
+    }
+  ],
+  "lease_term": "최장 10년 거주",
+  "conversion": "임대보증금 10만원 단위 증액 가능",
+  "schedule": {
+    "announce": "2026-12-10",
+    "receipt_start": "2026-12-21",
+    "receipt_end": "2026-12-23",
+    "docs": "2026-12-24",
+    "winner": "2027-03-19",
+    "contract_start": null,
+    "contract_end": null,
+    "move_in": null
+  },
+  "highlights": [
+    "시중시세 40~50% 수준 임대",
+    "최장 10년 거주 가능",
+    "공공 마이데이터 MyMy서비스 적용"
+  ],
+  "_model": "gemini-3.5-flash-lite",
+  "_source_url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69849211",
+  "_hash": "33751ee0a0a3"
+}

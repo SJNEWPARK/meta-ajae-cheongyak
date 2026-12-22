@@ -1,24 +1,21 @@
 {
-  "notice_key": "applyhome-2026910323-2026910323",
+  "notice_key": "lh-0000061235",
   "keyword": "청약",
-  "badge": "무순위 줍줍",
-  "region_text": "경기 화성시 동탄구",
-  "series_title": "동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차)",
-  "title": "동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차)",
-  "source": "청약홈",
-  "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910323&pblancNo=2026910323",
-  "schedule_text": "접수 12.23(수)",
-  "dday": "접수 D-2",
+  "badge": "분양주택",
+  "region_text": "경기 수원시 권선구 당수동",
+  "series_title": "수원당수 B-3블록 공공분양주택",
+  "title": "수원당수 B-3블록 공공분양주택 입주자모집공고",
+  "source": "LH",
+  "link": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061235&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+  "schedule_text": "접수 12.28(월)~12.30(수)",
+  "dday": "접수 D-6",
   "facts": [
-    "84㎡ 최고 4.9억",
-    "잔금대출 최대 2억(LTV 40%) → 필요 현금 약 3억",
-    "전매 3년 · 실거주 5년 · 재당첨 없음",
-    "성년 무주택 세대구성원 · 경기도에 거주하는 무주택세대구성원",
-    "같은 날 발표: 시흥 은계 에피트(조합원 취소분)(2회차) (중복 청약 주의)"
+    "전매 3년 · 실거주 없음 · 재당첨 10년",
+    "가입 12개월 이상 · 세대원도 1순위 가능"
   ],
   "warnings": [
-    "주변 실거래: 접속 실패: https://apis.data.go.kr/1613000/RTMSDataSvcAptRent/getRTMSDataSvcAptRent (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1613000/RTMSDataSvcAptRent/getRTMSDataSvcAptRent?serviceKey=zXa)",
-    "납부 비율은 공고문에서 못 읽어 통상 비율로 표시"
+    "주변 실거래: 실거래가: 이 API는 아직 '활용신청'이 안 됐거나 승인 대기 중입니다 (공공데이터포털 → 마이페이지 확인)",
+    "입지: OSM(Overpass) 응답 없음"
   ],
   "card_titles": [
     "돈: 분양가·대출·현금",
@@ -26,93 +23,26 @@
     "입지·상품성",
     "일정"
   ],
-  "caption": "[무순위 줍줍] 경기 화성시 동탄구 동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차)\n\n📅 접수 12.23(수) · 발표 12.29(화)\n💰 84㎡ 최고 4.9억\n🏦 잔금대출 최대 2억(LTV 40%) → 필요 현금 약 3억\n🔒 전매 3년 · 실거주 5년 · 재당첨 없음\n✅ 성년 무주택 세대구성원 · 경기도에 거주하는 무주택세대구성원\n⚠️ 같은 날 발표: 시흥 은계 에피트(조합원 취소분)(2회차) (중복 청약 주의)\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: 청약홈, 카카오맵\n\n#청약 #메타아재 #내집마련 #줍줍 #무순위청약 #경기청약 #동탄구",
+  "caption": "[분양주택] 경기 수원시 권선구 당수동 수원당수 B-3블록 공공분양주택\n\n📅 접수 12.28(월)~12.30(수) · 발표 1.14(목)\n🔒 전매 3년 · 실거주 없음 · 재당첨 10년\n✅ 가입 12개월 이상 · 세대원도 1순위 가능\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: LH\n\n#청약 #메타아재 #내집마련 #경기청약 #권선구",
   "alt_texts": [
-    "동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차) 자금 계획",
-    "동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차) 청약 자격과 규제",
-    "동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차) 입지와 단지 정보",
-    "동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차) 청약 일정"
+    "수원당수 B-3블록 공공분양주택 자금 계획",
+    "수원당수 B-3블록 공공분양주택 청약 자격과 규제",
+    "수원당수 B-3블록 공공분양주택 입지와 단지 정보",
+    "수원당수 B-3블록 공공분양주택 청약 일정"
   ],
   "image_paths": [
-    "cards/applyhome-2026910323-2026910323/1.png",
-    "cards/applyhome-2026910323-2026910323/2.png",
-    "cards/applyhome-2026910323-2026910323/3.png",
-    "cards/applyhome-2026910323-2026910323/4.png"
+    "cards/lh-0000061235/1.png",
+    "cards/lh-0000061235/2.png",
+    "cards/lh-0000061235/3.png",
+    "cards/lh-0000061235/4.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910323-2026910323/1.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910323-2026910323/2.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910323-2026910323/3.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910323-2026910323/4.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/lh-0000061235/1.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/lh-0000061235/2.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/lh-0000061235/3.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/lh-0000061235/4.png"
   ],
-  "created_at": "2026-12-21T10:56:59+09:00",
+  "created_at": "2026-12-22T12:27:38+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 1,
-  "reels": {
-    "headline": [
-      "동탄 금강펜테리움 6차",
-      "무순위 줍줍 4차 접수 시작해요"
-    ],
-    "sentences": [
-      {
-        "text": "경기 화성시 동탄구에 위치한 동탄신도시 금강펜테리움 6차 무순위 줍줍 4차 공고입니다.",
-        "emotion": "smile",
-        "caption": [
-          "경기 화성시 동탄구",
-          "금강펜테리움 6차 줍줍"
-        ],
-        "badge": "무순위 줍줍"
-      },
-      {
-        "text": "84제곱미터 최고 분양가는 4.9억 원이며 잔금대출 최대 2억 원을 제외하고 필요 현금은 약 3억 원입니다.",
-        "emotion": "thinking",
-        "caption": [
-          "최고 4.9억 원",
-          "필요 현금 약 3억"
-        ],
-        "badge": "분양가"
-      },
-      {
-        "text": "경기도에 거주하는 성년 무주택 세대구성원이면 청약을 신청하실 수 있습니다.",
-        "emotion": "serious",
-        "caption": [
-          "경기도 거주",
-          "성년 무주택 세대구성원"
-        ],
-        "badge": "청약 자격"
-      },
-      {
-        "text": "접수일은 12월 23일 수요일이며 전매 3년과 실거주 5년 및 재당첨 제한이 적용됩니다.",
-        "emotion": "worried",
-        "caption": [
-          "접수 12.23(수)",
-          "실거주 5년·전매 3년"
-        ],
-        "badge": "일정 안내"
-      },
-      {
-        "text": "같은 날에 시흥 은계 에피트 조합원 취소분 발표가 있으니 중복 청약에 주의하셔야 해요.",
-        "emotion": "serious",
-        "caption": [
-          "같은 날 발표",
-          "중복 청약 주의"
-        ],
-        "badge": "주의사항"
-      }
-    ],
-    "credit": "자료: 청약홈",
-    "source": "ai:gemini-3.5-flash-lite",
-    "backgrounds": [
-      "cards/applyhome-2026910323-2026910323/1.png",
-      "cards/applyhome-2026910323-2026910323/2.png",
-      "cards/applyhome-2026910323-2026910323/3.png"
-    ],
-    "background_blur": 26,
-    "video_path": "reels/20261221/draft01.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261221/draft01.mp4",
-    "cover_path": "reels/20261221/draft01_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261221/draft01_cover.jpg",
-    "duration": 28.72,
-    "rendered_at": "2026-12-21T11:39:22+09:00"
-  }
+  "number": 1
 }

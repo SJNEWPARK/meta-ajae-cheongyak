@@ -1,0 +1,77 @@
+{
+  "address": "서울특별시 강남구, 강동구, 마포구, 서초구, 성동구 등 서울특별시 일원",
+  "total_households": null,
+  "supply_count": 1524,
+  "payment": {
+    "contract_pct": 10,
+    "middle_pct": null,
+    "balance_pct": 90,
+    "middle_count": null
+  },
+  "middle_loan": {
+    "group_loan": null,
+    "interest": null,
+    "note": "전세자금 대출은 보증금액에 따라 제한될 수 있음"
+  },
+  "resale_limit": null,
+  "residence_duty": null,
+  "rewin_limit": null,
+  "residence_requirement": "입주자모집공고일 현재 서울특별시 거주자",
+  "who": "성년자인 무주택세대구성원",
+  "income_asset": "면적 및 순위별 상이, 총자산 6.62억·자동차 4,542만원 이하",
+  "layout": {
+    "bay": null,
+    "type": "판상형/타워형/혼합",
+    "note": null
+  },
+  "rents": [
+    {
+      "type": "49",
+      "area": 49.45,
+      "deposit": 418080000,
+      "monthly": 0,
+      "deposit_text": "418,080천원"
+    },
+    {
+      "type": "59",
+      "area": 59.98,
+      "deposit": 680940000,
+      "monthly": 0,
+      "deposit_text": "680,940천원"
+    },
+    {
+      "type": "44",
+      "area": 44.98,
+      "deposit": 496860000,
+      "monthly": 0,
+      "deposit_text": "496,860천원"
+    },
+    {
+      "type": "73",
+      "area": 73.96,
+      "deposit": 740220000,
+      "monthly": 0,
+      "deposit_text": "740,220천원"
+    }
+  ],
+  "lease_term": "최장 20년",
+  "conversion": null,
+  "schedule": {
+    "announce": "2026-12-21",
+    "receipt_start": "2027-01-14",
+    "receipt_end": "2027-01-19",
+    "docs": "2027-02-17",
+    "winner": "2027-07-16",
+    "contract_start": "2027-07-28",
+    "contract_end": "2027-07-30",
+    "move_in": "2027-08"
+  },
+  "highlights": [
+    "분양전환되지 않는 공공임대주택",
+    "주변시세의 80% 이하 전세보증금",
+    "입주자격 유지 시 최장 20년 거주"
+  ],
+  "_model": "gemini-3.5-flash-lite",
+  "_source_url": "https://www.i-sh.co.kr/main/com/file/innoFD.do?brdId=GS0401&seq=315155&fileSeq=1&fileTp=A",
+  "_hash": "a96c24e26b21"
+}

@@ -1,0 +1,77 @@
+{
+  "address": "경기도 수원시, 시흥시, 안산시, 안성시, 용인시",
+  "total_households": null,
+  "supply_count": null,
+  "payment": {
+    "contract_pct": 10,
+    "middle_pct": null,
+    "balance_pct": 90,
+    "middle_count": null
+  },
+  "middle_loan": {
+    "group_loan": null,
+    "interest": null,
+    "note": "보증금에 대한 전세대출 불가"
+  },
+  "resale_limit": null,
+  "residence_duty": null,
+  "rewin_limit": null,
+  "residence_requirement": "거주지역 상관없이 신청 가능",
+  "who": "무주택세대구성원 (우선: 주거급여수급자)",
+  "income_asset": null,
+  "layout": {
+    "bay": null,
+    "type": null,
+    "note": null
+  },
+  "rents": [
+    {
+      "type": "2형",
+      "area": 22.17,
+      "deposit": 4250000,
+      "monthly": 340000,
+      "deposit_text": "4,250,000"
+    },
+    {
+      "type": "2형",
+      "area": 23.88,
+      "deposit": 4250000,
+      "monthly": 340000,
+      "deposit_text": "4,250,000"
+    },
+    {
+      "type": "2형",
+      "area": 36.11,
+      "deposit": 17000000,
+      "monthly": 382500,
+      "deposit_text": "17,000,000"
+    },
+    {
+      "type": "1형",
+      "area": 18.09,
+      "deposit": 2380000,
+      "monthly": 340000,
+      "deposit_text": "2,380,000"
+    }
+  ],
+  "lease_term": "최장 2년 (갱신 가능)",
+  "conversion": "보증금 및 월임대료 간 상호 전환 불가",
+  "schedule": {
+    "announce": "2026-12-04",
+    "receipt_start": "2026-12-16",
+    "receipt_end": "2026-12-22",
+    "docs": "2026-12-24",
+    "winner": "2027-01-26",
+    "contract_start": null,
+    "contract_end": null,
+    "move_in": null
+  },
+  "highlights": [
+    "집주인 임대주택 예비입주자 모집",
+    "우선공급 주거급여수급자 현장방문접수",
+    "일반공급 무주택세대구성원 인터넷청약"
+  ],
+  "_model": "gemini-3.5-flash-lite",
+  "_source_url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69761239",
+  "_hash": "c6572d62f721"
+}
