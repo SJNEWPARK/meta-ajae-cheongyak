@@ -20,7 +20,7 @@
 
 ---
 
-## 오늘의 카드 (2026-12-22 12:32 기준)
+## 오늘의 카드 (2026-12-22 13:12 기준)
 
 **6세트**가 올리기를 기다리고 있습니다.
 
@@ -37,6 +37,18 @@
 <img src="cards/lh-0000061235/3.png" width="180">
 <img src="cards/lh-0000061235/4.png" width="180">
 </p>
+
+▶ [릴스 20초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261222/draft01.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261222/draft01_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 수원당수 B-3블록 / 공공분양주택 접수 안내해요
+- 1. 경기 수원시 권선구 당수동에 수원당수 B-3블록 공공분양주택 분양이 나왔습니다.  _(자막: 경기 수원시 권선구 당수동 / 공공분양주택 · 표정: `smile`)_
+- 2. 청약 통장 가입 12개월 이상이면 세대원도 1순위 청약이 가능합니다.  _(자막: 가입 12개월 이상 / 세대원도 1순위 가능 · 표정: `thinking`)_
+- 3. 접수 일정은 12월 28일 월요일부터 12월 30일 수요일까지 진행됩니다.  _(자막: 접수 12.28(월)~12.30( / 접수 D-6 · 표정: `surprised`)_
+- 4. 전매 제한 3년과 재당첨 제한 10년이 있으며 실거주 의무는 없습니다.  _(자막: 전매 3년 · 실거주 없음 / 재당첨 10년 · 표정: `serious`)_
+
+</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
@@ -72,6 +84,18 @@
 <img src="cards/lh-0000061230/4.png" width="180">
 </p>
 
+▶ [릴스 17초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261222/draft02.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261222/draft02_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 시흥거모 공공분양 / 오늘 접수 마감 확인하세요
+- 1. 시흥거모 에이십블록 공공분양주택 정정공고가 나왔습니다.  _(자막: 시흥거모 에이십블록 / 공공분양주택 정정공고 · 표정: `surprised`)_
+- 2. 청약통장 가입 12개월 이상이면 세대원도 1순위로 신청할 수 있어요.  _(자막: 가입 12개월 이상 / 세대원도 1순위 가능 · 표정: `smile`)_
+- 3. 접수 일정은 12월 21일 월요일부터 12월 22일 화요일까지입니다.  _(자막: 접수 12.21(월) / ~ 12.22(화) · 표정: `serious`)_
+- 4. 전매 제한은 3년이며 실거주 의무는 없고 재당첨 제한은 10년이에요.  _(자막: 전매 3년 · 실거주 없음 / 재당첨 10년 · 표정: `thinking`)_
+
+</details>
+
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
@@ -105,6 +129,19 @@
 <img src="cards/sh-315155/3.png" width="180">
 <img src="cards/sh-315155/4.png" width="180">
 </p>
+
+▶ [릴스 21초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261222/draft03.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261222/draft03_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 서울 제52차 / 장기전세주택 입주자 모집 공고
+- 1. 이번에 서울 제52차 장기전세주택 입주자 모집 공고가 나왔습니다.  _(자막: 서울 제52차 장기전세주택 / 입주자 모집 공고 · 표정: `smile`)_
+- 2. 보증금은 4.2억 원부터 시작해요.  _(자막: 보증금 4.2억~ · 표정: `surprised`)_
+- 3. 성년자인 무주택세대구성원으로 총자산 6.62억 원과 자동차 4,542만 원 이하여야 합니다.  _(자막: 무주택세대구성원 / 자산·자동차 기준 충족 · 표정: `thinking`)_
+- 4. 접수 일정은 1월 14일 목요일부터 1월 19일 화요일까지 진행돼요.  _(자막: 접수 1.14(목)~1.19(화) · 표정: `serious`)_
+- 5. 면적과 순위별로 기준이 다르니 꼭 확인해 보세요.  _(자막: 면적 및 순위별 상이 · 표정: `worried`)_
+
+</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 

@@ -44,5 +44,63 @@
   ],
   "created_at": "2026-12-22T12:27:38+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 1
+  "number": 1,
+  "reels": {
+    "headline": [
+      "수원당수 B-3블록",
+      "공공분양주택 접수 안내해요"
+    ],
+    "sentences": [
+      {
+        "text": "경기 수원시 권선구 당수동에 수원당수 B-3블록 공공분양주택 분양이 나왔습니다.",
+        "emotion": "smile",
+        "caption": [
+          "경기 수원시 권선구 당수동",
+          "공공분양주택"
+        ],
+        "badge": "분양주택"
+      },
+      {
+        "text": "청약 통장 가입 12개월 이상이면 세대원도 1순위 청약이 가능합니다.",
+        "emotion": "thinking",
+        "caption": [
+          "가입 12개월 이상",
+          "세대원도 1순위 가능"
+        ],
+        "badge": "청약 자격"
+      },
+      {
+        "text": "접수 일정은 12월 28일 월요일부터 12월 30일 수요일까지 진행됩니다.",
+        "emotion": "surprised",
+        "caption": [
+          "접수 12.28(월)~12.30(",
+          "접수 D-6"
+        ],
+        "badge": "접수 일정"
+      },
+      {
+        "text": "전매 제한 3년과 재당첨 제한 10년이 있으며 실거주 의무는 없습니다.",
+        "emotion": "serious",
+        "caption": [
+          "전매 3년 · 실거주 없음",
+          "재당첨 10년"
+        ],
+        "badge": "주의 사항"
+      }
+    ],
+    "credit": "자료: LH",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/lh-0000061235/1.png",
+      "cards/lh-0000061235/2.png",
+      "cards/lh-0000061235/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261222/draft01.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261222/draft01.mp4",
+    "cover_path": "reels/20261222/draft01_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261222/draft01_cover.jpg",
+    "duration": 19.75,
+    "rendered_at": "2026-12-22T13:11:26+09:00"
+  }
 }
