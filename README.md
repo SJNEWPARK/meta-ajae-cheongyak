@@ -20,7 +20,7 @@
 
 ---
 
-## 오늘의 카드 (2026-12-23 11:43 기준)
+## 오늘의 카드 (2026-12-23 12:42 기준)
 
 **6세트**가 올리기를 기다리고 있습니다.
 
@@ -40,6 +40,19 @@
 <img src="cards/applyhome-2026910323-2026910323/3.png" width="180">
 <img src="cards/applyhome-2026910323-2026910323/4.png" width="180">
 </p>
+
+▶ [릴스 25초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261223/draft01.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261223/draft01_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 동탄 금강펜테리움 6차 / 무순위 줍줍 오늘 마감합니다
+- 1. 경기 화성시 동탄구 동탄신도시 금강펜테리움 6차 센트럴파크 무순위 줍줍 공고입니다.  _(자막: 동탄 금강펜테리움 6차 / 무순위 줍줍 공고 · 표정: `surprised`)_
+- 2. 84제곱미터 최고 분양가는 4.9억 원이며 잔금대출을 받으면 필요 현금은 약 3억 원이에요.  _(자막: 84㎡ 최고 4.9억 원 / 필요 현금 약 3억 원 · 표정: `serious`)_
+- 3. 경기도에 거주하는 성년 무주택세대구성원이라면 오늘 접수할 수 있습니다.  _(자막: 경기도 거주 / 성년 무주택세대구성원 · 표정: `thinking`)_
+- 4. 접수일은 12월 23일 수요일 오늘 마감되니 일정을 꼭 확인하세요.  _(자막: 접수 12.23(수) / 오늘 마감 · 표정: `serious`)_
+- 5. 같은 날 발표하는 다른 단지와 중복 청약이 안 되니 주의해야 해요.  _(자막: 같은 날 발표 단지 / 중복 청약 주의 · 표정: `worried`)_
+
+</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
@@ -83,6 +96,18 @@
 <img src="cards/applyhome-2026910326-2026910326/4.png" width="180">
 </p>
 
+▶ [릴스 20초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261223/draft02.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261223/draft02_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 안산 아르뮤제자이 무순위 / 전국 무주택자 누구나 줍줍해요
+- 1. 경기도 안산시 상록구 성포동의 아르뮤제자이 무순위 줍줍 공고입니다.  _(자막: 경기도 안산시 상록구 성포동 / 아르뮤제자이 무순위 줍줍 · 표정: `smile`)_
+- 2. 분양가는 84㎡ 최고 11.1억 원이고 잔금대출은 최대 6억 원까지 가능해요.  _(자막: 분양가 84㎡ 최고 11.1억 원 / 잔금대출 최대 6억 원 · 표정: `serious`)_
+- 3. 전국에 거주하는 성년 무주택세대구성원이라면 누구나 청약할 수 있습니다.  _(자막: 전국 거주 성년 무주택자 / 세대구성원 누구나 가능 · 표정: `happy`)_
+- 4. 접수일은 12월 28일 월요일이며 같은 날 발표하는 단지와 중복 청약은 안 돼요.  _(자막: 접수 12월 28일 월요일 / 동일 날짜 발표 단지 중복 주의 · 표정: `worried`)_
+
+</details>
+
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
@@ -125,6 +150,19 @@
 <img src="cards/applyhome-2026940275-2026940275/3.png" width="180">
 <img src="cards/applyhome-2026940275-2026940275/4.png" width="180">
 </p>
+
+▶ [릴스 29초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261223/draft03.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261223/draft03_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 고촌센트럴자이 15차 임의공급 / 오늘 접수 마감이니 서둘러 확인하세요
+- 1. 경기 김포시 고촌읍 고촌센트럴자이 15차 임의공급 접수가 오늘 마감됩니다.  _(자막: 경기 김포시 고촌읍 / 임의공급 오늘 마감 · 표정: `surprised`)_
+- 2. 84제곱미터 분양가는 최고 7억 6천만 원이며 잔금대출을 제외하고 필요 현금은 약 2억 3천만 원입니다.  _(자막: 84㎡ 최고 7.6억 / 필요 현금 약 2.3억 · 표정: `thinking`)_
+- 3. 국내 거주 성년 무주택 세대구성원이면 신청할 수 있고 전매 6개월과 실거주 및 재당첨 제한은 없습니다.  _(자막: 성년 무주택 세대구성원 / 실거주 및 재당첨 없음 · 표정: `smile`)_
+- 4. 접수 일정은 12월 23일 수요일 하루 동안 진행됩니다.  _(자막: 접수 일정 / 12.23(수) 오늘 마감 · 표정: `serious`)_
+- 5. 같은 날 동탄신도시 금강펜테리움 6차와 시흥 은계 에피트도 발표되니 중복 청약을 주의해야 합니다.  _(자막: 같은 날 당첨자 발표 / 중복 청약 주의 · 표정: `worried`)_
+
+</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 

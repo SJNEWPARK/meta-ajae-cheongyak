@@ -45,5 +45,63 @@
   ],
   "created_at": "2026-12-23T11:42:24+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 2
+  "number": 2,
+  "reels": {
+    "headline": [
+      "안산 아르뮤제자이 무순위",
+      "전국 무주택자 누구나 줍줍해요"
+    ],
+    "sentences": [
+      {
+        "text": "경기도 안산시 상록구 성포동의 아르뮤제자이 무순위 줍줍 공고입니다.",
+        "emotion": "smile",
+        "caption": [
+          "경기도 안산시 상록구 성포동",
+          "아르뮤제자이 무순위 줍줍"
+        ],
+        "badge": "무순위 줍줍"
+      },
+      {
+        "text": "분양가는 84㎡ 최고 11.1억 원이고 잔금대출은 최대 6억 원까지 가능해요.",
+        "emotion": "serious",
+        "caption": [
+          "분양가 84㎡ 최고 11.1억 원",
+          "잔금대출 최대 6억 원"
+        ],
+        "badge": "분양가"
+      },
+      {
+        "text": "전국에 거주하는 성년 무주택세대구성원이라면 누구나 청약할 수 있습니다.",
+        "emotion": "happy",
+        "caption": [
+          "전국 거주 성년 무주택자",
+          "세대구성원 누구나 가능"
+        ],
+        "badge": "자격"
+      },
+      {
+        "text": "접수일은 12월 28일 월요일이며 같은 날 발표하는 단지와 중복 청약은 안 돼요.",
+        "emotion": "worried",
+        "caption": [
+          "접수 12월 28일 월요일",
+          "동일 날짜 발표 단지 중복 주의"
+        ],
+        "badge": "일정"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026910326-2026910326/1.png",
+      "cards/applyhome-2026910326-2026910326/2.png",
+      "cards/applyhome-2026910326-2026910326/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261223/draft02.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261223/draft02.mp4",
+    "cover_path": "reels/20261223/draft02_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261223/draft02_cover.jpg",
+    "duration": 19.78,
+    "rendered_at": "2026-12-23T12:40:46+09:00"
+  }
 }

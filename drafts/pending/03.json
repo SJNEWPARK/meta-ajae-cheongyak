@@ -46,5 +46,72 @@
   ],
   "created_at": "2026-12-23T11:42:39+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 3
+  "number": 3,
+  "reels": {
+    "headline": [
+      "고촌센트럴자이 15차 임의공급",
+      "오늘 접수 마감이니 서둘러 확인하세요"
+    ],
+    "sentences": [
+      {
+        "text": "경기 김포시 고촌읍 고촌센트럴자이 15차 임의공급 접수가 오늘 마감됩니다.",
+        "emotion": "surprised",
+        "caption": [
+          "경기 김포시 고촌읍",
+          "임의공급 오늘 마감"
+        ],
+        "badge": "임의공급"
+      },
+      {
+        "text": "84제곱미터 분양가는 최고 7억 6천만 원이며 잔금대출을 제외하고 필요 현금은 약 2억 3천만 원입니다.",
+        "emotion": "thinking",
+        "caption": [
+          "84㎡ 최고 7.6억",
+          "필요 현금 약 2.3억"
+        ],
+        "badge": "분양가"
+      },
+      {
+        "text": "국내 거주 성년 무주택 세대구성원이면 신청할 수 있고 전매 6개월과 실거주 및 재당첨 제한은 없습니다.",
+        "emotion": "smile",
+        "caption": [
+          "성년 무주택 세대구성원",
+          "실거주 및 재당첨 없음"
+        ],
+        "badge": "자격조건"
+      },
+      {
+        "text": "접수 일정은 12월 23일 수요일 하루 동안 진행됩니다.",
+        "emotion": "serious",
+        "caption": [
+          "접수 일정",
+          "12.23(수) 오늘 마감"
+        ],
+        "badge": "일정"
+      },
+      {
+        "text": "같은 날 동탄신도시 금강펜테리움 6차와 시흥 은계 에피트도 발표되니 중복 청약을 주의해야 합니다.",
+        "emotion": "worried",
+        "caption": [
+          "같은 날 당첨자 발표",
+          "중복 청약 주의"
+        ],
+        "badge": "주의사항"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026940275-2026940275/1.png",
+      "cards/applyhome-2026940275-2026940275/2.png",
+      "cards/applyhome-2026940275-2026940275/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261223/draft03.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261223/draft03.mp4",
+    "cover_path": "reels/20261223/draft03_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261223/draft03_cover.jpg",
+    "duration": 28.6,
+    "rendered_at": "2026-12-23T12:42:06+09:00"
+  }
 }

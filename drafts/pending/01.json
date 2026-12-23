@@ -46,5 +46,72 @@
   ],
   "created_at": "2026-12-23T11:42:14+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 1
+  "number": 1,
+  "reels": {
+    "headline": [
+      "동탄 금강펜테리움 6차",
+      "무순위 줍줍 오늘 마감합니다"
+    ],
+    "sentences": [
+      {
+        "text": "경기 화성시 동탄구 동탄신도시 금강펜테리움 6차 센트럴파크 무순위 줍줍 공고입니다.",
+        "emotion": "surprised",
+        "caption": [
+          "동탄 금강펜테리움 6차",
+          "무순위 줍줍 공고"
+        ],
+        "badge": "무순위 줍줍"
+      },
+      {
+        "text": "84제곱미터 최고 분양가는 4.9억 원이며 잔금대출을 받으면 필요 현금은 약 3억 원이에요.",
+        "emotion": "serious",
+        "caption": [
+          "84㎡ 최고 4.9억 원",
+          "필요 현금 약 3억 원"
+        ],
+        "badge": "분양가"
+      },
+      {
+        "text": "경기도에 거주하는 성년 무주택세대구성원이라면 오늘 접수할 수 있습니다.",
+        "emotion": "thinking",
+        "caption": [
+          "경기도 거주",
+          "성년 무주택세대구성원"
+        ],
+        "badge": "신청 자격"
+      },
+      {
+        "text": "접수일은 12월 23일 수요일 오늘 마감되니 일정을 꼭 확인하세요.",
+        "emotion": "serious",
+        "caption": [
+          "접수 12.23(수)",
+          "오늘 마감"
+        ],
+        "badge": "접수 일정"
+      },
+      {
+        "text": "같은 날 발표하는 다른 단지와 중복 청약이 안 되니 주의해야 해요.",
+        "emotion": "worried",
+        "caption": [
+          "같은 날 발표 단지",
+          "중복 청약 주의"
+        ],
+        "badge": "주의 사항"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026910323-2026910323/1.png",
+      "cards/applyhome-2026910323-2026910323/2.png",
+      "cards/applyhome-2026910323-2026910323/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261223/draft01.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261223/draft01.mp4",
+    "cover_path": "reels/20261223/draft01_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261223/draft01_cover.jpg",
+    "duration": 24.78,
+    "rendered_at": "2026-12-23T12:39:48+09:00"
+  }
 }
