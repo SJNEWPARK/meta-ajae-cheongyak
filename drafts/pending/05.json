@@ -1,48 +1,50 @@
 {
-  "notice_key": "lh-2015122300021166",
+  "notice_key": "applyhome-2026000644-2026000644",
   "keyword": "청약",
-  "badge": "집주인임대",
-  "region_text": "경기",
-  "series_title": "[경기남부] 집주인 임대주택 예비입주자 모집",
-  "title": "[경기남부] 집주인 임대주택 예비입주자 모집공고",
-  "source": "LH",
-  "link": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021166&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=36&mi=1026",
-  "schedule_text": "접수 12.16(수)~12.22(화)",
-  "dday": "오늘 마감",
+  "badge": "공공분양",
+  "region_text": "경기 시흥시 군자동",
+  "series_title": "시흥거모지구 A-10블록 공공분양주택(본청약)",
+  "title": "시흥거모지구 A-10블록 공공분양주택(본청약)",
+  "source": "청약홈",
+  "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644",
+  "schedule_text": "접수 12.21(월)~1.5(화)",
+  "dday": "마감 D-13",
   "facts": [
-    "보증금 238만~ · 월 34만~",
-    "무주택세대구성원 (우선: 주거급여수급자) · 도시근로자 월평균소득·자산 기준 (공고문)"
+    "59㎡ 최고 4.7억 · 주변 매매 중위 4.5억 (233건) (+5% 수준)",
+    "잔금대출 최대 3.3억(LTV 70%) → 필요 현금 약 1.4억",
+    "전매 3년 · 실거주 3~5년 · 재당첨 10년",
+    "가입 12개월 이상 · 납입 12회 · 세대원도 1순위 가능",
+    "신길온천역 직선 2,094m"
   ],
   "warnings": [
-    "주변 실거래: 주소에서 시군구를 찾지 못해 실거래 비교를 못 했습니다",
-    "시군구를 몰라 규제지역 여부를 확인 못 함 → 대출·규제 문구 직접 확인"
+    "납부 비율은 공고문에서 못 읽어 통상 비율로 표시"
   ],
   "card_titles": [
-    "돈: 보증금·월세",
+    "돈: 분양가·대출·현금",
     "자격·규제",
     "입지·상품성",
     "일정"
   ],
-  "caption": "[집주인임대] 경기 [경기남부] 집주인 임대주택 예비입주자 모집\n\n📅 접수 12.16(수)~12.22(화) · 발표 1.26(화)\n💰 보증금 238만~ · 월 34만~\n✅ 무주택세대구성원 (우선: 주거급여수급자) · 도시근로자 월평균소득·자산 기준 (공고문)\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: LH\n\n#청약 #메타아재 #내집마련 #공공임대 #임대주택 #경기청약",
+  "caption": "[공공분양] 경기 시흥시 군자동 시흥거모지구 A-10블록 공공분양주택(본청약)\n\n📅 접수 12.21(월)~1.5(화) · 발표 1.15(금)\n💰 59㎡ 최고 4.7억 / 주변 매매 중위 4.5억 (233건) (+5% 수준)\n🏦 잔금대출 최대 3.3억(LTV 70%) → 필요 현금 약 1.4억\n🔒 전매 3년 · 실거주 3~5년 · 재당첨 10년\n✅ 가입 12개월 이상 · 납입 12회 · 세대원도 1순위 가능\n🚇 신길온천역 직선 2,094m\n\n※ 주변 거래가: 경기 시흥시 준공 10년 이내 아파트 매매 실거래, 같은 면적대(±7%), 최근 6개월 신고분 중위값 · 국토교통부. 호가가 아닌 신고된 계약이며, 차익을 보장하지 않습니다.\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: 청약홈, 국토교통부 실거래가, OpenStreetMap\n\n#청약 #메타아재 #내집마련 #경기청약 #시흥시",
   "alt_texts": [
-    "[경기남부] 집주인 임대주택 예비입주자 모집 자금 계획",
-    "[경기남부] 집주인 임대주택 예비입주자 모집 청약 자격과 규제",
-    "[경기남부] 집주인 임대주택 예비입주자 모집 입지와 단지 정보",
-    "[경기남부] 집주인 임대주택 예비입주자 모집 청약 일정"
+    "시흥거모지구 A-10블록 공공분양주택(본청약) 자금 계획",
+    "시흥거모지구 A-10블록 공공분양주택(본청약) 청약 자격과 규제",
+    "시흥거모지구 A-10블록 공공분양주택(본청약) 입지와 단지 정보",
+    "시흥거모지구 A-10블록 공공분양주택(본청약) 청약 일정"
   ],
   "image_paths": [
-    "cards/lh-2015122300021166/1.png",
-    "cards/lh-2015122300021166/2.png",
-    "cards/lh-2015122300021166/3.png",
-    "cards/lh-2015122300021166/4.png"
+    "cards/applyhome-2026000644-2026000644/1.png",
+    "cards/applyhome-2026000644-2026000644/2.png",
+    "cards/applyhome-2026000644-2026000644/3.png",
+    "cards/applyhome-2026000644-2026000644/4.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/lh-2015122300021166/1.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/lh-2015122300021166/2.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/lh-2015122300021166/3.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/lh-2015122300021166/4.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026000644-2026000644/1.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026000644-2026000644/2.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026000644-2026000644/3.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026000644-2026000644/4.png"
   ],
-  "created_at": "2026-12-22T12:32:37+09:00",
-  "used_model": "gemini-3.5-flash-lite",
+  "created_at": "2026-12-23T11:42:56+09:00",
+  "used_model": "",
   "number": 5
 }

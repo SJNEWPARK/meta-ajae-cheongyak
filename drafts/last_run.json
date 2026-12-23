@@ -1,17 +1,113 @@
 {
  "status": {
-  "청약홈": "OK 259건",
+  "청약홈": "OK 367건",
   "마이홈": "건너뜀: 마이홈: NODATA_ERROR",
-  "LH": "OK 9건",
+  "LH": "OK 11건",
   "서울 SH": "OK 7건",
   "실거래가": "키 있음",
   "공고문 읽기(Gemini)": "켜짐",
   "입지": "카카오맵"
  },
- "active": 10,
+ "active": 24,
  "made": 6,
  "skipped_published": 0,
  "list_only": [
+  {
+   "category": "공공분양",
+   "name": "힐스테이트 고덕엘리스트 A34BL",
+   "region": "경기 평택시 고덕동",
+   "schedule": "접수 12.22(화)~12.24(목)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000645&pblancNo=2026000645"
+  },
+  {
+   "category": "공공분양",
+   "name": "힐스테이트 고덕엘리스트 A35BL",
+   "region": "경기 평택시 고덕동",
+   "schedule": "접수 12.22(화)~12.24(목)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000646&pblancNo=2026000646"
+  },
+  {
+   "category": "아파트 분양",
+   "name": "검단 서해그랑블 라비에",
+   "region": "인천 검단구 왕길동",
+   "schedule": "접수 12.28(월)~12.30(수)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616"
+  },
+  {
+   "category": "공공분양",
+   "name": "수원당수지구 B-3블록 공공분양주택",
+   "region": "경기 수원시 권선구 당수동",
+   "schedule": "접수 12.28(월)~12.30(수)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648"
+  },
+  {
+   "category": "아파트 분양",
+   "name": "영종에테르자이르네",
+   "region": "인천 영종구 운남동",
+   "schedule": "접수 12.28(월)~12.30(수)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628"
+  },
+  {
+   "category": "아파트 분양",
+   "name": "지웰 엘리움 양주 덕계역(2회차)",
+   "region": "경기 양주시 덕계동",
+   "schedule": "접수 12.28(월)~12.30(수)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000642"
+  },
+  {
+   "category": "아파트 분양",
+   "name": "장안 솔렌시아 아파트",
+   "region": "서울 동대문구 장안동",
+   "schedule": "접수 12.31(목)~1.6(수)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613"
+  },
+  {
+   "category": "분양주택",
+   "name": "[정정공고]수원당수 B-3블록 공공분양주택",
+   "region": "경기",
+   "schedule": "마감 12.30(수)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061239&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+  },
+  {
+   "category": "분양주택",
+   "name": "[정정공고]시흥거모 A-10블록 공공분양주택",
+   "region": "경기",
+   "schedule": "마감 1.5(화)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061230&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+  },
+  {
+   "category": "장기전세주택",
+   "name": "제52차 장기전세주택",
+   "region": "서울",
+   "schedule": "공고 12.21(월)",
+   "source": "SH",
+   "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315155"
+  },
+  {
+   "category": "장기전세주택",
+   "name": "제9차 장기전세주택2(미리내집)",
+   "region": "서울",
+   "schedule": "공고 12.21(월)",
+   "source": "SH",
+   "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315160"
+  },
+  {
+   "category": "매입임대",
+   "name": "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집",
+   "region": "경기",
+   "schedule": "마감 12.23(수)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021154&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+  },
   {
    "category": "매입임대",
    "name": "[경기북부] 2026년 기숙사형 청년주택 예비입주자 모집공고 (구리시, 남성전용)",
@@ -35,6 +131,22 @@
    "schedule": "마감 12.30(수)",
    "source": "LH",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021178&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026"
+  },
+  {
+   "category": "행복주택",
+   "name": "서울공릉, 서울양원S1BL 행복주택 예비입주자 모집",
+   "region": "서울",
+   "schedule": "마감 1.6(수)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021142&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
+  },
+  {
+   "category": "행복주택(신혼희망)",
+   "name": "서울양원S2BL 신혼희망타운 행복주택 예비입주자 모집",
+   "region": "서울",
+   "schedule": "마감 1.6(수)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021143&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026"
   },
   {
    "category": "수요자맞춤형",

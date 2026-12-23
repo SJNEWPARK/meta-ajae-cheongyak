@@ -1,106 +1,49 @@
 {
-  "notice_key": "lh-0000061230",
+  "notice_key": "applyhome-2026910326-2026910326",
   "keyword": "청약",
-  "badge": "분양주택",
-  "region_text": "경기 시흥시 군자동",
-  "series_title": "[정정공고]시흥거모 A-10블록 공공분양주택",
-  "title": "[정정공고]시흥거모 A-10블록 공공분양주택 입주자모집공고",
-  "source": "LH",
-  "link": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061230&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
-  "schedule_text": "접수 12.21(월)~12.22(화)",
-  "dday": "오늘 마감",
+  "badge": "무순위 줍줍",
+  "region_text": "경기 안산시 상록구 성포동",
+  "series_title": "아르뮤제자이",
+  "title": "아르뮤제자이",
+  "source": "청약홈",
+  "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910326&pblancNo=2026910326",
+  "schedule_text": "접수 12.28(월)",
+  "dday": "접수 D-5",
   "facts": [
-    "전매 3년 · 실거주 없음 · 재당첨 10년",
-    "가입 12개월 이상 · 세대원도 1순위 가능"
+    "84㎡ 최고 11.1억 · 주변 매매 중위 7.8억 (11건) (+42% 수준)",
+    "잔금대출 최대 6억(LTV 70%) → 필요 현금 약 5억",
+    "전매 6개월 · 실거주 없음 · 재당첨 3년",
+    "성년 무주택 세대구성원 · 전국에 거주하는 무주택세대구성원",
+    "한대앞역 직선 825m",
+    "같은 날 발표: 힐스테이트 고덕엘리스트 A35BL (중복 청약 주의)"
   ],
-  "warnings": [
-    "주변 실거래: 실거래가: 이 API는 아직 '활용신청'이 안 됐거나 승인 대기 중입니다 (공공데이터포털 → 마이페이지 확인)",
-    "입지: OSM(Overpass) 응답 없음"
-  ],
+  "warnings": [],
   "card_titles": [
     "돈: 분양가·대출·현금",
     "자격·규제",
     "입지·상품성",
     "일정"
   ],
-  "caption": "[분양주택] 경기 시흥시 군자동 [정정공고]시흥거모 A-10블록 공공분양주택\n\n📅 접수 12.21(월)~12.22(화) · 발표 1.15(금)\n🔒 전매 3년 · 실거주 없음 · 재당첨 10년\n✅ 가입 12개월 이상 · 세대원도 1순위 가능\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: LH\n\n#청약 #메타아재 #내집마련 #경기청약 #시흥시",
+  "caption": "[무순위 줍줍] 경기 안산시 상록구 성포동 아르뮤제자이\n\n📅 접수 12.28(월) · 발표 1.4(월)\n💰 84㎡ 최고 11.1억 / 주변 매매 중위 7.8억 (11건) (+42% 수준)\n🏦 잔금대출 최대 6억(LTV 70%) → 필요 현금 약 5억\n🔒 전매 6개월 · 실거주 없음 · 재당첨 3년\n✅ 성년 무주택 세대구성원 · 전국에 거주하는 무주택세대구성원\n🚇 한대앞역 직선 825m\n⚠️ 같은 날 발표: 힐스테이트 고덕엘리스트 A35BL (중복 청약 주의)\n\n※ 주변 거래가: 경기 성포동 준공 10년 이내 아파트 매매 실거래, 같은 면적대(±7%), 최근 6개월 신고분 중위값 · 국토교통부. 호가가 아닌 신고된 계약이며, 차익을 보장하지 않습니다.\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: 청약홈, 국토교통부 실거래가, 카카오맵\n\n#청약 #메타아재 #내집마련 #줍줍 #무순위청약 #경기청약 #상록구",
   "alt_texts": [
-    "[정정공고]시흥거모 A-10블록 공공분양주택 자금 계획",
-    "[정정공고]시흥거모 A-10블록 공공분양주택 청약 자격과 규제",
-    "[정정공고]시흥거모 A-10블록 공공분양주택 입지와 단지 정보",
-    "[정정공고]시흥거모 A-10블록 공공분양주택 청약 일정"
+    "아르뮤제자이 자금 계획",
+    "아르뮤제자이 청약 자격과 규제",
+    "아르뮤제자이 입지와 단지 정보",
+    "아르뮤제자이 청약 일정"
   ],
   "image_paths": [
-    "cards/lh-0000061230/1.png",
-    "cards/lh-0000061230/2.png",
-    "cards/lh-0000061230/3.png",
-    "cards/lh-0000061230/4.png"
+    "cards/applyhome-2026910326-2026910326/1.png",
+    "cards/applyhome-2026910326-2026910326/2.png",
+    "cards/applyhome-2026910326-2026910326/3.png",
+    "cards/applyhome-2026910326-2026910326/4.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/lh-0000061230/1.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/lh-0000061230/2.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/lh-0000061230/3.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/lh-0000061230/4.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910326-2026910326/1.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910326-2026910326/2.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910326-2026910326/3.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910326-2026910326/4.png"
   ],
-  "created_at": "2026-12-22T12:31:51+09:00",
+  "created_at": "2026-12-23T11:42:24+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 2,
-  "reels": {
-    "headline": [
-      "시흥거모 공공분양",
-      "오늘 접수 마감 확인하세요"
-    ],
-    "sentences": [
-      {
-        "text": "시흥거모 에이십블록 공공분양주택 정정공고가 나왔습니다.",
-        "emotion": "surprised",
-        "caption": [
-          "시흥거모 에이십블록",
-          "공공분양주택 정정공고"
-        ],
-        "badge": "분양주택"
-      },
-      {
-        "text": "청약통장 가입 12개월 이상이면 세대원도 1순위로 신청할 수 있어요.",
-        "emotion": "smile",
-        "caption": [
-          "가입 12개월 이상",
-          "세대원도 1순위 가능"
-        ],
-        "badge": "자격요건"
-      },
-      {
-        "text": "접수 일정은 12월 21일 월요일부터 12월 22일 화요일까지입니다.",
-        "emotion": "serious",
-        "caption": [
-          "접수 12.21(월)",
-          "~ 12.22(화)"
-        ],
-        "badge": "접수일정"
-      },
-      {
-        "text": "전매 제한은 3년이며 실거주 의무는 없고 재당첨 제한은 10년이에요.",
-        "emotion": "thinking",
-        "caption": [
-          "전매 3년 · 실거주 없음",
-          "재당첨 10년"
-        ],
-        "badge": "주의사항"
-      }
-    ],
-    "credit": "자료: LH",
-    "source": "ai:gemini-3.5-flash-lite",
-    "backgrounds": [
-      "cards/lh-0000061230/1.png",
-      "cards/lh-0000061230/2.png",
-      "cards/lh-0000061230/3.png"
-    ],
-    "background_blur": 26,
-    "video_path": "reels/20261222/draft02.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261222/draft02.mp4",
-    "cover_path": "reels/20261222/draft02_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261222/draft02_cover.jpg",
-    "duration": 17.31,
-    "rendered_at": "2026-12-22T13:12:07+09:00"
-  }
+  "number": 2
 }
