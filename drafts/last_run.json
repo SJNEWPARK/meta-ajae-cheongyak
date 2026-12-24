@@ -1,9 +1,9 @@
 {
  "status": {
-  "청약홈": "OK 367건",
+  "청약홈": "OK 370건",
   "마이홈": "건너뜀: 마이홈: NODATA_ERROR",
-  "LH": "OK 11건",
-  "서울 SH": "OK 7건",
+  "LH": "OK 8건",
+  "서울 SH": "OK 8건",
   "실거래가": "키 있음",
   "공고문 읽기(Gemini)": "켜짐",
   "입지": "카카오맵"
@@ -69,6 +69,14 @@
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613"
   },
   {
+   "category": "아파트 분양",
+   "name": "영등포자이 디그니티(조합원 취소분)",
+   "region": "서울 영등포구 양평동1가",
+   "schedule": "접수 1.4(월)~1.6(수)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000651&pblancNo=2026000651"
+  },
+  {
    "category": "분양주택",
    "name": "[정정공고]수원당수 B-3블록 공공분양주택",
    "region": "경기",
@@ -101,30 +109,6 @@
    "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315160"
   },
   {
-   "category": "매입임대",
-   "name": "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집",
-   "region": "경기",
-   "schedule": "마감 12.23(수)",
-   "source": "LH",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021154&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
-  },
-  {
-   "category": "매입임대",
-   "name": "[경기북부] 2026년 기숙사형 청년주택 예비입주자 모집공고 (구리시, 남성전용)",
-   "region": "경기",
-   "schedule": "마감 12.23(수)",
-   "source": "LH",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021150&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
-  },
-  {
-   "category": "행복주택",
-   "name": "[정정공고]20261207_부천시 행복주택 예비입주자 모집",
-   "region": "경기",
-   "schedule": "마감 12.23(수)",
-   "source": "LH",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
-  },
-  {
    "category": "행복주택(신혼희망)",
    "name": "과천주암 C2블록 신혼희망타운 행복주택",
    "region": "경기",
@@ -147,6 +131,22 @@
    "schedule": "마감 1.6(수)",
    "source": "LH",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021143&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026"
+  },
+  {
+   "category": "행복주택(신혼희망)",
+   "name": "수원당수 A-5블록 신혼희망타운 행복주택 예비입주자 모집",
+   "region": "경기",
+   "schedule": "마감 1.7(목)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021238&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026"
+  },
+  {
+   "category": "행복주택",
+   "name": "2026년 3차 행복주택",
+   "region": "서울",
+   "schedule": "공고 12.23(수)",
+   "source": "SH",
+   "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315316"
   },
   {
    "category": "수요자맞춤형",

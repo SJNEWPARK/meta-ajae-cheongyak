@@ -1,117 +1,49 @@
 {
-  "notice_key": "applyhome-2026940275-2026940275",
+  "notice_key": "applyhome-2026910327-2026910327",
   "keyword": "청약",
-  "badge": "임의공급",
-  "region_text": "경기 김포시 고촌읍",
-  "series_title": "고촌센트럴자이(15차)",
-  "title": "고촌센트럴자이(15차)",
+  "badge": "무순위 줍줍",
+  "region_text": "서울 영등포구 문래동3가",
+  "series_title": "해링턴 플레이스 문래",
+  "title": "해링턴 플레이스 문래",
   "source": "청약홈",
-  "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940275&pblancNo=2026940275",
-  "schedule_text": "접수 12.23(수)",
-  "dday": "오늘 마감",
+  "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910327&pblancNo=2026910327",
+  "schedule_text": "접수 12.28(월)",
+  "dday": "접수 D-4",
   "facts": [
-    "84㎡ 최고 7.6억 · 주변 매매 중위 5.6억 (419건) (+35% 수준)",
-    "잔금대출 최대 5.3억(LTV 70%) → 필요 현금 약 2.3억",
-    "전매 6개월 · 실거주 없음 · 재당첨 없음",
-    "성년 무주택 세대구성원 · 국내에 거주하는 만19세 이상인 분",
-    "같은 날 발표: 동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차), 시흥 은계 에피트(조합원 취소분)(2회차) (중복 청약 주의)"
+    "84㎡ 최고 18.3억 · 주변 매매 중위 16억 (15건) (+14% 수준)",
+    "잔금대출 최대 4억(LTV 40%) → 필요 현금 약 14.3억",
+    "전매 3년 · 실거주 없음 · 재당첨 10년",
+    "성년 무주택 세대구성원 · 수도권(서울특별시, 경기도, 인천광역시) 거주",
+    "문래역 직선 483m",
+    "같은 날 발표: 아르뮤제자이, 평택지제역자이, 힐스테이트 고덕엘리스트 A35BL (중복 청약 주의)"
   ],
-  "warnings": [
-    "납부 비율은 공고문에서 못 읽어 통상 비율로 표시"
-  ],
+  "warnings": [],
   "card_titles": [
     "돈: 분양가·대출·현금",
     "자격·규제",
     "입지·상품성",
     "일정"
   ],
-  "caption": "[임의공급] 경기 김포시 고촌읍 고촌센트럴자이(15차)\n\n📅 접수 12.23(수) · 발표 12.29(화)\n💰 84㎡ 최고 7.6억 / 주변 매매 중위 5.6억 (419건) (+35% 수준)\n🏦 잔금대출 최대 5.3억(LTV 70%) → 필요 현금 약 2.3억\n🔒 전매 6개월 · 실거주 없음 · 재당첨 없음\n✅ 성년 무주택 세대구성원 · 국내에 거주하는 만19세 이상인 분\n⚠️ 같은 날 발표: 동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차), 시흥 은계 에피트(조합원 취소분)(2회차) (중복 청약 주의)\n\n※ 주변 거래가: 경기 김포시 준공 10년 이내 아파트 매매 실거래, 같은 면적대(±7%), 최근 6개월 신고분 중위값 · 국토교통부. 호가가 아닌 신고된 계약이며, 차익을 보장하지 않습니다.\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: 청약홈, 국토교통부 실거래가, OpenStreetMap\n\n#청약 #메타아재 #내집마련 #경기청약 #김포시",
+  "caption": "[무순위 줍줍] 서울 영등포구 문래동3가 해링턴 플레이스 문래\n\n📅 접수 12.28(월) · 발표 1.4(월)\n💰 84㎡ 최고 18.3억 / 주변 매매 중위 16억 (15건) (+14% 수준)\n🏦 잔금대출 최대 4억(LTV 40%) → 필요 현금 약 14.3억\n🔒 전매 3년 · 실거주 없음 · 재당첨 10년\n✅ 성년 무주택 세대구성원 · 수도권(서울특별시, 경기도, 인천광역시) 거주\n🚇 문래역 직선 483m\n⚠️ 같은 날 발표: 아르뮤제자이, 평택지제역자이, 힐스테이트 고덕엘리스트 A35BL (중복 청약 주의)\n\n※ 주변 거래가: 서울 문래동3가 아파트 매매 실거래, 같은 면적대(±7%), 최근 6개월 신고분 중위값 · 국토교통부. 호가가 아닌 신고된 계약이며, 차익을 보장하지 않습니다.\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: 청약홈, 국토교통부 실거래가, 카카오맵\n\n#청약 #메타아재 #내집마련 #줍줍 #무순위청약 #서울청약 #영등포구",
   "alt_texts": [
-    "고촌센트럴자이(15차) 자금 계획",
-    "고촌센트럴자이(15차) 청약 자격과 규제",
-    "고촌센트럴자이(15차) 입지와 단지 정보",
-    "고촌센트럴자이(15차) 청약 일정"
+    "해링턴 플레이스 문래 자금 계획",
+    "해링턴 플레이스 문래 청약 자격과 규제",
+    "해링턴 플레이스 문래 입지와 단지 정보",
+    "해링턴 플레이스 문래 청약 일정"
   ],
   "image_paths": [
-    "cards/applyhome-2026940275-2026940275/1.png",
-    "cards/applyhome-2026940275-2026940275/2.png",
-    "cards/applyhome-2026940275-2026940275/3.png",
-    "cards/applyhome-2026940275-2026940275/4.png"
+    "cards/applyhome-2026910327-2026910327/1.png",
+    "cards/applyhome-2026910327-2026910327/2.png",
+    "cards/applyhome-2026910327-2026910327/3.png",
+    "cards/applyhome-2026910327-2026910327/4.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026940275-2026940275/1.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026940275-2026940275/2.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026940275-2026940275/3.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026940275-2026940275/4.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910327-2026910327/1.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910327-2026910327/2.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910327-2026910327/3.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910327-2026910327/4.png"
   ],
-  "created_at": "2026-12-23T11:42:39+09:00",
+  "created_at": "2026-12-24T11:51:32+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 3,
-  "reels": {
-    "headline": [
-      "고촌센트럴자이 15차 임의공급",
-      "오늘 접수 마감이니 서둘러 확인하세요"
-    ],
-    "sentences": [
-      {
-        "text": "경기 김포시 고촌읍 고촌센트럴자이 15차 임의공급 접수가 오늘 마감됩니다.",
-        "emotion": "surprised",
-        "caption": [
-          "경기 김포시 고촌읍",
-          "임의공급 오늘 마감"
-        ],
-        "badge": "임의공급"
-      },
-      {
-        "text": "84제곱미터 분양가는 최고 7억 6천만 원이며 잔금대출을 제외하고 필요 현금은 약 2억 3천만 원입니다.",
-        "emotion": "thinking",
-        "caption": [
-          "84㎡ 최고 7.6억",
-          "필요 현금 약 2.3억"
-        ],
-        "badge": "분양가"
-      },
-      {
-        "text": "국내 거주 성년 무주택 세대구성원이면 신청할 수 있고 전매 6개월과 실거주 및 재당첨 제한은 없습니다.",
-        "emotion": "smile",
-        "caption": [
-          "성년 무주택 세대구성원",
-          "실거주 및 재당첨 없음"
-        ],
-        "badge": "자격조건"
-      },
-      {
-        "text": "접수 일정은 12월 23일 수요일 하루 동안 진행됩니다.",
-        "emotion": "serious",
-        "caption": [
-          "접수 일정",
-          "12.23(수) 오늘 마감"
-        ],
-        "badge": "일정"
-      },
-      {
-        "text": "같은 날 동탄신도시 금강펜테리움 6차와 시흥 은계 에피트도 발표되니 중복 청약을 주의해야 합니다.",
-        "emotion": "worried",
-        "caption": [
-          "같은 날 당첨자 발표",
-          "중복 청약 주의"
-        ],
-        "badge": "주의사항"
-      }
-    ],
-    "credit": "자료: 청약홈",
-    "source": "ai:gemini-3.5-flash-lite",
-    "backgrounds": [
-      "cards/applyhome-2026940275-2026940275/1.png",
-      "cards/applyhome-2026940275-2026940275/2.png",
-      "cards/applyhome-2026940275-2026940275/3.png"
-    ],
-    "background_blur": 26,
-    "video_path": "reels/20261223/draft03.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261223/draft03.mp4",
-    "cover_path": "reels/20261223/draft03_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261223/draft03_cover.jpg",
-    "duration": 28.6,
-    "rendered_at": "2026-12-23T12:42:06+09:00"
-  }
+  "number": 3
 }
