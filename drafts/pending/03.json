@@ -45,5 +45,63 @@
   ],
   "created_at": "2026-12-24T11:51:32+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 3
+  "number": 3,
+  "reels": {
+    "headline": [
+      "해링턴 플레이스 문래",
+      "무순위 줍줍 청약 정보 확인해요"
+    ],
+    "sentences": [
+      {
+        "text": "서울 영등포구 문래동3가에 위치한 해링턴 플레이스 문래 무순위 줍줍 공고입니다.",
+        "emotion": "smile",
+        "caption": [
+          "해링턴 플레이스 문래",
+          "무순위 줍줍 공고"
+        ],
+        "badge": "무순위 줍줍"
+      },
+      {
+        "text": "이번 분양가는 84제곱미터 기준 최고 18.3억 원이며 잔금대출은 최대 4억 원까지 가능해요.",
+        "emotion": "thinking",
+        "caption": [
+          "최고 18.3억 원",
+          "잔금대출 최대 4억 원"
+        ],
+        "badge": "분양가"
+      },
+      {
+        "text": "수도권에 거주하는 성년 무주택 세대구성원이라면 청약을 신청하실 수 있습니다.",
+        "emotion": "serious",
+        "caption": [
+          "수도권 거주 성년",
+          "무주택 세대구성원"
+        ],
+        "badge": "자격요건"
+      },
+      {
+        "text": "접수일은 12월 28일 월요일이며 같은 날 발표되는 다른 단지와 중복 청약은 주의해야 해요.",
+        "emotion": "worried",
+        "caption": [
+          "접수 12.28(월)",
+          "중복 청약 주의"
+        ],
+        "badge": "접수일정"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026910327-2026910327/1.png",
+      "cards/applyhome-2026910327-2026910327/2.png",
+      "cards/applyhome-2026910327-2026910327/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261224/draft03.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261224/draft03.mp4",
+    "cover_path": "reels/20261224/draft03_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261224/draft03_cover.jpg",
+    "duration": 22.07,
+    "rendered_at": "2026-12-24T12:45:08+09:00"
+  }
 }

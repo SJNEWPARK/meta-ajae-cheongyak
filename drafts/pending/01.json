@@ -45,5 +45,72 @@
   ],
   "created_at": "2026-12-24T11:51:10+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 1
+  "number": 1,
+  "reels": {
+    "headline": [
+      "경기 안산 성포동 아르뮤제자이",
+      "무순위 청약 줍줍 정보 알려드려요"
+    ],
+    "sentences": [
+      {
+        "text": "경기 안산시 상록구 성포동 아르뮤제자이 무순위 줍줍 공고가 나왔습니다.",
+        "emotion": "surprised",
+        "caption": [
+          "경기 안산 성포동",
+          "아르뮤제자이 무순위"
+        ],
+        "badge": "무순위 줍줍"
+      },
+      {
+        "text": "분양가는 84제곱미터 최고 11억 원이며 잔금대출 최대 6억 원을 제외하고 필요 현금은 약 5억 원입니다.",
+        "emotion": "serious",
+        "caption": [
+          "최고 11.1억 원",
+          "필요 현금 약 5억"
+        ],
+        "badge": "분양가"
+      },
+      {
+        "text": "전국에 거주하는 성년 무주택세대구성원이라면 누구나 신청할 수 있습니다.",
+        "emotion": "thinking",
+        "caption": [
+          "전국 거주",
+          "무주택세대구성원"
+        ],
+        "badge": "자격요건"
+      },
+      {
+        "text": "접수는 12월 28일 월요일에 진행됩니다.",
+        "emotion": "smile",
+        "caption": [
+          "접수 12.28",
+          "월요일 마감"
+        ],
+        "badge": "일정"
+      },
+      {
+        "text": "같은 날 발표하는 다른 단지와 중복 청약이 안 되니 주의해야 합니다.",
+        "emotion": "worried",
+        "caption": [
+          "같은 날 발표",
+          "중복 청약 주의"
+        ],
+        "badge": "주의사항"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026910326-2026910326/1.png",
+      "cards/applyhome-2026910326-2026910326/2.png",
+      "cards/applyhome-2026910326-2026910326/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261224/draft01.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261224/draft01.mp4",
+    "cover_path": "reels/20261224/draft01_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261224/draft01_cover.jpg",
+    "duration": 22.95,
+    "rendered_at": "2026-12-24T12:42:47+09:00"
+  }
 }
