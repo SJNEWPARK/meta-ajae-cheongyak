@@ -1,0 +1,63 @@
+{
+  "address": "서울특별시 동작구 신대방동 377-1",
+  "total_households": 124,
+  "supply_count": 2,
+  "payment": {
+    "contract_pct": 10,
+    "middle_pct": null,
+    "balance_pct": 90,
+    "middle_count": 0
+  },
+  "middle_loan": {
+    "group_loan": null,
+    "interest": null,
+    "note": "준공 완료 단지로 중도금 없음"
+  },
+  "resale_limit": "3년",
+  "residence_duty": "없음",
+  "rewin_limit": "10년",
+  "residence_requirement": "서울특별시 거주자",
+  "who": "서울 거주 무주택세대구성원",
+  "income_asset": "월평균소득 160% 이하·부동산 3.31억 이하",
+  "layout": {
+    "bay": null,
+    "type": null,
+    "note": null
+  },
+  "rents": [
+    {
+      "type": "42C",
+      "area": 42.76,
+      "deposit": 661000000,
+      "monthly": 0,
+      "deposit_text": "661,000,000"
+    },
+    {
+      "type": "43D",
+      "area": 43.211,
+      "deposit": 687000000,
+      "monthly": 0,
+      "deposit_text": "687,000,000"
+    }
+  ],
+  "lease_term": null,
+  "conversion": null,
+  "schedule": {
+    "announce": "2026-12-24",
+    "receipt_start": "2026-12-29",
+    "receipt_end": "2026-12-30",
+    "docs": "2027-01-12",
+    "winner": "2027-01-05",
+    "contract_start": "2027-01-19",
+    "contract_end": "2027-01-21",
+    "move_in": "2027-01"
+  },
+  "highlights": [
+    "불법행위 재공급 계약취소주택 2세대",
+    "청약통장 가입여부 무관",
+    "준공완료 단지, 즉시 입주 가능"
+  ],
+  "_model": "gemini-3.5-flash-lite",
+  "_source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026930054&pblancNo=2026930054&atchmnflSeqNo=2070041&atchmnflSn=4",
+  "_hash": "eb90bbcae6d7"
+}

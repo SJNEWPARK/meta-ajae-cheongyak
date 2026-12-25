@@ -1,6 +1,6 @@
 {
  "status": {
-  "청약홈": "OK 370건",
+  "청약홈": "OK 373건",
   "마이홈": "건너뜀: 마이홈: NODATA_ERROR",
   "LH": "OK 8건",
   "서울 SH": "OK 8건",
@@ -12,30 +12,6 @@
  "made": 6,
  "skipped_published": 0,
  "list_only": [
-  {
-   "category": "공공분양",
-   "name": "힐스테이트 고덕엘리스트 A34BL",
-   "region": "경기 평택시 고덕동",
-   "schedule": "접수 12.22(화)~12.24(목)",
-   "source": "청약홈",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000645&pblancNo=2026000645"
-  },
-  {
-   "category": "공공분양",
-   "name": "힐스테이트 고덕엘리스트 A35BL",
-   "region": "경기 평택시 고덕동",
-   "schedule": "접수 12.22(화)~12.24(목)",
-   "source": "청약홈",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000646&pblancNo=2026000646"
-  },
-  {
-   "category": "아파트 분양",
-   "name": "검단 서해그랑블 라비에",
-   "region": "인천 검단구 왕길동",
-   "schedule": "접수 12.28(월)~12.30(수)",
-   "source": "청약홈",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616"
-  },
   {
    "category": "공공분양",
    "name": "수원당수지구 B-3블록 공공분양주택",
@@ -67,6 +43,22 @@
    "schedule": "접수 12.31(목)~1.6(수)",
    "source": "청약홈",
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613"
+  },
+  {
+   "category": "아파트 분양",
+   "name": "디에이치 반포124",
+   "region": "서울 서초구 반포동",
+   "schedule": "접수 1.4(월)~1.7(목)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608"
+  },
+  {
+   "category": "아파트 분양",
+   "name": "서대문포레스트힐 중앙하이츠",
+   "region": "서울 서대문구 홍은동",
+   "schedule": "접수 1.4(월)~1.7(목)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000652&pblancNo=2026000652"
   },
   {
    "category": "아파트 분양",
@@ -147,6 +139,14 @@
    "schedule": "공고 12.23(수)",
    "source": "SH",
    "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315316"
+  },
+  {
+   "category": "도시형생활주택",
+   "name": "2026년 제2차 일반주택형 미리내집",
+   "region": "서울",
+   "schedule": "공고 12.24(목)",
+   "source": "SH",
+   "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315491"
   },
   {
    "category": "수요자맞춤형",

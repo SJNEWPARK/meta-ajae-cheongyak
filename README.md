@@ -20,13 +20,13 @@
 
 ---
 
-## 오늘의 카드 (2026-12-24 12:45 기준)
+## 오늘의 카드 (2026-12-25 11:42 기준)
 
 **6세트**가 올리기를 기다리고 있습니다.
 
 ### 1. [무순위 줍줍] 경기 안산시 상록구 성포동 아르뮤제자이
 
-- 접수 12.28(월) · 접수 D-4 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910326&pblancNo=2026910326)
+- 접수 12.28(월) · 접수 D-3 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910326&pblancNo=2026910326)
 - 84㎡ 최고 11.1억 · 주변 매매 중위 7.8억 (11건) (+42% 수준)
 - 잔금대출 최대 6억(LTV 70%) → 필요 현금 약 5억
 - 전매 6개월 · 실거주 없음 · 재당첨 3년
@@ -40,19 +40,6 @@
 <img src="cards/applyhome-2026910326-2026910326/3.png" width="180">
 <img src="cards/applyhome-2026910326-2026910326/4.png" width="180">
 </p>
-
-▶ [릴스 23초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261224/draft01.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261224/draft01_cover.jpg" width="110">
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 경기 안산 성포동 아르뮤제자이 / 무순위 청약 줍줍 정보 알려드려요
-- 1. 경기 안산시 상록구 성포동 아르뮤제자이 무순위 줍줍 공고가 나왔습니다.  _(자막: 경기 안산 성포동 / 아르뮤제자이 무순위 · 표정: `surprised`)_
-- 2. 분양가는 84제곱미터 최고 11억 원이며 잔금대출 최대 6억 원을 제외하고 필요 현금은 약 5억 원입니다.  _(자막: 최고 11.1억 원 / 필요 현금 약 5억 · 표정: `serious`)_
-- 3. 전국에 거주하는 성년 무주택세대구성원이라면 누구나 신청할 수 있습니다.  _(자막: 전국 거주 / 무주택세대구성원 · 표정: `thinking`)_
-- 4. 접수는 12월 28일 월요일에 진행됩니다.  _(자막: 접수 12.28 / 월요일 마감 · 표정: `smile`)_
-- 5. 같은 날 발표하는 다른 단지와 중복 청약이 안 되니 주의해야 합니다.  _(자막: 같은 날 발표 / 중복 청약 주의 · 표정: `worried`)_
-
-</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
@@ -82,8 +69,8 @@
 
 ### 2. [불법행위 재공급] 경기 평택시 평택지제역자이
 
-- 접수 12.28(월) · 접수 D-4 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930052&pblancNo=2026930052)
-- 84㎡ 최고 4.9억 · 주변 매매 중위 5억 (972건) (-3% 수준)
+- 접수 12.28(월) · 접수 D-3 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930052&pblancNo=2026930052)
+- 84㎡ 최고 4.9억 · 주변 매매 중위 5억 (973건) (-3% 수준)
 - 잔금대출 최대 3.4억(LTV 70%) → 필요 현금 약 1.5억
 - 전매 없음 · 실거주 없음 · 재당첨 없음
 - 성년 무주택 세대구성원 · 경기도 평택시 거주자
@@ -97,26 +84,13 @@
 <img src="cards/applyhome-2026930052-2026930052/4.png" width="180">
 </p>
 
-▶ [릴스 21초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261224/draft02.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261224/draft02_cover.jpg" width="110">
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 평택지제역자이 불법행위 재공급 / 경기도 평택시 무주택자 주목해요
-- 1. 평택지제역자이 불법행위 재공급 청약이 나왔습니다.  _(자막: 평택지제역자이 / 불법행위 재공급 · 표정: `surprised`)_
-- 2. 분양가는 84제곱미터 최고 4.9억원이고 잔금대출은 최대 3.4억원까지 가능해요.  _(자막: 최고 4.9억 / 대출 3.4억 · 표정: `thinking`)_
-- 3. 성년인 무주택 세대구성원이면서 경기도 평택시에 거주하면 신청할 수 있습니다.  _(자막: 무주택 세대 / 평택시 거주자 · 표정: `smile`)_
-- 4. 접수일은 12월 28일 월요일에 진행됩니다.  _(자막: 접수 / 12.28 월요일 · 표정: `serious`)_
-- 5. 같은 날 발표되는 다른 단지와 중복 청약은 안 되니 주의하세요.  _(자막: 중복 청약 / 주의 · 표정: `worried`)_
-
-</details>
-
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
 [불법행위 재공급] 경기 평택시 평택지제역자이
 
 📅 접수 12.28(월) · 발표 1.4(월)
-💰 84㎡ 최고 4.9억 / 주변 매매 중위 5억 (972건) (-3% 수준)
+💰 84㎡ 최고 4.9억 / 주변 매매 중위 5억 (973건) (-3% 수준)
 🏦 잔금대출 최대 3.4억(LTV 70%) → 필요 현금 약 1.5억
 🔒 전매 없음 · 실거주 없음 · 재당첨 없음
 ✅ 성년 무주택 세대구성원 · 경기도 평택시 거주자
@@ -138,7 +112,7 @@
 
 ### 3. [무순위 줍줍] 서울 영등포구 문래동3가 해링턴 플레이스 문래
 
-- 접수 12.28(월) · 접수 D-4 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910327&pblancNo=2026910327)
+- 접수 12.28(월) · 접수 D-3 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910327&pblancNo=2026910327)
 - 84㎡ 최고 18.3억 · 주변 매매 중위 16억 (15건) (+14% 수준)
 - 잔금대출 최대 4억(LTV 40%) → 필요 현금 약 14.3억
 - 전매 3년 · 실거주 없음 · 재당첨 10년
@@ -152,18 +126,6 @@
 <img src="cards/applyhome-2026910327-2026910327/3.png" width="180">
 <img src="cards/applyhome-2026910327-2026910327/4.png" width="180">
 </p>
-
-▶ [릴스 22초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261224/draft03.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261224/draft03_cover.jpg" width="110">
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 해링턴 플레이스 문래 / 무순위 줍줍 청약 정보 확인해요
-- 1. 서울 영등포구 문래동3가에 위치한 해링턴 플레이스 문래 무순위 줍줍 공고입니다.  _(자막: 해링턴 플레이스 문래 / 무순위 줍줍 공고 · 표정: `smile`)_
-- 2. 이번 분양가는 84제곱미터 기준 최고 18.3억 원이며 잔금대출은 최대 4억 원까지 가능해요.  _(자막: 최고 18.3억 원 / 잔금대출 최대 4억 원 · 표정: `thinking`)_
-- 3. 수도권에 거주하는 성년 무주택 세대구성원이라면 청약을 신청하실 수 있습니다.  _(자막: 수도권 거주 성년 / 무주택 세대구성원 · 표정: `serious`)_
-- 4. 접수일은 12월 28일 월요일이며 같은 날 발표되는 다른 단지와 중복 청약은 주의해야 해요.  _(자막: 접수 12.28(월) / 중복 청약 주의 · 표정: `worried`)_
-
-</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
@@ -191,43 +153,44 @@
 
 ---
 
-### 4. [아파트 분양] 경기 성남시 중원구 금광동 남한산성입구역 한신더휴 아르크엘
+### 4. [불법행위 재공급] 서울 동작구 신대방동 동작 보라매역 프리센트
 
-- 접수 12.21(월)~12.24(목) · 오늘 마감 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610)
-- 84㎡ 최고 14억 · 주변 매매 중위 13.5억 (8건) (+4% 수준)
-- 잔금대출 최대 5.6억(LTV 40%) → 필요 현금 약 8.4억
+- 접수 12.29(화)~12.30(수) · 접수 D-4 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930054&pblancNo=2026930054)
+- 43㎡ 최고 6.9억 · 주변 매매 중위 13.8억 (14건) (-50% 수준)
+- 잔금대출 최대 2.7억(LTV 40%) → 필요 현금 약 4.1억
 - 전매 3년 · 실거주 없음 · 재당첨 10년
-- 가입 24개월 이상 · 세대주만 1순위 (세대원 불가)
-- 남한산성입구역 직선 169m
-- 같은 날 발표: 더샵 트리센트(조합원 자격상실 세대분), 양정엘리온, 호반써밋 초량 (중복 청약 주의)
+- 성년 무주택 세대구성원 · 서울특별시 거주자
+- 보라매역 직선 213m
+- 같은 날 발표: 의정부법조타운지구 S3블록 공공분양주택, 힐스테이트 고덕엘리스트 A34BL (중복 청약 주의)
+- ⚠️ 확인 필요: 납부 비율은 공고문에서 못 읽어 통상 비율로 표시
 
 <p>
-<img src="cards/applyhome-2026000610-2026000610/1.png" width="180">
-<img src="cards/applyhome-2026000610-2026000610/2.png" width="180">
-<img src="cards/applyhome-2026000610-2026000610/3.png" width="180">
-<img src="cards/applyhome-2026000610-2026000610/4.png" width="180">
+<img src="cards/applyhome-2026930054-2026930054/1.png" width="180">
+<img src="cards/applyhome-2026930054-2026930054/2.png" width="180">
+<img src="cards/applyhome-2026930054-2026930054/3.png" width="180">
+<img src="cards/applyhome-2026930054-2026930054/4.png" width="180">
 </p>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
-[아파트 분양] 경기 성남시 중원구 금광동 남한산성입구역 한신더휴 아르크엘
+[불법행위 재공급] 서울 동작구 신대방동 동작 보라매역 프리센트
 
-📅 접수 12.21(월)~12.24(목) · 발표 12.31(목)
-💰 84㎡ 최고 14억 / 주변 매매 중위 13.5억 (8건) (+4% 수준)
-🏦 잔금대출 최대 5.6억(LTV 40%) → 필요 현금 약 8.4억
+📅 접수 12.29(화)~12.30(수) · 발표 1.5(화)
+💰 43㎡ 최고 6.9억 / 주변 매매 중위 13.8억 (14건) (-50% 수준)
+🏦 잔금대출 최대 2.7억(LTV 40%) → 필요 현금 약 4.1억
 🔒 전매 3년 · 실거주 없음 · 재당첨 10년
-✅ 가입 24개월 이상 · 세대주만 1순위 (세대원 불가)
-🚇 남한산성입구역 직선 169m
-⚠️ 같은 날 발표: 더샵 트리센트(조합원 자격상실 세대분), 양정엘리온, 호반써밋 초량 (중복 청약 주의)
+✅ 성년 무주택 세대구성원 · 서울특별시 거주자
+🚇 보라매역 직선 213m
+⚠️ 같은 날 발표: 의정부법조타운지구 S3블록 공공분양주택, 힐스테이트 고덕엘리스트 A34BL (중복 청약 주의)
 
-※ 주변 거래가: 경기 금광동 준공 10년 이내 아파트 매매 실거래, 같은 면적대(±7%), 최근 6개월 신고분 중위값 · 국토교통부. 호가가 아닌 신고된 계약이며, 차익을 보장하지 않습니다.
+※ 주변 거래가: 서울 동작구 아파트 매매 실거래, 같은 면적대(±7%), 최근 6개월 신고분 중위값 · 국토교통부. 호가가 아닌 신고된 계약이며, 차익을 보장하지 않습니다.
 ※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.
 ※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.
 
 출처: 청약홈, 국토교통부 실거래가, 카카오맵
 
-#청약 #메타아재 #내집마련 #경기청약 #중원구
+#청약 #메타아재 #내집마련 #서울청약 #동작구
 ```
 
 </details>
@@ -236,8 +199,8 @@
 
 ### 5. [공공분양] 경기 시흥시 군자동 시흥거모지구 A-10블록 공공분양주택(본청약)
 
-- 접수 12.21(월)~1.5(화) · 마감 D-12 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644)
-- 59㎡ 최고 4.7억 · 주변 매매 중위 4.5억 (235건) (+5% 수준)
+- 접수 12.21(월)~1.5(화) · 마감 D-11 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644)
+- 59㎡ 최고 4.7억 · 주변 매매 중위 4.5억 (238건) (+5% 수준)
 - 잔금대출 최대 3.3억(LTV 70%) → 필요 현금 약 1.4억
 - 전매 3년 · 실거주 3~5년 · 재당첨 10년
 - 가입 12개월 이상 · 납입 12회 · 세대원도 1순위 가능
@@ -257,7 +220,7 @@
 [공공분양] 경기 시흥시 군자동 시흥거모지구 A-10블록 공공분양주택(본청약)
 
 📅 접수 12.21(월)~1.5(화) · 발표 1.15(금)
-💰 59㎡ 최고 4.7억 / 주변 매매 중위 4.5억 (235건) (+5% 수준)
+💰 59㎡ 최고 4.7억 / 주변 매매 중위 4.5억 (238건) (+5% 수준)
 🏦 잔금대출 최대 3.3억(LTV 70%) → 필요 현금 약 1.4억
 🔒 전매 3년 · 실거주 3~5년 · 재당첨 10년
 ✅ 가입 12개월 이상 · 납입 12회 · 세대원도 1순위 가능
@@ -276,43 +239,42 @@
 
 ---
 
-### 6. [공공분양] 경기 평택시 고덕동 힐스테이트 고덕엘리스트 A31BL
+### 6. [아파트 분양] 인천 검단구 왕길동 검단 서해그랑블 라비에
 
-- 접수 12.22(화)~12.24(목) · 오늘 마감 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000640&pblancNo=2026000640)
-- 84㎡ 최고 5.7억 · 주변 매매 중위 5.9억 (269건) (-3% 수준)
-- 잔금대출 최대 4억(LTV 70%) → 필요 현금 약 1.7억
-- 전매 3년 · 실거주 3년 · 재당첨 10년
-- 가입 12개월 이상 · 납입 12회 · 세대원도 1순위 가능
-- 서정리역 직선 2,503m
-- 같은 날 발표: 대전도안 라온프라이빗, 엘리프 진주, 의정부법조타운지구 S1블록 공공분양주택 (중복 청약 주의)
+- 접수 12.28(월)~12.30(수) · 접수 D-3 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616)
+- 84㎡ 최고 6억
+- 잔금대출 최대 4.2억(LTV 70%) → 필요 현금 약 1.8억
+- 전매 6개월 · 실거주 없음 · 재당첨 없음
+- 가입 12개월 이상 · 세대원도 1순위 가능
+- 검단사거리역 직선 454m
+- 같은 날 발표: 괴정역 푸르지오 더 센트럴, 영종에테르자이르네 (중복 청약 주의)
+- ⚠️ 확인 필요: 주변 실거래: 실거래가: 이 API는 아직 '활용신청'이 안 됐거나 승인 대기 중입니다 (공공데이터포털 → 마이페이지 확인) / 납부 비율은 공고문에서 못 읽어 통상 비율로 표시
 
 <p>
-<img src="cards/applyhome-2026000640-2026000640/1.png" width="180">
-<img src="cards/applyhome-2026000640-2026000640/2.png" width="180">
-<img src="cards/applyhome-2026000640-2026000640/3.png" width="180">
-<img src="cards/applyhome-2026000640-2026000640/4.png" width="180">
+<img src="cards/applyhome-2026000616-2026000616/1.png" width="180">
+<img src="cards/applyhome-2026000616-2026000616/2.png" width="180">
+<img src="cards/applyhome-2026000616-2026000616/3.png" width="180">
+<img src="cards/applyhome-2026000616-2026000616/4.png" width="180">
 </p>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
-[공공분양] 경기 평택시 고덕동 힐스테이트 고덕엘리스트 A31BL
+[아파트 분양] 인천 검단구 왕길동 검단 서해그랑블 라비에
 
-📅 접수 12.22(화)~12.24(목) · 발표 1.6(수)
-💰 84㎡ 최고 5.7억 / 주변 매매 중위 5.9억 (269건) (-3% 수준)
-🏦 잔금대출 최대 4억(LTV 70%) → 필요 현금 약 1.7억
-🔒 전매 3년 · 실거주 3년 · 재당첨 10년
-✅ 가입 12개월 이상 · 납입 12회 · 세대원도 1순위 가능
-🚇 서정리역 직선 2,503m
-⚠️ 같은 날 발표: 대전도안 라온프라이빗, 엘리프 진주, 의정부법조타운지구 S1블록 공공분양주택 (중복 청약 주의)
-
-※ 주변 거래가: 경기 고덕동 준공 10년 이내 아파트 매매 실거래, 같은 면적대(±7%), 최근 6개월 신고분 중위값 · 국토교통부. 호가가 아닌 신고된 계약이며, 차익을 보장하지 않습니다.
+📅 접수 12.28(월)~12.30(수) · 발표 1.7(목)
+💰 84㎡ 최고 6억
+🏦 잔금대출 최대 4.2억(LTV 70%) → 필요 현금 약 1.8억
+🔒 전매 6개월 · 실거주 없음 · 재당첨 없음
+✅ 가입 12개월 이상 · 세대원도 1순위 가능
+🚇 검단사거리역 직선 454m
+⚠️ 같은 날 발표: 괴정역 푸르지오 더 센트럴, 영종에테르자이르네 (중복 청약 주의)
 ※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.
 ※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.
 
-출처: 청약홈, 국토교통부 실거래가, 카카오맵
+출처: 청약홈, 카카오맵
 
-#청약 #메타아재 #내집마련 #경기청약 #평택시
+#청약 #메타아재 #내집마련 #인천청약 #검단구
 ```
 
 </details>
@@ -323,13 +285,12 @@
 
 | 유형 | 공고 | 지역 | 일정 | 출처 |
 | --- | --- | --- | --- | --- |
-| 공공분양 | [힐스테이트 고덕엘리스트 A34BL](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000645&pblancNo=2026000645) | 경기 평택시 고덕동 | 접수 12.22(화)~12.24(목) | 청약홈 |
-| 공공분양 | [힐스테이트 고덕엘리스트 A35BL](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000646&pblancNo=2026000646) | 경기 평택시 고덕동 | 접수 12.22(화)~12.24(목) | 청약홈 |
-| 아파트 분양 | [검단 서해그랑블 라비에](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616) | 인천 검단구 왕길동 | 접수 12.28(월)~12.30(수) | 청약홈 |
 | 공공분양 | [수원당수지구 B-3블록 공공분양주택](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648) | 경기 수원시 권선구 당수동 | 접수 12.28(월)~12.30(수) | 청약홈 |
 | 아파트 분양 | [영종에테르자이르네](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628) | 인천 영종구 운남동 | 접수 12.28(월)~12.30(수) | 청약홈 |
 | 아파트 분양 | [지웰 엘리움 양주 덕계역(2회차)](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000642) | 경기 양주시 덕계동 | 접수 12.28(월)~12.30(수) | 청약홈 |
 | 아파트 분양 | [장안 솔렌시아 아파트](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613) | 서울 동대문구 장안동 | 접수 12.31(목)~1.6(수) | 청약홈 |
+| 아파트 분양 | [디에이치 반포124](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608) | 서울 서초구 반포동 | 접수 1.4(월)~1.7(목) | 청약홈 |
+| 아파트 분양 | [서대문포레스트힐 중앙하이츠](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000652&pblancNo=2026000652) | 서울 서대문구 홍은동 | 접수 1.4(월)~1.7(목) | 청약홈 |
 | 아파트 분양 | [영등포자이 디그니티(조합원 취소분)](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000651&pblancNo=2026000651) | 서울 영등포구 양평동1가 | 접수 1.4(월)~1.6(수) | 청약홈 |
 | 분양주택 | [[정정공고]수원당수 B-3블록 공공분양주택](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061239&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027) | 경기 | 마감 12.30(수) | LH |
 | 분양주택 | [[정정공고]시흥거모 A-10블록 공공분양주택](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061230&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027) | 경기 | 마감 1.5(화) | LH |
@@ -340,13 +301,14 @@
 | 행복주택(신혼희망) | [서울양원S2BL 신혼희망타운 행복주택 예비입주자 모집](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021143&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026) | 서울 | 마감 1.6(수) | LH |
 | 행복주택(신혼희망) | [수원당수 A-5블록 신혼희망타운 행복주택 예비입주자 모집](https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021238&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026) | 경기 | 마감 1.7(목) | LH |
 | 행복주택 | [2026년 3차 행복주택](https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315316) | 서울 | 공고 12.23(수) | SH |
+| 도시형생활주택 | [2026년 제2차 일반주택형 미리내집](https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315491) | 서울 | 공고 12.24(목) | SH |
 | 수요자맞춤형 | [동작구 신혼부부(수요자맞춤형)주택 잔여세대](https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314821) | 서울 | 공고 12.14(월) | SH |
 
 <details><summary>데이터 연결 상태 (문제가 있을 때만 보세요)</summary>
 
 | 경로 | 상태 |
 | --- | --- |
-| 청약홈 | OK 370건 |
+| 청약홈 | OK 373건 |
 | 마이홈 | 건너뜀: 마이홈: NODATA_ERROR |
 | LH | OK 8건 |
 | 서울 SH | OK 8건 |

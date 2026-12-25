@@ -1,0 +1,48 @@
+{
+  "address": "인천광역시 검단구 왕길동 산 136번지 일원",
+  "total_households": 620,
+  "supply_count": 620,
+  "payment": {
+    "contract_pct": 10,
+    "middle_pct": 60,
+    "balance_pct": 35,
+    "middle_count": 6
+  },
+  "middle_loan": {
+    "group_loan": null,
+    "interest": null,
+    "note": "중도금 대출을 원할 시 지정된 금융기관과 별도 체결"
+  },
+  "resale_limit": "6개월",
+  "residence_duty": "없음",
+  "rewin_limit": "없음",
+  "residence_requirement": "인천광역시 거주자 우선",
+  "who": "인천광역시 및 수도권 거주자",
+  "income_asset": "소득 100%~160% 이하·부동산 3억 3,100만원 이하",
+  "layout": {
+    "bay": null,
+    "type": null,
+    "note": null
+  },
+  "rents": [],
+  "lease_term": null,
+  "conversion": null,
+  "schedule": {
+    "announce": "2026-12-18",
+    "receipt_start": "2026-12-28",
+    "receipt_end": "2026-12-30",
+    "docs": "2027-01-08",
+    "winner": "2027-01-07",
+    "contract_start": "2027-01-18",
+    "contract_end": "2027-01-20",
+    "move_in": "2030-10"
+  },
+  "highlights": [
+    "비규제지역 민간택지 분양가상한제 미적용",
+    "전매제한 기간 6개월",
+    "총 620세대 일반분양"
+  ],
+  "_model": "gemini-3.5-flash-lite",
+  "_source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000616&pblancNo=2026000616&atchmnflSeqNo=2050508&atchmnflSn=6",
+  "_hash": "3e13d1291246"
+}

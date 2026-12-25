@@ -8,9 +8,9 @@
   "source": "청약홈",
   "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930052&pblancNo=2026930052",
   "schedule_text": "접수 12.28(월)",
-  "dday": "접수 D-4",
+  "dday": "접수 D-3",
   "facts": [
-    "84㎡ 최고 4.9억 · 주변 매매 중위 5억 (972건) (-3% 수준)",
+    "84㎡ 최고 4.9억 · 주변 매매 중위 5억 (973건) (-3% 수준)",
     "잔금대출 최대 3.4억(LTV 70%) → 필요 현금 약 1.5억",
     "전매 없음 · 실거주 없음 · 재당첨 없음",
     "성년 무주택 세대구성원 · 경기도 평택시 거주자",
@@ -24,7 +24,7 @@
     "입지·상품성",
     "일정"
   ],
-  "caption": "[불법행위 재공급] 경기 평택시 평택지제역자이\n\n📅 접수 12.28(월) · 발표 1.4(월)\n💰 84㎡ 최고 4.9억 / 주변 매매 중위 5억 (972건) (-3% 수준)\n🏦 잔금대출 최대 3.4억(LTV 70%) → 필요 현금 약 1.5억\n🔒 전매 없음 · 실거주 없음 · 재당첨 없음\n✅ 성년 무주택 세대구성원 · 경기도 평택시 거주자\n🚇 평택지제역 직선 1,001m\n⚠️ 같은 날 발표: 아르뮤제자이, 해링턴 플레이스 문래, 힐스테이트 고덕엘리스트 A35BL (중복 청약 주의)\n\n※ 주변 거래가: 경기 평택시 준공 10년 이내 아파트 매매 실거래, 같은 면적대(±7%), 최근 6개월 신고분 중위값 · 국토교통부. 호가가 아닌 신고된 계약이며, 차익을 보장하지 않습니다.\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: 청약홈, 국토교통부 실거래가, 카카오맵\n\n#청약 #메타아재 #내집마련 #경기청약 #평택시",
+  "caption": "[불법행위 재공급] 경기 평택시 평택지제역자이\n\n📅 접수 12.28(월) · 발표 1.4(월)\n💰 84㎡ 최고 4.9억 / 주변 매매 중위 5억 (973건) (-3% 수준)\n🏦 잔금대출 최대 3.4억(LTV 70%) → 필요 현금 약 1.5억\n🔒 전매 없음 · 실거주 없음 · 재당첨 없음\n✅ 성년 무주택 세대구성원 · 경기도 평택시 거주자\n🚇 평택지제역 직선 1,001m\n⚠️ 같은 날 발표: 아르뮤제자이, 해링턴 플레이스 문래, 힐스테이트 고덕엘리스트 A35BL (중복 청약 주의)\n\n※ 주변 거래가: 경기 평택시 준공 10년 이내 아파트 매매 실거래, 같은 면적대(±7%), 최근 6개월 신고분 중위값 · 국토교통부. 호가가 아닌 신고된 계약이며, 차익을 보장하지 않습니다.\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: 청약홈, 국토교통부 실거래가, 카카오맵\n\n#청약 #메타아재 #내집마련 #경기청약 #평택시",
   "alt_texts": [
     "평택지제역자이 자금 계획",
     "평택지제역자이 청약 자격과 규제",
@@ -43,74 +43,7 @@
     "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026930052-2026930052/3.png",
     "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026930052-2026930052/4.png"
   ],
-  "created_at": "2026-12-24T11:51:23+09:00",
+  "created_at": "2026-12-25T11:42:04+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 2,
-  "reels": {
-    "headline": [
-      "평택지제역자이 불법행위 재공급",
-      "경기도 평택시 무주택자 주목해요"
-    ],
-    "sentences": [
-      {
-        "text": "평택지제역자이 불법행위 재공급 청약이 나왔습니다.",
-        "emotion": "surprised",
-        "caption": [
-          "평택지제역자이",
-          "불법행위 재공급"
-        ],
-        "badge": "접수 D-4"
-      },
-      {
-        "text": "분양가는 84제곱미터 최고 4.9억원이고 잔금대출은 최대 3.4억원까지 가능해요.",
-        "emotion": "thinking",
-        "caption": [
-          "최고 4.9억",
-          "대출 3.4억"
-        ],
-        "badge": "분양가"
-      },
-      {
-        "text": "성년인 무주택 세대구성원이면서 경기도 평택시에 거주하면 신청할 수 있습니다.",
-        "emotion": "smile",
-        "caption": [
-          "무주택 세대",
-          "평택시 거주자"
-        ],
-        "badge": "자격"
-      },
-      {
-        "text": "접수일은 12월 28일 월요일에 진행됩니다.",
-        "emotion": "serious",
-        "caption": [
-          "접수",
-          "12.28 월요일"
-        ],
-        "badge": "일정"
-      },
-      {
-        "text": "같은 날 발표되는 다른 단지와 중복 청약은 안 되니 주의하세요.",
-        "emotion": "worried",
-        "caption": [
-          "중복 청약",
-          "주의"
-        ],
-        "badge": "주의"
-      }
-    ],
-    "credit": "자료: 청약홈",
-    "source": "ai:gemini-3.5-flash-lite",
-    "backgrounds": [
-      "cards/applyhome-2026930052-2026930052/1.png",
-      "cards/applyhome-2026930052-2026930052/2.png",
-      "cards/applyhome-2026930052-2026930052/3.png"
-    ],
-    "background_blur": 26,
-    "video_path": "reels/20261224/draft02.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261224/draft02.mp4",
-    "cover_path": "reels/20261224/draft02_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261224/draft02_cover.jpg",
-    "duration": 21.47,
-    "rendered_at": "2026-12-24T12:43:56+09:00"
-  }
+  "number": 2
 }
