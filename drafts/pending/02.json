@@ -8,7 +8,7 @@
   "source": "청약홈",
   "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930052&pblancNo=2026930052",
   "schedule_text": "접수 12.28(월)",
-  "dday": "접수 D-3",
+  "dday": "접수 D-2",
   "facts": [
     "84㎡ 최고 4.9억 · 주변 매매 중위 5억 (973건) (-3% 수준)",
     "잔금대출 최대 3.4억(LTV 70%) → 필요 현금 약 1.5억",
@@ -43,74 +43,7 @@
     "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026930052-2026930052/3.png",
     "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026930052-2026930052/4.png"
   ],
-  "created_at": "2026-12-25T11:42:04+09:00",
+  "created_at": "2026-12-26T11:29:44+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 2,
-  "reels": {
-    "headline": [
-      "평택지제역자이 불법행위",
-      "재공급 청약 정보 확인하세요"
-    ],
-    "sentences": [
-      {
-        "text": "평택지제역자이 불법행위 재공급 공고가 나왔습니다.",
-        "emotion": "surprised",
-        "caption": [
-          "평택지제역자이",
-          "불법행위 재공급"
-        ],
-        "badge": "불법행위 재공급"
-      },
-      {
-        "text": "최고 분양가는 사억 구천만 원이고 필요 현금은 약 일억 오천만 원이에요.",
-        "emotion": "serious",
-        "caption": [
-          "분양가 4.9억",
-          "필요 현금 1.5억"
-        ],
-        "badge": "돈 정보"
-      },
-      {
-        "text": "경기도 평택시에 사는 성년 무주택 세대구성원이면 신청할 수 있습니다.",
-        "emotion": "thinking",
-        "caption": [
-          "평택시 거주",
-          "성년 무주택"
-        ],
-        "badge": "자격 조건"
-      },
-      {
-        "text": "접수일은 십이월 이십팔일 월요일이라서 일정을 꼭 확인해야 해요.",
-        "emotion": "serious",
-        "caption": [
-          "접수 12.28",
-          "월요일"
-        ],
-        "badge": "접수 일정"
-      },
-      {
-        "text": "같은 날에 발표하는 다른 단지와 중복 청약하면 안 되니 주의하세요.",
-        "emotion": "worried",
-        "caption": [
-          "같은 날 발표",
-          "중복 청약 주의"
-        ],
-        "badge": "주의 사항"
-      }
-    ],
-    "credit": "자료: 청약홈",
-    "source": "ai:gemini-3.5-flash-lite",
-    "backgrounds": [
-      "cards/applyhome-2026930052-2026930052/1.png",
-      "cards/applyhome-2026930052-2026930052/2.png",
-      "cards/applyhome-2026930052-2026930052/3.png"
-    ],
-    "background_blur": 26,
-    "video_path": "reels/20261225/draft02.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261225/draft02.mp4",
-    "cover_path": "reels/20261225/draft02_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261225/draft02_cover.jpg",
-    "duration": 20.29,
-    "rendered_at": "2026-12-25T12:24:14+09:00"
-  }
+  "number": 2
 }

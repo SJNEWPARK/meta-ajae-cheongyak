@@ -20,13 +20,13 @@
 
 ---
 
-## 오늘의 카드 (2026-12-25 12:25 기준)
+## 오늘의 카드 (2026-12-26 11:29 기준)
 
 **6세트**가 올리기를 기다리고 있습니다.
 
 ### 1. [무순위 줍줍] 경기 안산시 상록구 성포동 아르뮤제자이
 
-- 접수 12.28(월) · 접수 D-3 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910326&pblancNo=2026910326)
+- 접수 12.28(월) · 접수 D-2 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910326&pblancNo=2026910326)
 - 84㎡ 최고 11.1억 · 주변 매매 중위 7.8억 (11건) (+42% 수준)
 - 잔금대출 최대 6억(LTV 70%) → 필요 현금 약 5억
 - 전매 6개월 · 실거주 없음 · 재당첨 3년
@@ -40,18 +40,6 @@
 <img src="cards/applyhome-2026910326-2026910326/3.png" width="180">
 <img src="cards/applyhome-2026910326-2026910326/4.png" width="180">
 </p>
-
-▶ [릴스 20초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261225/draft01.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261225/draft01_cover.jpg" width="110">
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 안산 성포동 아르뮤제자이 / 무순위 줍줍 청약 정보 확인해요
-- 1. 경기도 안산시 상록구 성포동에 아르뮤제자이 무순위 줍줍 공고가 나왔습니다.  _(자막: 안산 성포동 / 아르뮤제자이 무순위 · 표정: `smile`)_
-- 2. 분양가는 84㎡ 최고 11.1억 원이고 잔금대출은 최대 6억 원까지 가능해요.  _(자막: 84㎡ 최고 11.1억 / 잔금대출 최대 6억 · 표정: `thinking`)_
-- 3. 전국에 거주하는 성년 무주택세대구성원이라면 누구나 신청할 수 있습니다.  _(자막: 전국 거주 / 무주택세대구성원 · 표정: `happy`)_
-- 4. 접수일은 12월 28일 월요일이며 같은 날 발표하는 다른 단지와 중복 청약은 안 돼요.  _(자막: 접수 12.28(월) / 중복 청약 주의 · 표정: `serious`)_
-
-</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
@@ -81,7 +69,7 @@
 
 ### 2. [불법행위 재공급] 경기 평택시 평택지제역자이
 
-- 접수 12.28(월) · 접수 D-3 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930052&pblancNo=2026930052)
+- 접수 12.28(월) · 접수 D-2 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930052&pblancNo=2026930052)
 - 84㎡ 최고 4.9억 · 주변 매매 중위 5억 (973건) (-3% 수준)
 - 잔금대출 최대 3.4억(LTV 70%) → 필요 현금 약 1.5억
 - 전매 없음 · 실거주 없음 · 재당첨 없음
@@ -95,19 +83,6 @@
 <img src="cards/applyhome-2026930052-2026930052/3.png" width="180">
 <img src="cards/applyhome-2026930052-2026930052/4.png" width="180">
 </p>
-
-▶ [릴스 20초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261225/draft02.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261225/draft02_cover.jpg" width="110">
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 평택지제역자이 불법행위 / 재공급 청약 정보 확인하세요
-- 1. 평택지제역자이 불법행위 재공급 공고가 나왔습니다.  _(자막: 평택지제역자이 / 불법행위 재공급 · 표정: `surprised`)_
-- 2. 최고 분양가는 사억 구천만 원이고 필요 현금은 약 일억 오천만 원이에요.  _(자막: 분양가 4.9억 / 필요 현금 1.5억 · 표정: `serious`)_
-- 3. 경기도 평택시에 사는 성년 무주택 세대구성원이면 신청할 수 있습니다.  _(자막: 평택시 거주 / 성년 무주택 · 표정: `thinking`)_
-- 4. 접수일은 십이월 이십팔일 월요일이라서 일정을 꼭 확인해야 해요.  _(자막: 접수 12.28 / 월요일 · 표정: `serious`)_
-- 5. 같은 날에 발표하는 다른 단지와 중복 청약하면 안 되니 주의하세요.  _(자막: 같은 날 발표 / 중복 청약 주의 · 표정: `worried`)_
-
-</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
@@ -137,7 +112,7 @@
 
 ### 3. [무순위 줍줍] 서울 영등포구 문래동3가 해링턴 플레이스 문래
 
-- 접수 12.28(월) · 접수 D-3 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910327&pblancNo=2026910327)
+- 접수 12.28(월) · 접수 D-2 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910327&pblancNo=2026910327)
 - 84㎡ 최고 18.3억 · 주변 매매 중위 16억 (15건) (+14% 수준)
 - 잔금대출 최대 4억(LTV 40%) → 필요 현금 약 14.3억
 - 전매 3년 · 실거주 없음 · 재당첨 10년
@@ -151,18 +126,6 @@
 <img src="cards/applyhome-2026910327-2026910327/3.png" width="180">
 <img src="cards/applyhome-2026910327-2026910327/4.png" width="180">
 </p>
-
-▶ [릴스 27초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261225/draft03.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261225/draft03_cover.jpg" width="110">
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 해링턴 플레이스 문래 / 무순위 줍줍 청약 정보 확인해요
-- 1. 서울 영등포구 문래동3가에 위치한 해링턴 플레이스 문래 무순위 줍줍 공고가 나왔습니다.  _(자막: 서울 영등포구 / 해링턴 플레이스 문래 · 표정: `smile`)_
-- 2. 공급 금액은 84제곱미터 최고 18억3천만 원이며 잔금대출 최대 4억 원을 제외하면 필요 현금은 약 14억3천만 원입니다.  _(자막: 최고 18.3억 원 / 필요 현금 약 14.3억 원 · 표정: `serious`)_
-- 3. 수도권에 거주하는 성년 무주택 세대구성원이라면 신청할 수 있고 전매 제한은 3년이며 실거주 의무는 없습니다.  _(자막: 수도권 거주 / 무주택 세대구성원 · 표정: `thinking`)_
-- 4. 접수일은 12월 28일 월요일이며 같은 날 발표되는 다른 단지와 중복 청약이 불가능하니 주의하셔야 합니다.  _(자막: 접수 12.28 월요일 / 중복 청약 주의 · 표정: `surprised`)_
-
-</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
@@ -192,7 +155,7 @@
 
 ### 4. [불법행위 재공급] 서울 동작구 신대방동 동작 보라매역 프리센트
 
-- 접수 12.29(화)~12.30(수) · 접수 D-4 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930054&pblancNo=2026930054)
+- 접수 12.29(화)~12.30(수) · 접수 D-3 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930054&pblancNo=2026930054)
 - 43㎡ 최고 6.9억 · 주변 매매 중위 13.8억 (14건) (-50% 수준)
 - 잔금대출 최대 2.7억(LTV 40%) → 필요 현금 약 4.1억
 - 전매 3년 · 실거주 없음 · 재당첨 10년
@@ -236,7 +199,7 @@
 
 ### 5. [공공분양] 경기 시흥시 군자동 시흥거모지구 A-10블록 공공분양주택(본청약)
 
-- 접수 12.21(월)~1.5(화) · 마감 D-11 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644)
+- 접수 12.21(월)~1.5(화) · 마감 D-10 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644)
 - 59㎡ 최고 4.7억 · 주변 매매 중위 4.5억 (238건) (+5% 수준)
 - 잔금대출 최대 3.3억(LTV 70%) → 필요 현금 약 1.4억
 - 전매 3년 · 실거주 3~5년 · 재당첨 10년
@@ -278,7 +241,7 @@
 
 ### 6. [아파트 분양] 인천 검단구 왕길동 검단 서해그랑블 라비에
 
-- 접수 12.28(월)~12.30(수) · 접수 D-3 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616)
+- 접수 12.28(월)~12.30(수) · 접수 D-2 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616)
 - 84㎡ 최고 6억
 - 잔금대출 최대 4.2억(LTV 70%) → 필요 현금 약 1.8억
 - 전매 6개월 · 실거주 없음 · 재당첨 없음

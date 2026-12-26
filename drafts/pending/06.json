@@ -8,7 +8,7 @@
   "source": "청약홈",
   "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616",
   "schedule_text": "접수 12.28(월)~12.30(수)",
-  "dday": "접수 D-3",
+  "dday": "접수 D-2",
   "facts": [
     "84㎡ 최고 6억",
     "잔금대출 최대 4.2억(LTV 70%) → 필요 현금 약 1.8억",
@@ -46,7 +46,7 @@
     "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026000616-2026000616/3.png",
     "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026000616-2026000616/4.png"
   ],
-  "created_at": "2026-12-25T11:42:38+09:00",
+  "created_at": "2026-12-26T11:29:59+09:00",
   "used_model": "gemini-3.5-flash-lite",
   "number": 6
 }

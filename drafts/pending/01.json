@@ -8,7 +8,7 @@
   "source": "청약홈",
   "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910326&pblancNo=2026910326",
   "schedule_text": "접수 12.28(월)",
-  "dday": "접수 D-3",
+  "dday": "접수 D-2",
   "facts": [
     "84㎡ 최고 11.1억 · 주변 매매 중위 7.8억 (11건) (+42% 수준)",
     "잔금대출 최대 6억(LTV 70%) → 필요 현금 약 5억",
@@ -43,65 +43,7 @@
     "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910326-2026910326/3.png",
     "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910326-2026910326/4.png"
   ],
-  "created_at": "2026-12-25T11:41:55+09:00",
+  "created_at": "2026-12-26T11:29:38+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 1,
-  "reels": {
-    "headline": [
-      "안산 성포동 아르뮤제자이",
-      "무순위 줍줍 청약 정보 확인해요"
-    ],
-    "sentences": [
-      {
-        "text": "경기도 안산시 상록구 성포동에 아르뮤제자이 무순위 줍줍 공고가 나왔습니다.",
-        "emotion": "smile",
-        "caption": [
-          "안산 성포동",
-          "아르뮤제자이 무순위"
-        ],
-        "badge": "무순위 줍줍"
-      },
-      {
-        "text": "분양가는 84㎡ 최고 11.1억 원이고 잔금대출은 최대 6억 원까지 가능해요.",
-        "emotion": "thinking",
-        "caption": [
-          "84㎡ 최고 11.1억",
-          "잔금대출 최대 6억"
-        ],
-        "badge": "분양가"
-      },
-      {
-        "text": "전국에 거주하는 성년 무주택세대구성원이라면 누구나 신청할 수 있습니다.",
-        "emotion": "happy",
-        "caption": [
-          "전국 거주",
-          "무주택세대구성원"
-        ],
-        "badge": "자격요건"
-      },
-      {
-        "text": "접수일은 12월 28일 월요일이며 같은 날 발표하는 다른 단지와 중복 청약은 안 돼요.",
-        "emotion": "serious",
-        "caption": [
-          "접수 12.28(월)",
-          "중복 청약 주의"
-        ],
-        "badge": "접수일정"
-      }
-    ],
-    "credit": "자료: 청약홈",
-    "source": "ai:gemini-3.5-flash-lite",
-    "backgrounds": [
-      "cards/applyhome-2026910326-2026910326/1.png",
-      "cards/applyhome-2026910326-2026910326/2.png",
-      "cards/applyhome-2026910326-2026910326/3.png"
-    ],
-    "background_blur": 26,
-    "video_path": "reels/20261225/draft01.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261225/draft01.mp4",
-    "cover_path": "reels/20261225/draft01_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261225/draft01_cover.jpg",
-    "duration": 20.38,
-    "rendered_at": "2026-12-25T12:23:09+09:00"
-  }
+  "number": 1
 }
