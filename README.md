@@ -20,7 +20,7 @@
 
 ---
 
-## 오늘의 카드 (2026-12-26 11:29 기준)
+## 오늘의 카드 (2026-12-26 12:24 기준)
 
 **6세트**가 올리기를 기다리고 있습니다.
 
@@ -40,6 +40,19 @@
 <img src="cards/applyhome-2026910326-2026910326/3.png" width="180">
 <img src="cards/applyhome-2026910326-2026910326/4.png" width="180">
 </p>
+
+▶ [릴스 21초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261226/draft01.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261226/draft01_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 안산 성포동 아르뮤제자이 / 무순위 줍줍 청약 정보 확인하세요
+- 1. 안산 성포동에 아르뮤제자이 무순위 줍줍 공고가 나왔습니다.  _(자막: 안산 성포동 아르뮤제자이 / 무순위 줍줍 공고 · 표정: `surprised`)_
+- 2. 84타입 분양가는 최고 11억 1천만 원이고 필요 현금은 약 5억 원이에요.  _(자막: 분양가 최고 11.1억 / 필요 현금 약 5억 원 · 표정: `serious`)_
+- 3. 전국에 거주하는 성년 무주택세대구성원이라면 누구나 신청할 수 있어요.  _(자막: 전국 거주 성년 / 무주택세대구성원 · 표정: `smile`)_
+- 4. 접수일은 12월 28일 월요일이라서 일정을 꼭 확인하셔야 합니다.  _(자막: 접수일 12월 28일 / 일정 확인 필수 · 표정: `thinking`)_
+- 5. 같은 날 발표하는 다른 단지와 중복 청약이 안 되니 주의해 주세요.  _(자막: 같은 날 발표 단지 / 중복 청약 주의 · 표정: `worried`)_
+
+</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
@@ -84,6 +97,18 @@
 <img src="cards/applyhome-2026930052-2026930052/4.png" width="180">
 </p>
 
+▶ [릴스 21초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261226/draft02.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261226/draft02_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 평택지제역자이 불법행위 재공급 / 접수 12.28(월) 일정 확인하세요
+- 1. 이번에 경기 평택시 평택지제역자이 불법행위 재공급 공고가 나왔습니다.  _(자막: 경기 평택시 / 평택지제역자이 불법행위 재공급 · 표정: `surprised`)_
+- 2. 분양가는 84제곱미터 최고 4.9억 원이며 잔금대출은 최대 3.4억 원까지 가능해요.  _(자막: 84제곱미터 최고 4.9억 원 / 잔금대출 최대 3.4억 원 · 표정: `serious`)_
+- 3. 성년인 무주택 세대구성원이면서 경기도 평택시에 거주하는 분이 신청할 수 있습니다.  _(자막: 성년 무주택 세대구성원 / 경기도 평택시 거주자 · 표정: `thinking`)_
+- 4. 접수일은 12월 28일 월요일이며 같은 날 발표하는 단지와 중복 청약을 주의해야 해요.  _(자막: 접수 12.28(월) / 중복 청약 주의 · 표정: `worried`)_
+
+</details>
+
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
@@ -126,6 +151,19 @@
 <img src="cards/applyhome-2026910327-2026910327/3.png" width="180">
 <img src="cards/applyhome-2026910327-2026910327/4.png" width="180">
 </p>
+
+▶ [릴스 28초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261226/draft03.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261226/draft03_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 영등포 해링턴플레이스문래 / 무순위 청약 조건과 일정 확인하세요
+- 1. 서울 영등포구 문래동3가 해링턴 플레이스 문래 무순위 줍줍 공고입니다.  _(자막: 영등포 해링턴 플레이스 / 문래 무순위 줍줍 공고 · 표정: `happy`)_
+- 2. 84제곱미터 분양가는 최고 18억 3천만 원이며 잔금대출 최대 4억 원을 제외하면 필요 현금은 약 14억 3천만 원입니다.  _(자막: 최고 18.3억 원 / 필요 현금 약 14.3억 원 · 표정: `serious`)_
+- 3. 청약 자격은 수도권에 거주하는 성년 무주택 세대구성원이라면 누구나 신청할 수 있어요.  _(자막: 수도권 거주 성년 / 무주택 세대구성원 · 표정: `smile`)_
+- 4. 접수일은 12월 28일 월요일이며 전매제한 3년과 재당첨제한 10년이 적용됩니다.  _(자막: 접수 12.28(월) / 전매 3년·재당첨 10년 · 표정: `thinking`)_
+- 5. 같은 날 발표되는 다른 단지와 중복 청약이 불가능하니 주의하시기 바랍니다.  _(자막: 같은 날 발표 단지 / 중복 청약 주의 · 표정: `worried`)_
+
+</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 

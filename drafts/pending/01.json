@@ -45,5 +45,72 @@
   ],
   "created_at": "2026-12-26T11:29:38+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 1
+  "number": 1,
+  "reels": {
+    "headline": [
+      "안산 성포동 아르뮤제자이",
+      "무순위 줍줍 청약 정보 확인하세요"
+    ],
+    "sentences": [
+      {
+        "text": "안산 성포동에 아르뮤제자이 무순위 줍줍 공고가 나왔습니다.",
+        "emotion": "surprised",
+        "caption": [
+          "안산 성포동 아르뮤제자이",
+          "무순위 줍줍 공고"
+        ],
+        "badge": "무순위 줍줍"
+      },
+      {
+        "text": "84타입 분양가는 최고 11억 1천만 원이고 필요 현금은 약 5억 원이에요.",
+        "emotion": "serious",
+        "caption": [
+          "분양가 최고 11.1억",
+          "필요 현금 약 5억 원"
+        ],
+        "badge": "분양가"
+      },
+      {
+        "text": "전국에 거주하는 성년 무주택세대구성원이라면 누구나 신청할 수 있어요.",
+        "emotion": "smile",
+        "caption": [
+          "전국 거주 성년",
+          "무주택세대구성원"
+        ],
+        "badge": "신청 자격"
+      },
+      {
+        "text": "접수일은 12월 28일 월요일이라서 일정을 꼭 확인하셔야 합니다.",
+        "emotion": "thinking",
+        "caption": [
+          "접수일 12월 28일",
+          "일정 확인 필수"
+        ],
+        "badge": "청약 일정"
+      },
+      {
+        "text": "같은 날 발표하는 다른 단지와 중복 청약이 안 되니 주의해 주세요.",
+        "emotion": "worried",
+        "caption": [
+          "같은 날 발표 단지",
+          "중복 청약 주의"
+        ],
+        "badge": "주의 사항"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026910326-2026910326/1.png",
+      "cards/applyhome-2026910326-2026910326/2.png",
+      "cards/applyhome-2026910326-2026910326/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261226/draft01.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261226/draft01.mp4",
+    "cover_path": "reels/20261226/draft01_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261226/draft01_cover.jpg",
+    "duration": 21.22,
+    "rendered_at": "2026-12-26T12:21:57+09:00"
+  }
 }

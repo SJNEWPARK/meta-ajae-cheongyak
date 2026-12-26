@@ -45,5 +45,63 @@
   ],
   "created_at": "2026-12-26T11:29:44+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 2
+  "number": 2,
+  "reels": {
+    "headline": [
+      "평택지제역자이 불법행위 재공급",
+      "접수 12.28(월) 일정 확인하세요"
+    ],
+    "sentences": [
+      {
+        "text": "이번에 경기 평택시 평택지제역자이 불법행위 재공급 공고가 나왔습니다.",
+        "emotion": "surprised",
+        "caption": [
+          "경기 평택시",
+          "평택지제역자이 불법행위 재공급"
+        ],
+        "badge": "불법행위 재공급"
+      },
+      {
+        "text": "분양가는 84제곱미터 최고 4.9억 원이며 잔금대출은 최대 3.4억 원까지 가능해요.",
+        "emotion": "serious",
+        "caption": [
+          "84제곱미터 최고 4.9억 원",
+          "잔금대출 최대 3.4억 원"
+        ],
+        "badge": "분양가"
+      },
+      {
+        "text": "성년인 무주택 세대구성원이면서 경기도 평택시에 거주하는 분이 신청할 수 있습니다.",
+        "emotion": "thinking",
+        "caption": [
+          "성년 무주택 세대구성원",
+          "경기도 평택시 거주자"
+        ],
+        "badge": "청약 자격"
+      },
+      {
+        "text": "접수일은 12월 28일 월요일이며 같은 날 발표하는 단지와 중복 청약을 주의해야 해요.",
+        "emotion": "worried",
+        "caption": [
+          "접수 12.28(월)",
+          "중복 청약 주의"
+        ],
+        "badge": "일정 및 주의"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026930052-2026930052/1.png",
+      "cards/applyhome-2026930052-2026930052/2.png",
+      "cards/applyhome-2026930052-2026930052/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261226/draft02.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261226/draft02.mp4",
+    "cover_path": "reels/20261226/draft02_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261226/draft02_cover.jpg",
+    "duration": 21.34,
+    "rendered_at": "2026-12-26T12:23:10+09:00"
+  }
 }
