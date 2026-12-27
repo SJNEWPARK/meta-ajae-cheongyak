@@ -45,5 +45,71 @@
   ],
   "created_at": "2026-12-27T10:45:59+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 1
+  "number": 1,
+  "reels": {
+    "headline": [
+      "경기 안산 아르뮤제자이",
+      "무순위 줍줍 청약 정보 확인하세요"
+    ],
+    "sentences": [
+      {
+        "text": "경기 안산시 상록구 성포동에 위치한 아르뮤제자이 무순위 청약 공고입니다.",
+        "emotion": "smile",
+        "caption": [
+          "경기 안산시 상록구 성포동",
+          "아르뮤제자이 무순위 청약"
+        ],
+        "badge": "무순위 줍줍"
+      },
+      {
+        "text": "분양가는 84제곱미터 최고 11억 원대이며 잔금대출 최대 6억 원을 제외하면 필요 현금은 약 5억 원입니다.",
+        "emotion": "thinking",
+        "caption": [
+          "최고 11억 원대",
+          "필요 현금 약 5억 원"
+        ],
+        "badge": "분양가"
+      },
+      {
+        "text": "전국에 거주하는 성년 무주택세대구성원이라면 누구나 청약하실 수 있습니다.",
+        "emotion": "smile",
+        "caption": [
+          "전국 거주",
+          "성년 무주택세대구성원"
+        ],
+        "badge": "신청 자격"
+      },
+      {
+        "text": "접수일은 12월 28일 월요일 하루 동안 진행됩니다.",
+        "emotion": "serious",
+        "caption": [
+          "접수일 12.28(월)"
+        ],
+        "badge": "접수 일정"
+      },
+      {
+        "text": "같은 날 발표되는 다른 단지와 중복 청약이 불가하니 주의하시기 바랍니다.",
+        "emotion": "worried",
+        "caption": [
+          "같은 날 발표 단지",
+          "중복 청약 주의"
+        ],
+        "badge": "주의사항"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026910326-2026910326/1.png",
+      "cards/applyhome-2026910326-2026910326/2.png",
+      "cards/applyhome-2026910326-2026910326/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261227/draft01.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261227/draft01.mp4",
+    "cover_path": "reels/20261227/draft01_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261227/draft01_cover.jpg",
+    "duration": 24.07,
+    "rendered_at": "2026-12-27T11:51:45+09:00"
+  }
 }

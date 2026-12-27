@@ -45,5 +45,72 @@
   ],
   "created_at": "2026-12-27T10:46:12+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 3
+  "number": 3,
+  "reels": {
+    "headline": [
+      "해링턴 플레이스 문래",
+      "무순위 줍줍 공고 확인해요"
+    ],
+    "sentences": [
+      {
+        "text": "서울 영등포구 문래동3가 해링턴 플레이스 문래 무순위 줍줍 공고입니다.",
+        "emotion": "surprised",
+        "caption": [
+          "해링턴 플레이스 문래",
+          "무순위 줍줍 공고"
+        ],
+        "badge": "무순위 줍줍"
+      },
+      {
+        "text": "84제곱미터 분양가는 최고 18억 3천만 원이고 필요 현금은 약 14억 3천만 원이에요.",
+        "emotion": "serious",
+        "caption": [
+          "최고 18.3억",
+          "필요 현금 14.3억"
+        ],
+        "badge": "분양가"
+      },
+      {
+        "text": "수도권에 거주하는 성년 무주택 세대구성원이라면 신청할 수 있어요.",
+        "emotion": "smile",
+        "caption": [
+          "수도권 거주",
+          "성년 무주택 세대구성원"
+        ],
+        "badge": "청약 자격"
+      },
+      {
+        "text": "접수일은 12월 28일 월요일이니까 일정을 꼭 확인해 주세요.",
+        "emotion": "thinking",
+        "caption": [
+          "접수 12.28(월)",
+          "일정 확인"
+        ],
+        "badge": "청약 일정"
+      },
+      {
+        "text": "같은 날 발표하는 다른 단지와 중복 청약하면 안 되니 주의하세요.",
+        "emotion": "worried",
+        "caption": [
+          "같은 날 발표",
+          "중복 청약 주의"
+        ],
+        "badge": "주의 사항"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026910327-2026910327/1.png",
+      "cards/applyhome-2026910327-2026910327/2.png",
+      "cards/applyhome-2026910327-2026910327/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261227/draft03.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261227/draft03.mp4",
+    "cover_path": "reels/20261227/draft03_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261227/draft03_cover.jpg",
+    "duration": 22.54,
+    "rendered_at": "2026-12-27T11:54:05+09:00"
+  }
 }
