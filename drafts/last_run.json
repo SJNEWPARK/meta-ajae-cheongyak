@@ -1,33 +1,17 @@
 {
  "status": {
-  "청약홈": "OK 370건",
+  "청약홈": "OK 371건",
   "마이홈": "건너뜀: 마이홈: NODATA_ERROR",
-  "LH": "OK 8건",
+  "LH": "OK 10건",
   "서울 SH": "OK 8건",
   "실거래가": "키 있음",
   "공고문 읽기(Gemini)": "켜짐",
   "입지": "카카오맵"
  },
- "active": 24,
+ "active": 26,
  "made": 6,
  "skipped_published": 0,
  "list_only": [
-  {
-   "category": "공공분양",
-   "name": "수원당수지구 B-3블록 공공분양주택",
-   "region": "경기 수원시 권선구 당수동",
-   "schedule": "접수 12.28(월)~12.30(수)",
-   "source": "청약홈",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648"
-  },
-  {
-   "category": "아파트 분양",
-   "name": "영종에테르자이르네",
-   "region": "인천 영종구 운남동",
-   "schedule": "접수 12.28(월)~12.30(수)",
-   "source": "청약홈",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628"
-  },
   {
    "category": "아파트 분양",
    "name": "지웰 엘리움 양주 덕계역(2회차)",
@@ -67,6 +51,14 @@
    "schedule": "접수 1.4(월)~1.6(수)",
    "source": "청약홈",
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000651&pblancNo=2026000651"
+  },
+  {
+   "category": "아파트 분양",
+   "name": "진위역 서희스타힐스 더 파크뷰(조합원 취소분)",
+   "region": "경기 평택시 진위면",
+   "schedule": "접수 1.7(목)~1.11(월)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000636&pblancNo=2026000636"
   },
   {
    "category": "분양주택",
@@ -131,6 +123,30 @@
    "schedule": "마감 1.7(목)",
    "source": "LH",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021238&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026"
+  },
+  {
+   "category": "공공임대",
+   "name": "문산당동1_(공임50년)예비입주자모집",
+   "region": "경기",
+   "schedule": "마감 1.14(목)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021232&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026"
+  },
+  {
+   "category": "영구임대",
+   "name": "군포시 영구임대주택 예비입주자 모집",
+   "region": "경기",
+   "schedule": "마감 1.29(금)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021242&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
+  },
+  {
+   "category": "매입임대주택",
+   "name": "2026년 2차 청년 매입임대주택",
+   "region": "서울",
+   "schedule": "공고 12.28(월)",
+   "source": "SH",
+   "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315686"
   },
   {
    "category": "행복주택",
