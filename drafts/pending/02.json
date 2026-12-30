@@ -45,5 +45,72 @@
   ],
   "created_at": "2026-12-30T11:53:32+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 2
+  "number": 2,
+  "reels": {
+    "headline": [
+      "서울 중구 황학동에",
+      "청계 노르웨이숲 15차 무순위 줍줍 공고"
+    ],
+    "sentences": [
+      {
+        "text": "서울 중구 황학동에 청계 노르웨이숲 15차 무순위 줍줍 공고가 나왔습니다.",
+        "emotion": "surprised",
+        "caption": [
+          "서울 중구 황학동",
+          "청계 노르웨이숲 15차"
+        ],
+        "badge": "무순위 줍줍"
+      },
+      {
+        "text": "39제곱미터 최고 분양가는 7억 5천만 원이고 잔금대출 최대 3억 원을 제외하면 필요 현금은 약 4억 5천만 원입니다.",
+        "emotion": "serious",
+        "caption": [
+          "최고 7.5억 원",
+          "필요 현금 약 4.5억 원"
+        ],
+        "badge": "분양가"
+      },
+      {
+        "text": "전국에 거주하는 무주택세대구성원인 성년자라면 누구나 청약할 수 있어요.",
+        "emotion": "smile",
+        "caption": [
+          "전국 무주택 성년",
+          "청약 자격 완화"
+        ],
+        "badge": "자격요건"
+      },
+      {
+        "text": "접수일은 1월 4일 월요일부터 1월 5일 화요일까지 진행됩니다.",
+        "emotion": "thinking",
+        "caption": [
+          "접수 1.4(월)~1.5(화)",
+          "일정 확인 필수"
+        ],
+        "badge": "청약일정"
+      },
+      {
+        "text": "같은 날 발표하는 에르노 클래식 청주와 중복 청약이 안 되니 주의해야 합니다.",
+        "emotion": "worried",
+        "caption": [
+          "청주와 중복 청약 금지",
+          "발표일 동일 주의"
+        ],
+        "badge": "주의사항"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026910322-2026910322/1.png",
+      "cards/applyhome-2026910322-2026910322/2.png",
+      "cards/applyhome-2026910322-2026910322/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261230/draft02.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261230/draft02.mp4",
+    "cover_path": "reels/20261230/draft02_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261230/draft02_cover.jpg",
+    "duration": 25.57,
+    "rendered_at": "2026-12-30T12:46:24+09:00"
+  }
 }

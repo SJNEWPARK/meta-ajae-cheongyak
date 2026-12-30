@@ -46,5 +46,72 @@
   ],
   "created_at": "2026-12-30T11:53:44+09:00",
   "used_model": "",
-  "number": 3
+  "number": 3,
+  "reels": {
+    "headline": [
+      "시흥거모 A-10블록",
+      "공공분양 본청약이 나왔어요"
+    ],
+    "sentences": [
+      {
+        "text": "시흥거모지구 A-10블록 공공분양주택 본청약 공고가 나왔습니다.",
+        "emotion": "smile",
+        "caption": [
+          "시흥거모 A-10블록",
+          "공공분양 본청약"
+        ],
+        "badge": "공공분양"
+      },
+      {
+        "text": "59타입 최고 분양가는 4.7억 원이고 잔금대출을 받으면 필요 현금은 약 1.4억 원이에요.",
+        "emotion": "serious",
+        "caption": [
+          "최고 4.7억 원",
+          "필요 현금 약 1.4억"
+        ],
+        "badge": "분양가"
+      },
+      {
+        "text": "청약통장 가입 12개월 이상에 12회 이상 납입했다면 세대원도 1순위로 신청할 수 있습니다.",
+        "emotion": "thinking",
+        "caption": [
+          "가입 12개월 이상",
+          "세대원 1순위 가능"
+        ],
+        "badge": "자격조건"
+      },
+      {
+        "text": "접수 일정은 12월 21일 월요일부터 1월 5일 화요일까지 진행돼요.",
+        "emotion": "surprised",
+        "caption": [
+          "접수 12.21(월)",
+          "~ 1.5(화)"
+        ],
+        "badge": "청약일정"
+      },
+      {
+        "text": "전매제한 3년과 실거주 의무가 있으니 꼭 확인하고 청약하세요.",
+        "emotion": "worried",
+        "caption": [
+          "전매 3년 실거주",
+          "재당첨 10년"
+        ],
+        "badge": "주의사항"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026000644-2026000644/1.png",
+      "cards/applyhome-2026000644-2026000644/2.png",
+      "cards/applyhome-2026000644-2026000644/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261230/draft03.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261230/draft03.mp4",
+    "cover_path": "reels/20261230/draft03_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261230/draft03_cover.jpg",
+    "duration": 24.44,
+    "rendered_at": "2026-12-30T12:47:42+09:00"
+  }
 }
