@@ -20,13 +20,13 @@
 
 ---
 
-## 오늘의 카드 (2026-12-29 13:59 기준)
+## 오늘의 카드 (2026-12-30 11:54 기준)
 
 **6세트**가 올리기를 기다리고 있습니다.
 
 ### 1. [불법행위 재공급] 서울 동작구 신대방동 동작 보라매역 프리센트
 
-- 접수 12.29(화)~12.30(수) · 마감 D-1 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930054&pblancNo=2026930054)
+- 접수 12.29(화)~12.30(수) · 오늘 마감 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930054&pblancNo=2026930054)
 - 43㎡ 최고 6.9억 · 주변 매매 중위 13.8억 (14건) (-50% 수준)
 - 잔금대출 최대 2.7억(LTV 40%) → 필요 현금 약 4.1억
 - 전매 3년 · 실거주 없음 · 재당첨 10년
@@ -41,18 +41,6 @@
 <img src="cards/applyhome-2026930054-2026930054/3.png" width="180">
 <img src="cards/applyhome-2026930054-2026930054/4.png" width="180">
 </p>
-
-▶ [릴스 25초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261229/draft01.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261229/draft01_cover.jpg" width="110">
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 동작 보라매역 프리센트 / 불법행위 재공급 43㎡ 청약 공고
-- 1. 서울 동작구 신대방동 동작 보라매역 프리센트 불법행위 재공급 공고가 나왔습니다.  _(자막: 동작 보라매역 프리센트 / 불법행위 재공급 공고 · 표정: `surprised`)_
-- 2. 43㎡ 최고 분양가는 6.9억 원이며 잔금대출 최대 2.7억 원을 제외하면 필요 현금은 약 4.1억 원입니다.  _(자막: 최고 분양가 6.9억 원 / 필요 현금 약 4.1억 원 · 표정: `thinking`)_
-- 3. 청약 자격은 서울특별시에 거주하는 성년 무주택 세대구성원에게 주어집니다.  _(자막: 서울시 거주 성년 / 무주택 세대구성원 · 표정: `serious`)_
-- 4. 접수 일정은 12.29일부터 12.30일까지이며 같은 날 발표하는 다른 단지와 중복 청약은 안 됩니다.  _(자막: 접수 12.29~12.30 / 중복 청약 주의 · 표정: `worried`)_
-
-</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
@@ -82,7 +70,7 @@
 
 ### 2. [무순위 줍줍] 서울 중구 황학동 청계 노르웨이숲(15차)
 
-- 접수 1.4(월)~1.5(화) · 접수 D-6 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910322&pblancNo=2026910322)
+- 접수 1.4(월)~1.5(화) · 접수 D-5 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910322&pblancNo=2026910322)
 - 39㎡ 최고 7.5억 · 주변 매매 중위 3.6억 (6건) (+105% 수준)
 - 잔금대출 최대 3억(LTV 40%) → 필요 현금 약 4.5억
 - 전매 3년 · 실거주 없음 · 재당첨 없음
@@ -96,19 +84,6 @@
 <img src="cards/applyhome-2026910322-2026910322/3.png" width="180">
 <img src="cards/applyhome-2026910322-2026910322/4.png" width="180">
 </p>
-
-▶ [릴스 26초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261229/draft02.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261229/draft02_cover.jpg" width="110">
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 청계 노르웨이숲 무순위 줍줍! / 전국 무주택자라면 누구나 신청해요
-- 1. 서울 중구 황학동의 청계 노르웨이숲 15차 무순위 줍줍 공고가 나왔습니다.  _(자막: 서울 중구 황학동 / 청계 노르웨이숲 15차 · 표정: `smile`)_
-- 2. 분양가는 39㎡ 최고 7억 5천만 원이며 잔금대출을 제외하고 필요 현금은 약 4억 5천만 원입니다.  _(자막: 최고 7.5억 / 필요 현금 약 4.5억 · 표정: `serious`)_
-- 3. 성년인 무주택 세대구성원이라면 전국 어디에 거주하든 신청할 수 있습니다.  _(자막: 성년 무주택 세대구성원 / 전국 거주자 · 표정: `thinking`)_
-- 4. 접수 일정은 1월 4일 월요일부터 1월 5일 화요일까지 진행됩니다.  _(자막: 접수 1.4(월)~1.5(화) / 접수 D-6 · 표정: `surprised`)_
-- 5. 에르노 클래식 청주와 발표일이 같아서 중복 청약이 불가능하니 주의해야 합니다.  _(자막: 같은 날 발표 / 중복 청약 주의 · 표정: `worried`)_
-
-</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
@@ -138,7 +113,7 @@
 
 ### 3. [공공분양] 경기 시흥시 군자동 시흥거모지구 A-10블록 공공분양주택(본청약)
 
-- 접수 12.21(월)~1.5(화) · 마감 D-7 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644)
+- 접수 12.21(월)~1.5(화) · 마감 D-6 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644)
 - 59㎡ 최고 4.7억 · 주변 매매 중위 4.5억 (243건) (+5% 수준)
 - 잔금대출 최대 3.3억(LTV 70%) → 필요 현금 약 1.4억
 - 전매 3년 · 실거주 3~5년 · 재당첨 10년
@@ -152,19 +127,6 @@
 <img src="cards/applyhome-2026000644-2026000644/3.png" width="180">
 <img src="cards/applyhome-2026000644-2026000644/4.png" width="180">
 </p>
-
-▶ [릴스 23초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261229/draft03.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261229/draft03_cover.jpg" width="110">
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 시흥거모지구 A-10블록 / 공공분양주택 본청약 공고입니다
-- 1. 시흥거모지구 A-10블록 공공분양주택 본청약 공고가 나왔습니다.  _(자막: 시흥거모지구 A-10블록 / 공공분양주택 본청약 · 표정: `smile`)_
-- 2. 59제곱미터 최고 분양가는 4.7억 원이고 필요 현금은 약 1.4억 원입니다.  _(자막: 최고 4.7억 원 / 필요 현금 약 1.4억 원 · 표정: `thinking`)_
-- 3. 가입 12개월 이상 및 납입 12회 이상인 세대원도 1순위 청약이 가능해요.  _(자막: 가입 12개월 이상 / 세대원 1순위 가능 · 표정: `serious`)_
-- 4. 접수 일정은 12월 21일 월요일부터 1월 5일 화요일까지 진행됩니다.  _(자막: 접수 12.21(월) / ~ 1.5(화) · 표정: `surprised`)_
-- 5. 전매 제한 3년과 실거주 3에서 5년 규정이 있으니 꼭 확인하세요.  _(자막: 전매 3년 실거주 / 3~5년 주의 · 표정: `worried`)_
-
-</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
@@ -193,7 +155,7 @@
 
 ### 4. [아파트 분양] 인천 검단구 왕길동 검단 서해그랑블 라비에
 
-- 접수 12.28(월)~12.30(수) · 마감 D-1 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616)
+- 접수 12.28(월)~12.30(수) · 오늘 마감 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616)
 - 84㎡ 최고 6억
 - 잔금대출 최대 4.2억(LTV 70%) → 필요 현금 약 1.8억
 - 전매 6개월 · 실거주 없음 · 재당첨 없음
@@ -235,7 +197,7 @@
 
 ### 5. [공공분양] 경기 수원시 권선구 당수동 수원당수지구 B-3블록 공공분양주택
 
-- 접수 12.28(월)~12.30(수) · 마감 D-1 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648)
+- 접수 12.28(월)~12.30(수) · 오늘 마감 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648)
 - 84㎡ 최고 7.3억 · 주변 매매 중위 3.6억 (48건) (+101% 수준)
 - 잔금대출 최대 5.1억(LTV 70%) → 필요 현금 약 2.2억
 - 전매 3년 · 실거주 3~5년 · 재당첨 10년
@@ -275,7 +237,7 @@
 
 ### 6. [아파트 분양] 인천 영종구 운남동 영종에테르자이르네
 
-- 접수 12.28(월)~12.30(수) · 마감 D-1 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628)
+- 접수 12.28(월)~12.30(수) · 오늘 마감 · 출처 청약홈 · [공고 보기](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628)
 - 84㎡ 최고 5.9억
 - 잔금대출 최대 4.2억(LTV 70%) → 필요 현금 약 1.8억
 - 전매 3년 · 실거주 없음 · 재당첨 10년
@@ -344,7 +306,7 @@
 
 | 경로 | 상태 |
 | --- | --- |
-| 청약홈 | OK 371건 |
+| 청약홈 | OK 370건 |
 | 마이홈 | 건너뜀: 마이홈: NODATA_ERROR |
 | LH | OK 10건 |
 | 서울 SH | OK 8건 |

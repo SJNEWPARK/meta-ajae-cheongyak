@@ -8,7 +8,7 @@
   "source": "청약홈",
   "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910322&pblancNo=2026910322",
   "schedule_text": "접수 1.4(월)~1.5(화)",
-  "dday": "접수 D-6",
+  "dday": "접수 D-5",
   "facts": [
     "39㎡ 최고 7.5억 · 주변 매매 중위 3.6억 (6건) (+105% 수준)",
     "잔금대출 최대 3억(LTV 40%) → 필요 현금 약 4.5억",
@@ -43,74 +43,7 @@
     "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910322-2026910322/3.png",
     "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910322-2026910322/4.png"
   ],
-  "created_at": "2026-12-29T13:18:56+09:00",
+  "created_at": "2026-12-30T11:53:32+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 2,
-  "reels": {
-    "headline": [
-      "청계 노르웨이숲 무순위 줍줍!",
-      "전국 무주택자라면 누구나 신청해요"
-    ],
-    "sentences": [
-      {
-        "text": "서울 중구 황학동의 청계 노르웨이숲 15차 무순위 줍줍 공고가 나왔습니다.",
-        "emotion": "smile",
-        "caption": [
-          "서울 중구 황학동",
-          "청계 노르웨이숲 15차"
-        ],
-        "badge": "무순위 줍줍"
-      },
-      {
-        "text": "분양가는 39㎡ 최고 7억 5천만 원이며 잔금대출을 제외하고 필요 현금은 약 4억 5천만 원입니다.",
-        "emotion": "serious",
-        "caption": [
-          "최고 7.5억",
-          "필요 현금 약 4.5억"
-        ],
-        "badge": "분양가"
-      },
-      {
-        "text": "성년인 무주택 세대구성원이라면 전국 어디에 거주하든 신청할 수 있습니다.",
-        "emotion": "thinking",
-        "caption": [
-          "성년 무주택 세대구성원",
-          "전국 거주자"
-        ],
-        "badge": "신청 자격"
-      },
-      {
-        "text": "접수 일정은 1월 4일 월요일부터 1월 5일 화요일까지 진행됩니다.",
-        "emotion": "surprised",
-        "caption": [
-          "접수 1.4(월)~1.5(화)",
-          "접수 D-6"
-        ],
-        "badge": "일정"
-      },
-      {
-        "text": "에르노 클래식 청주와 발표일이 같아서 중복 청약이 불가능하니 주의해야 합니다.",
-        "emotion": "worried",
-        "caption": [
-          "같은 날 발표",
-          "중복 청약 주의"
-        ],
-        "badge": "주의사항"
-      }
-    ],
-    "credit": "자료: 청약홈",
-    "source": "ai:gemini-3.5-flash-lite",
-    "backgrounds": [
-      "cards/applyhome-2026910322-2026910322/1.png",
-      "cards/applyhome-2026910322-2026910322/2.png",
-      "cards/applyhome-2026910322-2026910322/3.png"
-    ],
-    "background_blur": 26,
-    "video_path": "reels/20261229/draft02.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261229/draft02.mp4",
-    "cover_path": "reels/20261229/draft02_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261229/draft02_cover.jpg",
-    "duration": 25.52,
-    "rendered_at": "2026-12-29T13:58:36+09:00"
-  }
+  "number": 2
 }
