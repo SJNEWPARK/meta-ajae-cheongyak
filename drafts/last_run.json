@@ -1,57 +1,17 @@
 {
  "status": {
-  "청약홈": "OK 370건",
+  "청약홈": "OK 371건",
   "마이홈": "건너뜀: 마이홈: NODATA_ERROR",
-  "LH": "OK 10건",
+  "LH": "OK 18건",
   "서울 SH": "OK 8건",
   "실거래가": "키 있음",
   "공고문 읽기(Gemini)": "켜짐",
   "입지": "카카오맵"
  },
- "active": 26,
+ "active": 32,
  "made": 6,
  "skipped_published": 0,
  "list_only": [
-  {
-   "category": "아파트 분양",
-   "name": "지웰 엘리움 양주 덕계역(2회차)",
-   "region": "경기 양주시 덕계동",
-   "schedule": "접수 12.28(월)~12.30(수)",
-   "source": "청약홈",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000642"
-  },
-  {
-   "category": "아파트 분양",
-   "name": "장안 솔렌시아 아파트",
-   "region": "서울 동대문구 장안동",
-   "schedule": "접수 12.31(목)~1.6(수)",
-   "source": "청약홈",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613"
-  },
-  {
-   "category": "아파트 분양",
-   "name": "디에이치 반포124",
-   "region": "서울 서초구 반포동",
-   "schedule": "접수 1.4(월)~1.7(목)",
-   "source": "청약홈",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608"
-  },
-  {
-   "category": "아파트 분양",
-   "name": "서대문포레스트힐 중앙하이츠",
-   "region": "서울 서대문구 홍은동",
-   "schedule": "접수 1.4(월)~1.7(목)",
-   "source": "청약홈",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000652&pblancNo=2026000652"
-  },
-  {
-   "category": "아파트 분양",
-   "name": "영등포자이 디그니티(조합원 취소분)",
-   "region": "서울 영등포구 양평동1가",
-   "schedule": "접수 1.4(월)~1.6(수)",
-   "source": "청약홈",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000651&pblancNo=2026000651"
-  },
   {
    "category": "아파트 분양",
    "name": "진위역 서희스타힐스 더 파크뷰(조합원 취소분)",
@@ -61,12 +21,36 @@
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000636&pblancNo=2026000636"
   },
   {
-   "category": "분양주택",
-   "name": "[정정공고]수원당수 B-3블록 공공분양주택",
-   "region": "경기",
-   "schedule": "마감 12.30(수)",
-   "source": "LH",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061239&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+   "category": "아파트 분양",
+   "name": "구리갈매역세권 S-1블록 우미 린 더 시그니처",
+   "region": "경기 구리시",
+   "schedule": "접수 1.11(월)~1.13(수)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000647&pblancNo=2026000647"
+  },
+  {
+   "category": "신혼희망타운",
+   "name": "안산신길2 A-1블록 신혼희망타운(공공분양)(본청약)",
+   "region": "경기 안산시 단원구 신길동",
+   "schedule": "접수 1.11(월)~1.19(화)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820016&pblancNo=2026820016"
+  },
+  {
+   "category": "공공분양",
+   "name": "고양창릉지구 S-2블록 공공분양주택",
+   "region": "경기 고양시 덕양구 도내동",
+   "schedule": "접수 1.25(월)~1.27(수)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000656&pblancNo=2026000656"
+  },
+  {
+   "category": "공공분양",
+   "name": "고양창릉지구 S-2블록 지분적립형 분양주택",
+   "region": "경기 고양시 덕양구 도내동",
+   "schedule": "접수 1.25(월)~1.27(수)",
+   "source": "청약홈",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000655&pblancNo=2026000655"
   },
   {
    "category": "분양주택",
@@ -75,6 +59,22 @@
    "schedule": "마감 1.5(화)",
    "source": "LH",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061230&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+  },
+  {
+   "category": "분양주택",
+   "name": "병점복합타운 주복1블록 오피스텔 분양광고",
+   "region": "경기",
+   "schedule": "마감 1.15(금)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061241&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+  },
+  {
+   "category": "분양주택",
+   "name": "고양창릉 S-2블록 공공분양주택",
+   "region": "경기",
+   "schedule": "마감 1.27(수)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061244&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
   },
   {
    "category": "장기전세주택",
@@ -91,14 +91,6 @@
    "schedule": "공고 12.21(월)",
    "source": "SH",
    "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315160"
-  },
-  {
-   "category": "행복주택(신혼희망)",
-   "name": "과천주암 C2블록 신혼희망타운 행복주택",
-   "region": "경기",
-   "schedule": "마감 12.30(수)",
-   "source": "LH",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021178&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026"
   },
   {
    "category": "행복주택",
@@ -123,6 +115,62 @@
    "schedule": "마감 1.7(목)",
    "source": "LH",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021238&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026"
+  },
+  {
+   "category": "매입임대",
+   "name": "[인천지역본부] 26년 8차 청년 매입임대주택 예비입주자 모집공고(인천)",
+   "region": "인천",
+   "schedule": "마감 1.12(화)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021240&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+  },
+  {
+   "category": "매입임대",
+   "name": "[경기 군포·안산시] 26년 3차 기숙사형 청년주택 예비입주자 모집",
+   "region": "경기",
+   "schedule": "마감 1.13(수)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021260&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+  },
+  {
+   "category": "매입임대",
+   "name": "[경기남부] 수원시 청년 매입임대주택 예비입주자 모집",
+   "region": "경기",
+   "schedule": "마감 1.13(수)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021250&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+  },
+  {
+   "category": "매입임대",
+   "name": "[경기남부] 신혼·신생아 매입임대주택Ⅰ 예비입주자 모집",
+   "region": "경기",
+   "schedule": "마감 1.13(수)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021245&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+  },
+  {
+   "category": "매입임대",
+   "name": "[경기남부] 신혼·신생아 매입임대주택Ⅱ(전세형) 예비입주자 모집",
+   "region": "경기",
+   "schedule": "마감 1.13(수)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021246&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+  },
+  {
+   "category": "집주인임대",
+   "name": "[서울지역본부] 집주인 임대주택 예비입주자 모집공고(매입형)",
+   "region": "서울",
+   "schedule": "마감 1.13(수)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021248&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=37&mi=1026"
+  },
+  {
+   "category": "통합공공임대",
+   "name": "의왕초평 A-4블록 통합공공임대주택 최초",
+   "region": "경기",
+   "schedule": "마감 1.13(수)",
+   "source": "LH",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021249&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
   },
   {
    "category": "공공임대",

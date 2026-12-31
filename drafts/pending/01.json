@@ -1,118 +1,49 @@
 {
-  "notice_key": "applyhome-2026930054-2026930054",
+  "notice_key": "applyhome-2026910322-2026910322",
   "keyword": "청약",
-  "badge": "불법행위 재공급",
-  "region_text": "서울 동작구 신대방동",
-  "series_title": "동작 보라매역 프리센트",
-  "title": "동작 보라매역 프리센트",
+  "badge": "무순위 줍줍",
+  "region_text": "서울 중구 황학동",
+  "series_title": "청계 노르웨이숲(15차)",
+  "title": "청계 노르웨이숲(15차)",
   "source": "청약홈",
-  "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930054&pblancNo=2026930054",
-  "schedule_text": "접수 12.29(화)~12.30(수)",
-  "dday": "오늘 마감",
+  "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910322&pblancNo=2026910322",
+  "schedule_text": "접수 1.4(월)~1.5(화)",
+  "dday": "접수 D-4",
   "facts": [
-    "43㎡ 최고 6.9억 · 주변 매매 중위 13.8억 (14건) (-50% 수준)",
-    "잔금대출 최대 2.7억(LTV 40%) → 필요 현금 약 4.1억",
-    "전매 3년 · 실거주 없음 · 재당첨 10년",
-    "성년 무주택 세대구성원 · 서울특별시 거주자",
-    "보라매역 직선 213m",
-    "같은 날 발표: 의정부법조타운지구 S3블록 공공분양주택, 힐스테이트 고덕엘리스트 A34BL (중복 청약 주의)"
+    "39㎡ 최고 7.5억 · 주변 매매 중위 3.6억 (7건) (+108% 수준)",
+    "잔금대출 최대 3억(LTV 40%) → 필요 현금 약 4.5억",
+    "전매 3년 · 실거주 없음 · 재당첨 없음",
+    "성년 무주택 세대구성원 · 전국에 거주하는 무주택세대구성원인 성년자",
+    "신당역 직선 437m",
+    "같은 날 발표: 에르노 클래식 청주 (중복 청약 주의)"
   ],
-  "warnings": [
-    "납부 비율은 공고문에서 못 읽어 통상 비율로 표시"
-  ],
+  "warnings": [],
   "card_titles": [
     "돈: 분양가·대출·현금",
     "자격·규제",
     "입지·상품성",
     "일정"
   ],
-  "caption": "[불법행위 재공급] 서울 동작구 신대방동 동작 보라매역 프리센트\n\n📅 접수 12.29(화)~12.30(수) · 발표 1.5(화)\n💰 43㎡ 최고 6.9억 / 주변 매매 중위 13.8억 (14건) (-50% 수준)\n🏦 잔금대출 최대 2.7억(LTV 40%) → 필요 현금 약 4.1억\n🔒 전매 3년 · 실거주 없음 · 재당첨 10년\n✅ 성년 무주택 세대구성원 · 서울특별시 거주자\n🚇 보라매역 직선 213m\n⚠️ 같은 날 발표: 의정부법조타운지구 S3블록 공공분양주택, 힐스테이트 고덕엘리스트 A34BL (중복 청약 주의)\n\n※ 주변 거래가: 서울 동작구 아파트 매매 실거래, 같은 면적대(±7%), 최근 6개월 신고분 중위값 · 국토교통부. 호가가 아닌 신고된 계약이며, 차익을 보장하지 않습니다.\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: 청약홈, 국토교통부 실거래가, 카카오맵\n\n#청약 #메타아재 #내집마련 #서울청약 #동작구",
+  "caption": "[무순위 줍줍] 서울 중구 황학동 청계 노르웨이숲(15차)\n\n📅 접수 1.4(월)~1.5(화) · 발표 1.8(금)\n💰 39㎡ 최고 7.5억 / 주변 매매 중위 3.6억 (7건) (+108% 수준)\n🏦 잔금대출 최대 3억(LTV 40%) → 필요 현금 약 4.5억\n🔒 전매 3년 · 실거주 없음 · 재당첨 없음\n✅ 성년 무주택 세대구성원 · 전국에 거주하는 무주택세대구성원인 성년자\n🚇 신당역 직선 437m\n⚠️ 같은 날 발표: 에르노 클래식 청주 (중복 청약 주의)\n\n※ 주변 거래가: 서울 중구 아파트 매매 실거래, 같은 면적대(±7%), 최근 6개월 신고분 중위값 · 국토교통부. 호가가 아닌 신고된 계약이며, 차익을 보장하지 않습니다.\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: 청약홈, 국토교통부 실거래가, 카카오맵\n\n#청약 #메타아재 #내집마련 #줍줍 #무순위청약 #서울청약 #중구",
   "alt_texts": [
-    "동작 보라매역 프리센트 자금 계획",
-    "동작 보라매역 프리센트 청약 자격과 규제",
-    "동작 보라매역 프리센트 입지와 단지 정보",
-    "동작 보라매역 프리센트 청약 일정"
+    "청계 노르웨이숲(15차) 자금 계획",
+    "청계 노르웨이숲(15차) 청약 자격과 규제",
+    "청계 노르웨이숲(15차) 입지와 단지 정보",
+    "청계 노르웨이숲(15차) 청약 일정"
   ],
   "image_paths": [
-    "cards/applyhome-2026930054-2026930054/1.png",
-    "cards/applyhome-2026930054-2026930054/2.png",
-    "cards/applyhome-2026930054-2026930054/3.png",
-    "cards/applyhome-2026930054-2026930054/4.png"
+    "cards/applyhome-2026910322-2026910322/1.png",
+    "cards/applyhome-2026910322-2026910322/2.png",
+    "cards/applyhome-2026910322-2026910322/3.png",
+    "cards/applyhome-2026910322-2026910322/4.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026930054-2026930054/1.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026930054-2026930054/2.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026930054-2026930054/3.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026930054-2026930054/4.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910322-2026910322/1.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910322-2026910322/2.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910322-2026910322/3.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910322-2026910322/4.png"
   ],
-  "created_at": "2026-12-30T11:53:29+09:00",
+  "created_at": "2026-12-31T11:53:27+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 1,
-  "reels": {
-    "headline": [
-      "동작 보라매역 프리센트",
-      "불법행위 재공급 청약 오늘 마감"
-    ],
-    "sentences": [
-      {
-        "text": "서울 동작구 신대방동 동작 보라매역 프리센트 불법행위 재공급 공고가 나왔습니다.",
-        "emotion": "serious",
-        "caption": [
-          "동작 보라매역 프리센트",
-          "불법행위 재공급"
-        ],
-        "badge": "불법행위 재공급"
-      },
-      {
-        "text": "43㎡ 최고 분양가는 6억 9천만 원이고 필요 현금은 약 4억 1천만 원입니다.",
-        "emotion": "thinking",
-        "caption": [
-          "최고 6.9억",
-          "필요 현금 약 4.1억"
-        ],
-        "badge": "분양가"
-      },
-      {
-        "text": "서울특별시 거주하는 성년 무주택 세대구성원이면 신청할 수 있어요.",
-        "emotion": "smile",
-        "caption": [
-          "성년 무주택 세대구성원",
-          "서울특별시 거주자"
-        ],
-        "badge": "청약 자격"
-      },
-      {
-        "text": "접수 일정은 12월 29일 화요일부터 12월 30일 수요일까지 진행됩니다.",
-        "emotion": "surprised",
-        "caption": [
-          "접수 12.29(화)~12.30(",
-          "오늘 마감"
-        ],
-        "badge": "일정"
-      },
-      {
-        "text": "같은 날 발표되는 다른 공공분양주택과 중복 청약하면 안 되니 주의하세요.",
-        "emotion": "worried",
-        "caption": [
-          "같은 날 발표",
-          "중복 청약 주의"
-        ],
-        "badge": "주의사항"
-      }
-    ],
-    "credit": "자료: 청약홈",
-    "source": "ai:gemini-3.5-flash-lite",
-    "backgrounds": [
-      "cards/applyhome-2026930054-2026930054/1.png",
-      "cards/applyhome-2026930054-2026930054/2.png",
-      "cards/applyhome-2026930054-2026930054/3.png"
-    ],
-    "background_blur": 26,
-    "video_path": "reels/20261230/draft01.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261230/draft01.mp4",
-    "cover_path": "reels/20261230/draft01_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20261230/draft01_cover.jpg",
-    "duration": 25.11,
-    "rendered_at": "2026-12-30T12:45:00+09:00"
-  }
+  "number": 1
 }
