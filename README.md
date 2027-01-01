@@ -20,7 +20,7 @@
 
 ---
 
-## 오늘의 카드 (2027-01-01 12:00 기준)
+## 오늘의 카드 (2027-01-01 13:04 기준)
 
 **6세트**가 올리기를 기다리고 있습니다.
 
@@ -40,6 +40,19 @@
 <img src="cards/applyhome-2026910322-2026910322/3.png" width="180">
 <img src="cards/applyhome-2026910322-2026910322/4.png" width="180">
 </p>
+
+▶ [릴스 25초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20270101/draft01.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20270101/draft01_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 청계 노르웨이숲 무순위 15차, / 서울 중구 황학동 줍줍 공고가 떴어요.
+- 1. 서울 중구 황학동에 청계 노르웨이숲 15차 무순위 줍줍 공고가 나왔습니다.  _(자막: 서울 중구 황학동 / 청계 노르웨이숲 15차 · 표정: `surprised`)_
+- 2. 39㎡ 분양가는 최고 7.5억 원이고 잔금대출 최대 3억 원을 제외하면 현금 약 4.5억 원이 필요해요.  _(자막: 최고 7.5억 원 / 현금 약 4.5억 원 필요 · 표정: `serious`)_
+- 3. 전국에 거주하는 성년 무주택세대구성원이면 청약을 넣을 수 있습니다.  _(자막: 전국 거주 성년 / 무주택세대구성원 · 표정: `smile`)_
+- 4. 접수 일정은 1월 4일 월요일부터 1월 5일 화요일까지 진행돼요.  _(자막: 접수 1.4(월)~1.5(화) / 접수 D-3 · 표정: `thinking`)_
+- 5. 같은 날에 에르노 클래식 청주도 발표하니까 중복 청약하지 않도록 조심하세요.  _(자막: 같은 날 발표 / 중복 청약 주의 · 표정: `worried`)_
+
+</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
@@ -84,6 +97,19 @@
 <img src="cards/applyhome-2026000644-2026000644/4.png" width="180">
 </p>
 
+▶ [릴스 30초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20270101/draft02.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20270101/draft02_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 시흥거모 A-10블록 / 공공분양 본청약이 나왔어요
+- 1. 경기 시흥시 군자동에 시흥거모지구 A-10블록 공공분양주택 본청약이 나왔습니다.  _(자막: 시흥거모지구 A-10블록 / 공공분양 본청약 · 표정: `smile`)_
+- 2. 59㎡ 최고 분양가는 4억 7천만 원이며 잔금대출 최대 3억 3천만 원을 제외하고 필요 현금은 약 1억 4천만 원이에요.  _(자막: 59㎡ 최고 4.7억 / 필요 현금 약 1.4억 · 표정: `thinking`)_
+- 3. 청약통장 가입 12개월 이상 및 납입 12회 이상이면 세대원도 1순위로 신청할 수 있습니다.  _(자막: 가입 12개월 납입 12회 / 세대원도 1순위 가능 · 표정: `smile`)_
+- 4. 접수 일정은 12월 21일 월요일부터 1월 5일 화요일까지 진행되니 확인해 보세요.  _(자막: 접수 12.21(월)~1.5(화) / 마감 D-4 · 표정: `serious`)_
+- 5. 전매제한 3년과 실거주 3년에서 5년 및 재당첨제한 10년이 적용되니 주의해야 합니다.  _(자막: 전매 3년 실거주 3~5년 / 재당첨제한 10년 · 표정: `worried`)_
+
+</details>
+
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
@@ -125,6 +151,19 @@
 <img src="cards/applyhome-2026000613-2026000613/3.png" width="180">
 <img src="cards/applyhome-2026000613-2026000613/4.png" width="180">
 </p>
+
+▶ [릴스 25초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20270101/draft03.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20270101/draft03_cover.jpg" width="110">
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 장안 솔렌시아 아파트 분양 / 서울 동대문구 장안동 분양 정보 정리해요
+- 1. 서울 동대문구 장안동에 장안 솔렌시아 아파트 분양 공고가 나왔습니다.  _(자막: 서울 동대문구 장안동 / 장안 솔렌시아 아파트 분양 · 표정: `smile`)_
+- 2. 59㎡ 최고 분양가는 8.7억 원이고 잔금대출은 최대 3.5억 원까지 가능합니다.  _(자막: 59㎡ 최고 8.7억 원 / 잔금대출 최대 3.5억 원 · 표정: `serious`)_
+- 3. 청약 자격은 가입 24개월 이상이 지난 세대주만 1순위로 신청할 수 있어요.  _(자막: 가입 24개월 이상 / 세대주만 1순위 · 표정: `thinking`)_
+- 4. 접수 일정은 12월 31일 목요일부터 1월 6일 수요일까지 진행됩니다.  _(자막: 접수 12.31(목)~1.6(수) / 마감 D-5 · 표정: `surprised`)_
+- 5. 같은 날 발표하는 영등포자이 디그니티 조합원 취소분과 중복 청약은 안 됩니다.  _(자막: 같은 날 발표 단지 있음 / 중복 청약 주의 · 표정: `worried`)_
+
+</details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 

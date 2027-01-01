@@ -45,5 +45,72 @@
   ],
   "created_at": "2027-01-01T11:59:56+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 1
+  "number": 1,
+  "reels": {
+    "headline": [
+      "청계 노르웨이숲 무순위 15차,",
+      "서울 중구 황학동 줍줍 공고가 떴어요."
+    ],
+    "sentences": [
+      {
+        "text": "서울 중구 황학동에 청계 노르웨이숲 15차 무순위 줍줍 공고가 나왔습니다.",
+        "emotion": "surprised",
+        "caption": [
+          "서울 중구 황학동",
+          "청계 노르웨이숲 15차"
+        ],
+        "badge": "무순위 줍줍"
+      },
+      {
+        "text": "39㎡ 분양가는 최고 7.5억 원이고 잔금대출 최대 3억 원을 제외하면 현금 약 4.5억 원이 필요해요.",
+        "emotion": "serious",
+        "caption": [
+          "최고 7.5억 원",
+          "현금 약 4.5억 원 필요"
+        ],
+        "badge": "분양가"
+      },
+      {
+        "text": "전국에 거주하는 성년 무주택세대구성원이면 청약을 넣을 수 있습니다.",
+        "emotion": "smile",
+        "caption": [
+          "전국 거주 성년",
+          "무주택세대구성원"
+        ],
+        "badge": "자격요건"
+      },
+      {
+        "text": "접수 일정은 1월 4일 월요일부터 1월 5일 화요일까지 진행돼요.",
+        "emotion": "thinking",
+        "caption": [
+          "접수 1.4(월)~1.5(화)",
+          "접수 D-3"
+        ],
+        "badge": "접수일정"
+      },
+      {
+        "text": "같은 날에 에르노 클래식 청주도 발표하니까 중복 청약하지 않도록 조심하세요.",
+        "emotion": "worried",
+        "caption": [
+          "같은 날 발표",
+          "중복 청약 주의"
+        ],
+        "badge": "주의사항"
+      }
+    ],
+    "credit": "자료: 청약홈",
+    "source": "ai:gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/applyhome-2026910322-2026910322/1.png",
+      "cards/applyhome-2026910322-2026910322/2.png",
+      "cards/applyhome-2026910322-2026910322/3.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20270101/draft01.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20270101/draft01.mp4",
+    "cover_path": "reels/20270101/draft01_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20270101/draft01_cover.jpg",
+    "duration": 25.24,
+    "rendered_at": "2027-01-01T13:01:39+09:00"
+  }
 }
