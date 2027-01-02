@@ -8,23 +8,25 @@
   "source": "청약홈",
   "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910322&pblancNo=2026910322",
   "schedule_text": "접수 1.4(월)~1.5(화)",
-  "dday": "접수 D-3",
+  "dday": "접수 D-2",
   "facts": [
-    "39㎡ 최고 7.5억 · 주변 매매 중위 3.6억 (4건) (+108% 수준)",
+    "39㎡ 최고 7.5억",
     "잔금대출 최대 3억(LTV 40%) → 필요 현금 약 4.5억",
     "전매 3년 · 실거주 없음 · 재당첨 없음",
     "성년 무주택 세대구성원 · 전국에 거주하는 무주택세대구성원인 성년자",
-    "신당역 직선 437m",
     "같은 날 발표: 에르노 클래식 청주 (중복 청약 주의)"
   ],
-  "warnings": [],
+  "warnings": [
+    "주변 실거래: 접속 실패: https://apis.data.go.kr/1613000/RTMSDataSvcAptRent/getRTMSDataSvcAptRent (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1613000/RTMSDataSvcAptRent/getRTMSDataSvcAptRent?serviceKey=zXa)",
+    "입지: 접속 실패: https://dapi.kakao.com/v2/local/search/address.json ("
+  ],
   "card_titles": [
     "돈: 분양가·대출·현금",
     "자격·규제",
     "입지·상품성",
     "일정"
   ],
-  "caption": "[무순위 줍줍] 서울 중구 황학동 청계 노르웨이숲(15차)\n\n📅 접수 1.4(월)~1.5(화) · 발표 1.8(금)\n💰 39㎡ 최고 7.5억 / 주변 매매 중위 3.6억 (4건) (+108% 수준)\n🏦 잔금대출 최대 3억(LTV 40%) → 필요 현금 약 4.5억\n🔒 전매 3년 · 실거주 없음 · 재당첨 없음\n✅ 성년 무주택 세대구성원 · 전국에 거주하는 무주택세대구성원인 성년자\n🚇 신당역 직선 437m\n⚠️ 같은 날 발표: 에르노 클래식 청주 (중복 청약 주의)\n\n※ 주변 거래가: 서울 중구 아파트 매매 실거래, 같은 면적대(±7%), 최근 6개월 신고분 중위값 · 국토교통부. 호가가 아닌 신고된 계약이며, 차익을 보장하지 않습니다.\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: 청약홈, 국토교통부 실거래가, 카카오맵\n\n#청약 #메타아재 #내집마련 #줍줍 #무순위청약 #서울청약 #중구",
+  "caption": "[무순위 줍줍] 서울 중구 황학동 청계 노르웨이숲(15차)\n\n📅 접수 1.4(월)~1.5(화) · 발표 1.8(금)\n💰 39㎡ 최고 7.5억\n🏦 잔금대출 최대 3억(LTV 40%) → 필요 현금 약 4.5억\n🔒 전매 3년 · 실거주 없음 · 재당첨 없음\n✅ 성년 무주택 세대구성원 · 전국에 거주하는 무주택세대구성원인 성년자\n⚠️ 같은 날 발표: 에르노 클래식 청주 (중복 청약 주의)\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: 청약홈\n\n#청약 #메타아재 #내집마련 #줍줍 #무순위청약 #서울청약 #중구",
   "alt_texts": [
     "청계 노르웨이숲(15차) 자금 계획",
     "청계 노르웨이숲(15차) 청약 자격과 규제",
@@ -43,74 +45,7 @@
     "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910322-2026910322/3.png",
     "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/cards/applyhome-2026910322-2026910322/4.png"
   ],
-  "created_at": "2027-01-01T11:59:56+09:00",
+  "created_at": "2027-01-02T12:07:41+09:00",
   "used_model": "gemini-3.5-flash-lite",
-  "number": 1,
-  "reels": {
-    "headline": [
-      "청계 노르웨이숲 무순위 15차,",
-      "서울 중구 황학동 줍줍 공고가 떴어요."
-    ],
-    "sentences": [
-      {
-        "text": "서울 중구 황학동에 청계 노르웨이숲 15차 무순위 줍줍 공고가 나왔습니다.",
-        "emotion": "surprised",
-        "caption": [
-          "서울 중구 황학동",
-          "청계 노르웨이숲 15차"
-        ],
-        "badge": "무순위 줍줍"
-      },
-      {
-        "text": "39㎡ 분양가는 최고 7.5억 원이고 잔금대출 최대 3억 원을 제외하면 현금 약 4.5억 원이 필요해요.",
-        "emotion": "serious",
-        "caption": [
-          "최고 7.5억 원",
-          "현금 약 4.5억 원 필요"
-        ],
-        "badge": "분양가"
-      },
-      {
-        "text": "전국에 거주하는 성년 무주택세대구성원이면 청약을 넣을 수 있습니다.",
-        "emotion": "smile",
-        "caption": [
-          "전국 거주 성년",
-          "무주택세대구성원"
-        ],
-        "badge": "자격요건"
-      },
-      {
-        "text": "접수 일정은 1월 4일 월요일부터 1월 5일 화요일까지 진행돼요.",
-        "emotion": "thinking",
-        "caption": [
-          "접수 1.4(월)~1.5(화)",
-          "접수 D-3"
-        ],
-        "badge": "접수일정"
-      },
-      {
-        "text": "같은 날에 에르노 클래식 청주도 발표하니까 중복 청약하지 않도록 조심하세요.",
-        "emotion": "worried",
-        "caption": [
-          "같은 날 발표",
-          "중복 청약 주의"
-        ],
-        "badge": "주의사항"
-      }
-    ],
-    "credit": "자료: 청약홈",
-    "source": "ai:gemini-3.5-flash-lite",
-    "backgrounds": [
-      "cards/applyhome-2026910322-2026910322/1.png",
-      "cards/applyhome-2026910322-2026910322/2.png",
-      "cards/applyhome-2026910322-2026910322/3.png"
-    ],
-    "background_blur": 26,
-    "video_path": "reels/20270101/draft01.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20270101/draft01.mp4",
-    "cover_path": "reels/20270101/draft01_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-cheongyak/main/reels/20270101/draft01_cover.jpg",
-    "duration": 25.24,
-    "rendered_at": "2027-01-01T13:01:39+09:00"
-  }
+  "number": 1
 }
